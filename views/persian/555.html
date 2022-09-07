@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+  <link href="../../node_modules/bootstrap/dist/css/bootstrap.rtl.css" rel="stylesheet">
+  <link href="../../node_modules/slick-carousel/slick/slick.css" rel="stylesheet">
+  <link href="../../node_modules/slick-carousel/slick/slick-theme.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container-xxl">
+  <div class="slider text-light">
+    <div class="bg-dark border border-2 border-warning">
+      <h1>iman</h1>
+    </div>
+    <div class="bg-dark border border-2 border-warning">
+      <h1>ali</h1>
+    </div>
+    <div class="bg-dark border border-2 border-warning">
+      <h1>baba</h1>
+    </div>
+    <div class="bg-dark border border-2 border-warning">
+      <h1>zinab</h1>
+    </div>
+  </div>
+</div>
+
+
+<script
+        src="https://code.jquery.com/jquery-3.6.1.js"
+        integrity="sha256-3zlB5s2uwoUzrXK3BT7AX3FyvojsraNFxCc2vC/7pNI="
+        crossorigin="anonymous"></script>
+<script src="../../node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
+<script src="../../node_modules/slick-carousel/slick/slick.min.js"></script>
+
+<script>
+  $(document).ready(function (){
+    $('.slider').slick({
+      centerMode: true,
+      centerPadding: '60px',
+      slidesToShow: 3,
+      responsive: [
+        {
+          breakpoint: 768,
+          settings: {
+            arrows: false,
+            centerMode: true,
+            centerPadding: '40px',
+            slidesToShow: 3
+          }
+        },
+        {
+          breakpoint: 480,
+          settings: {
+            arrows: false,
+            centerMode: true,
+            centerPadding: '40px',
+            slidesToShow: 1
+          }
+        }
+      ]
+    });
+  });
+</script>
+</body>
+</html>

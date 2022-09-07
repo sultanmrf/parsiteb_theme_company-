@@ -1,0 +1,56 @@
+header{
+	height: 12.688rem;
+	.navbar{
+		z-index: 9;
+
+		#offcanvasMenu{
+			width: 18.75rem;
+			height: 36rem;
+            border-radius: 0 0 0 24px;
+			.icons-social-network{
+				div{
+					width: 31px;
+					height: 31px;
+					padding: 6px 8px 6px 8px;
+				}
+			}
+		}
+
+		.dropdown-language{
+			.btn,.dropdown-item{
+				background: rgba(88, 89, 91, 0.6);
+				width: 124px;
+				height: 24px;
+			}
+
+			.dropdown-menu{
+				right: -22px;
+				min-width: 160px;
+			}
+
+			.btn-edit-language {
+				& .icon-up{
+					display: none;
+				}
+				&.show{
+					.icon-down{
+						display: none;
+					}
+					.icon-up{
+						display: block;
+					}
+				}
+			}
+		}
+	}
+	.banner{
+		video{
+			max-height: 12.75rem;
+		}
+		.logo{
+			width: 123px;
+			height: 73px;
+			background: url("../../../dist/images/logo.png");
+		}
+	}
+}

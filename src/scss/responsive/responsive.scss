@@ -1,0 +1,24 @@
+@media screen and (min-width: 992px) {
+	html{
+		font-size: 1.25rem;
+	}
+	header{
+        height: 26em;
+		.banner{
+			video{
+				max-height: 30em;
+			}
+		}
+		.navbar{
+			background: rgba(88, 89, 91, 0.6);
+		}
+	}
+}
+@media screen and (max-width: 992px) {
+	.section-products {
+		.swiper-slide{
+			width: 334px !important;
+		}
+	}
+}
+

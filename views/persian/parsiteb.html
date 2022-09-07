@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content=""/>
+    <meta name="keywords" content=""/>
+    <title>پارسی طب </title>
+    <link rel="icon" href="../../dist/images/logo.png">
+    <link href="../../node_modules/bootstrap/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link href="../../node_modules/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
+    <link href="../../node_modules/slick-carousel/slick/slick.css" rel="stylesheet">
+    <link href="../../node_modules/slick-carousel/slick/slick-theme.css" rel="stylesheet">
+    <link href="../../src/scss/parsiteb.css" rel="stylesheet">
+    <link href="../../src/scss/pages/home.css" rel="stylesheet">
+    <link href="../../src/scss/responsive/responsive.css" rel="stylesheet">
+</head>
+<body>
+<div class="container-xxl px-0">
+    <header class="w-100 position-relative">
+        <nav class="navbar px-3 w-100 position-absolute d-flex justify-content-between py-1">
+            <div class="menu-lg d-none d-lg-flex">
+                <ul class="nav justify-content-end">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link text-light px-2">صفحه اصلی</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link text-light px-2">تماس با ما</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link text-light px-2">درباره ما</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link text-light px-2">لیست محصولات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link text-light px-2">مجوزها و گواهی نامه ها</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link text-light px-2">نحوه خرید و لیست نمایندگی ها</a>
+                    </li>
+                </ul>
+            </div>
+            <button class="btn-menu btn d-block d-lg-none px-0 border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu">
+                <i class="fa-solid fa-bars text-light size-font-xl"></i>
+            </button>
+            <div class="offcanvas offcanvas-start bg-dark text-light border-radius-bottom-right" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel">
+                <div class="offcanvas-header d-flex flex-row-reverse p-1 pe-3">
+                    <div class="input-group w-75">
+                        <input type="text" class="form-control size-font-md fw-normal border-0 py-2" placeholder="جستجو" aria-label="search" aria-describedby="basic-addon1">
+                        <div class="input-group-text bg-white border-0" id="basic-addon1">
+                            <button type="button" class="btn p-0 border-0">
+                                <span class="icon-search d-block"></span>
+                            </button>
+                        </div>
+                    </div>
+                    <button type="button" class="btn fa-solid fa-xmark text-light size-font-xxl border-0" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body d-flex flex-column justify-content-between px-2">
+                    <ul class="list-links-menu list-group size-font-sm fw-medium px-0">
+                        <li class="list-group-item border-0 bg-transparent text-light" aria-disabled="true">
+                            <a href="parsiteb.html" class="text-light">صفحه اصلی</a>
+                        </li>
+                        <li class="list-group-item border-0 bg-transparent" aria-disabled="true">
+                            <a href="" class="text-light">تماس با ما</a>
+                        </li>
+                        <li class="list-group-item border-0 bg-transparent" aria-disabled="true">
+                            <a href="" class="text-light">درباره ما</a>
+                        </li>
+                        <li class="list-group-item border-0 bg-transparent" aria-disabled="true">
+                            <a href="" class="text-light">لیست محصولات</a>
+                        </li>
+                        <li class="list-group-item border-0 bg-transparent" aria-disabled="true">
+                            <a href="" class="text-light">مجوزها و گواهی نامه ها</a>
+                        </li>
+                        <li class="list-group-item border-0 bg-transparent" aria-disabled="true">
+                            <a href="" class="text-light">نحوه خرید و لیست نمایندگی ها</a>
+                        </li>
+                    </ul>
+                    <div class="address-communication-details">
+                        <address class="d-flex align-items-center justify-content-between">
+                            <span class="icon-location w-25"></span>
+                            <p class="fw-medium m-0">
+                                آدرس : ایران - خراسان رضوی - مشهد - بلوار سجاد - بزرگمهر 13 - یاسمن 15 - پلاک 18
+                            </p>
+                        </address>
+                        <div class="icons-social-network d-flex justify-content-center">
+                            <a href="https://t.me/parsitebamozesh" target="_blank" class="d-flex">
+                                <span class="icon-telegram-white border border-2 rounded-circle"></span>
+                            </a>
+                            <a href="https://www.instagram.com/parsitebco" target="_blank" class="d-flex">
+                                <span class="icon-instagram-white mx-2 border border-2 rounded-circle"></span>
+                            </a>
+                            <a href="https://www.linkedin.com/company/parsiteb" target="_blank" class="d-flex">
+                                <div class="box-linkedin-in d-flex align-items-center justify-content-center border border-2 rounded-circle">
+                                    <i class="fa-brands fa-linkedin-in size-font-llg text-light"></i>
+                                </div>
+                            </a>
+                            <a href="https://twitter.com/parsitebco" target="_blank" class="d-flex">
+                                <div class="box-twitter d-flex align-items-center justify-content-center mx-2 border border-2 rounded-circle">
+                                    <i class="fa-brands fa-twitter size-font-lg text-light"></i>
+                                </div>
+                            </a>
+                            <a href="https://www.facebook.com/parsiteb" target="_blank" class="d-flex">
+                                <div class="box-facebook d-flex align-items-center justify-content-center border border-2 rounded-circle">
+                                    <i class="fa-brands fa-facebook-f size-font-lg text-light"></i>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="dropdown dropdown-language">
+                <a class="btn btn-edit-language btn-secondary py-1 border-0 d-flex align-items-center justify-content-end size-font-md-em px-1" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+                    <i class="icon-down fa-solid fa-angle-down size-font-md-em py-0"></i>
+                    <i class="icon-up fa-solid fa-angle-up size-font-md-em py-0"></i>
+                    <span class="mx-2 size-font-sm-em border-start ps-3 ps-lg-2">Persian</span>
+                    <span class="icon-persian rounded-circle"></span>
+                </a>
+                <ul class="dropdown-menu bg-transparent border-0 p-0 size-font-md-em" aria-labelledby="dropdownMenuLink">
+                    <li class="d-flex justify-content-center mt-1">
+                        <a class="dropdown-item ms-2 border-0 p-1 text-light d-flex justify-content-end align-items-center border-radius-sm" href="#">
+                            <span class="mx-2 size-font-sm-em">English</span>
+                            <span class="icon-english rounded-circle"></span>
+                        </a>
+                    </li>
+                    <li class="d-flex justify-content-center mt-1">
+                        <a class="dropdown-item ms-2 border-0 p-1 text-light d-flex justify-content-end align-items-center border-radius-sm" href="#">
+                            <span class="mx-2 size-font-sm-em">German</span>
+                            <span class="icon-german rounded-circle"></span>
+                        </a>
+                    </li>
+                    <li class="d-flex justify-content-center mt-1">
+                        <a class="dropdown-item ms-2 border-0 p-1 text-light d-flex justify-content-end align-items-center border-radius-sm" href="#">
+                            <span class="mx-2 size-font-sm-em">French</span>
+                            <span class="icon-france rounded-circle"></span>
+                        </a>
+                    </li>
+                    <li class="d-flex justify-content-center mt-1">
+                        <a class="dropdown-item ms-2 border-0 p-1 text-light d-flex justify-content-end align-items-center border-radius-sm" href="#">
+                            <span class="mx-2 size-font-sm-em">Turkish</span>
+                            <span class="icon-turkey rounded-circle"></span>
+                        </a>
+                    </li>
+                    <li class="d-flex justify-content-center mt-1">
+                        <a class="dropdown-item ms-2 border-0 p-1 text-light d-flex justify-content-end align-items-center border-radius-sm" href="#">
+                            <span class="mx-2 size-font-sm-em">Arabic</span>
+                            <span class="icon-saudi-arabia rounded-circle"></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        <div class="banner h-100 position-relative d-flex justify-content-center align-items-center">
+            <div class="box-video w-100 position-absolute">
+                <video autoplay loop muted>
+                    <source src="../../dist/media/parsiteb-professional.mp4" type="video/mp4">
+                </video>
+            </div>
+            <a href="parsiteb.html" class="d-flex justify-content-center align-items-center">
+                <span class="logo position-absolute"></span>
+            </a>
+        </div>
+    </header>
+
+    <main class="mt-4">
+        <div class="section-menu navbar d-flex justify-content-center">
+            <ul class="nav bg-gradient-blue border-radius-lg mt-3 box-shadow-sm overflow-hidden">
+                <li class="nav-item border-end">
+                    <a href="#" class="nav-link d-flex align-items-center justify-content-center fw-normal">
+                        <span class="icon-products d-block me-2"></span>
+                        <span>محصولات</span>
+                    </a>
+                </li>
+                <li class="nav-item border-end">
+                    <a href="#" class="nav-link d-flex align-items-center justify-content-center fw-normal">
+                        <span class="icon-permissions d-block me-2"></span>
+                        <span>مجوز ها</span>
+                    </a>
+                </li>
+                <li class="nav-item border-end">
+                    <a href="#" class="nav-link d-flex align-items-center justify-content-center fw-normal">
+                        <span class="icon-representation d-block me-2"></span>
+                        <span>نمایندگی ها</span>
+                    </a>
+                </li>
+                <li class="nav-item border-end">
+                    <a href="#" class="nav-link d-flex align-items-center justify-content-center fw-normal">
+                        <span class="icon-about-us d-block me-2"></span>
+                        <span>درباره ما</span>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link d-flex align-items-center justify-content-center fw-normal">
+                        <span class="icon-contact-us d-block me-2"></span>
+                        <span>تماس با ما</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="section-products mt-3 px-5 position-relative">
+            <div class="slider-products d-flex justify-content-center position-relative">
+                <div class="card card-product border-0 border-radius-lg box-shadow-sm bg-gray-light d-flex justify-content-between">
+                    <div class="card-header bg-transparent d-flex justify-content-center align-items-center position-relative border-0 pb-0 pt-0">
+                        <img src="../../dist/images/products/psychodigest.png" class="img-product mt-3" alt="سایکو دایجست">
+                        <img src="../../dist/images/products/plant-psychidigest.png" class="img-plant position-absolute top-0 end-0 m-2 mt-4" alt="پلنت">
+                    </div>
+                    <div class="card-body bg-transparentd d-flex p-2 py-0">
+                        <div class="description-product">
+                            <img src="../../dist/images/products/description-psychodigest.png" alt="سایکو دایجست مقطر فشرده 9 گیاه تقویت اعضارئیسه"/>
+                        </div>
+                        <div class="description-work-product">
+                            <div class="title-product mb-2 d-flex ms-2">
+                                <img src="../../dist/images/products/psychodigest-logo.png" alt="سایکو دایجست"/>
+                            </div>
+                            <div class="card-text">
+                                <ul class="list-group px-0 size-font-xs-em fw-normal">
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0"> - رفع افسردگی</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0"> - ریفلاکس اسید معده</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0"> - مشکلات عصبی - گوارشی</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0"> - تنظیم عملکرد اعضای اصلی</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 d-flex pt-0 pb-3">
+                        <a href="#" class="btn bg-gradient-blue me-3 text-light size-font-sm-em border-radius-sm box-shadow-sm border-0 btn-active">مشاهده محصول</a>
+                    </div>
+                </div>
+                <div class="card card-product border-0 border-radius-lg box-shadow-sm bg-gray-light d-flex justify-content-between">
+                    <div class="card-header bg-transparent d-flex justify-content-center align-items-center position-relative border-0 pb-0 pt-0">
+                        <img src="../../dist/images/products/shelliver.png" class="img-product mt-3" alt="شلیور">
+                        <img src="../../dist/images/products/plant-shelliver.png" class="img-plant position-absolute top-0 end-0 m-2 mt-4" alt="پلنت شلیور">
+                    </div>
+                    <div class="card-body bg-transparentd d-flex p-2 py-0">
+                        <div class="description-product">
+                            <img src="../../dist/images/products/description-shelliver.png" alt="شلیور مقطر فشرده گیاهی پاکسازی کبد و پوست"/>
+                        </div>
+                        <div class="description-work-product">
+                            <div class="title-product mb-2 d-flex ms-2">
+                                <img src="../../dist/images/products/shelliver-logo.png" alt="شلیور"/>
+                            </div>
+                            <div class="card-text">
+                                <ul class="list-group px-0 size-font-xs-em fw-normal">
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- تنظیم آنزیم های کبد</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- دفع چربی های زائد از کبد</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- رفع جوش ، لک و سایر مشکلات پوستی - کبدی</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 d-flex pt-0 pb-3">
+                        <a href="#" class="btn bg-gradient-blue me-3 text-light size-font-sm-em border-radius-sm box-shadow-sm border-0 btn-active">مشاهده محصول</a>
+                    </div>
+                </div>
+                <div class="card card-product border-0 border-radius-lg box-shadow-sm bg-gray-light d-flex justify-content-between">
+                    <div class="card-header bg-transparent d-flex justify-content-center align-items-center position-relative border-0 pb-0 pt-0">
+                        <img src="../../dist/images/products/cardiay.png" class="img-product mt-3" alt="کار دی ای">
+                        <img src="../../dist/images/products/plant-cardiay.png" class="img-plant position-absolute top-0 end-0 m-2 mt-4" alt="پلنت کار دی ای">
+                    </div>
+                    <div class="card-body bg-transparentd d-flex p-2 py-0">
+                        <div class="description-product">
+                            <img src="../../dist/images/products/description-cardiay.png" alt="کار دی ای مقطر فشرده 17 گیاه بازکننده عروق"/>
+                        </div>
+                        <div class="description-work-product">
+                            <div class="title-product mb-2 d-flex ms-2">
+                                <img src="../../dist/images/products/cardiay-logo.png" alt="کار دی ای"/>
+                            </div>
+                            <div class="card-text">
+                                <ul class="list-group px-0 size-font-xs-em fw-normal">
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- بازکننده عروق</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- نفوذ به اعماق مویرگ ها</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- تنظیم غلظت و فشار خون</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- تصفیه و پاکسازی خون از مواد زائد</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 d-flex pt-0 pb-3">
+                        <a href="#" class="btn bg-gradient-blue me-3 text-light size-font-sm-em border-radius-sm box-shadow-sm border-0 btn-active">مشاهده محصول</a>
+                    </div>
+                </div>
+                <div class="card card-product border-0 border-radius-lg box-shadow-sm bg-gray-light d-flex justify-content-between">
+                    <div class="card-header bg-transparent d-flex justify-content-center align-items-center position-relative border-0 pb-0 pt-0">
+                        <img src="../../dist/images/products/parsiteb5.png" class="img-product mt-3" alt="پارسی طب 5">
+                        <img src="../../dist/images/products/plant-parsiterb5.png" class="img-plant position-absolute top-0 end-0 m-2 mt-4" alt="پلنت پارسی طب 5">
+                    </div>
+                    <div class="card-body bg-transparentd d-flex p-2 py-0">
+                        <div class="description-product">
+                            <img src="../../dist/images/products/description-parsiteb5.png" alt="پارسی طب 5 مقطر فشرده 5 گیاه تقویت معده"/>
+                        </div>
+                        <div class="description-work-product">
+                            <div class="title-product mb-2 d-flex ms-2">
+                                <img src="../../dist/images/products/parsiteb5-logo.png" alt="پارسی طب 5"/>
+                            </div>
+                            <div class="card-text">
+                                <ul class="list-group px-0 size-font-xs-em fw-normal">
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- رفع دل پیچه و اسهال</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- تنظیم سیستم ایمنی بدن</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0 text-nowrap">- دفع رطوبت اضافی از دستگاه گوارش</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- گوارش و تقویت پرزهای معده</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 d-flex pt-0 pb-3">
+                        <a href="#" class="btn bg-gradient-blue me-3 text-light size-font-sm-em border-radius-sm box-shadow-sm border-0 btn-active">مشاهده محصول</a>
+                    </div>
+                </div>
+                <div class="card card-product border-0 border-radius-lg box-shadow-sm bg-gray-light d-flex justify-content-between">
+                    <div class="card-header bg-transparent d-flex justify-content-center align-items-center position-relative border-0 pb-0 pt-0">
+                        <img src="../../dist/images/products/parsiteb9.png" class="img-product mt-3" alt="پارسی طب 9">
+                        <img src="../../dist/images/products/plant-parsiteb9.png" class="img-plant position-absolute top-0 end-0 m-2 mt-4" alt="پلنت پارسی طب 9">
+                    </div>
+                    <div class="card-body bg-transparentd d-flex p-2 py-0">
+                        <div class="description-product">
+                            <img src="../../dist/images/products/description-parsiteb9.png" alt="پارسی طب 9 مقطر فشرده 9 گیاه ضد افسردگی"/>
+                        </div>
+                        <div class="description-work-product">
+                            <div class="title-product mb-2 d-flex ms-2">
+                                <img src="../../dist/images/products/parsiteb9-logo.png" alt="پارسی طب 9"/>
+                            </div>
+                            <div class="card-text">
+                                <ul class="list-group px-0 size-font-xs-em fw-normal">
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- رفع استرس و ترس بی مورد</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- بهبود کارکرد معده و گوارش</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- ایجاد نشاط و شادابی در روحیه</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- تنظیم مقدار خلط سودا در بدن</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 d-flex pt-0 pb-3">
+                        <a href="#" class="btn bg-gradient-blue me-3 text-light size-font-sm-em border-radius-sm box-shadow-sm border-0 btn-active">مشاهده محصول</a>
+                    </div>
+                </div>
+                <div class="card card-product border-0 border-radius-lg box-shadow-sm bg-gray-light d-flex justify-content-between">
+                    <div class="card-header bg-transparent d-flex justify-content-center align-items-center position-relative border-0 pb-0 pt-0">
+                        <img src="../../dist/images/products/parsiteb11.png" class="img-product mt-3" alt="پارسی طب 11">
+                        <img src="../../dist/images/products/plant-parsiteb11.png" class="img-plant position-absolute top-0 end-0 m-2 mt-4" alt="پلنت پارسی طب 11">
+                    </div>
+                    <div class="card-body bg-transparentd d-flex p-2 py-0">
+                        <div class="description-product">
+                            <img src="../../dist/images/products/description-parsiteb11.png" alt="پارسی طب 11 مقطر فشرده گیاهی پاکسازی مجاری تنفسی"/>
+                        </div>
+                        <div class="description-work-product">
+                            <div class="title-product mb-2 d-flex ms-2">
+                                <img src="../../dist/images/products/parsiteb11-logo.png" alt="پارسی طب 11"/>
+                            </div>
+                            <div class="card-text">
+                                <ul class="list-group px-0 size-font-xs-em fw-normal">
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- بهبود سرما خوردگید</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- آنفولانزا</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- سرفه و تنگی نفس</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 d-flex pt-0 pb-3">
+                        <a href="#" class="btn bg-gradient-blue me-3 text-light size-font-sm-em border-radius-sm box-shadow-sm border-0 btn-active">مشاهده محصول</a>
+                    </div>
+                </div>
+                <div class="card card-product border-0 border-radius-lg box-shadow-sm bg-gray-light d-flex justify-content-between">
+                    <div class="card-header bg-transparent d-flex justify-content-center align-items-center position-relative border-0 pb-0 pt-0">
+                        <img src="../../dist/images/products/ato-red.png" class="img-product mt-3" alt="آتو">
+                        <img src="../../dist/images/products/plant-ato-red.png" class="img-plant position-absolute top-0 end-0 m-2 mt-4" alt="پلنت آتو">
+                    </div>
+                    <div class="card-body bg-transparentd d-flex p-2 py-0">
+                        <div class="description-product">
+                            <img src="../../dist/images/products/description-ato-red.png" alt="شامپو آتو شامپو 7 گیاه آتو کنترل کننده ریزش  مو"/>
+                        </div>
+                        <div class="description-work-product">
+                            <div class="title-product mb-2 d-flex ms-2">
+                                <img src="../../dist/images/products/ato-red-logo.png" alt="آتو"/>
+                            </div>
+                            <div class="card-text">
+                                <ul class="list-group px-0 size-font-xs-em fw-normal">
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- کنترل کننده ریزش مو</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- کمک به رشد و تقویت مو</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- افزایش ضخامت مو</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- جلوگیری از ریزش مو</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 d-flex pt-0 pb-3">
+                        <a href="#" class="btn bg-gradient-blue me-3 text-light size-font-sm-em border-radius-sm box-shadow-sm border-0 btn-active">مشاهده محصول</a>
+                    </div>
+                </div>
+                <div class="card card-product border-0 border-radius-lg box-shadow-sm bg-gray-light d-flex justify-content-between">
+                    <div class="card-header bg-transparent d-flex justify-content-center align-items-center position-relative border-0 pb-0 pt-0">
+                        <img src="../../dist/images/products/ato-blue.png" class="img-product mt-3" alt="آتو">
+                        <img src="../../dist/images/products/plant-ato-blue.png" class="img-plant position-absolute top-0 end-0 m-2 mt-4" alt="پلنت آتو">
+                    </div>
+                    <div class="card-body bg-transparentd d-flex p-2 pe-0 py-0">
+                        <div class="description-product">
+                            <img src="../../dist/images/products/description-ato-blue.png" alt="شامپو آتو شامپو 7 گیاه آتو کنترل کننده ریزش  مو"/>
+                        </div>
+                        <div class="description-work-product">
+                            <div class="title-product mb-2 d-flex ms-2">
+                                <img src="../../dist/images/products/ato-blue-logo.png" alt="آتو"/>
+                            </div>
+                            <div class="card-text">
+                                <ul class="list-group px-0 size-font-xs-em fw-normal">
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- اکسیژن رسانی به پیاز مو</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- کاهش شکنندگی و حفظ لطافت مو</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- ترمیم گسیختگی کوتیکول مو</li>
+                                    <li class="list-group-item bg-transparent border-0 pt-0 ps-2 py-1 pe-0">- ترمیم ساقه موهای آسیب دیده</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 d-flex pt-0 pb-3">
+                        <a href="#" class="btn bg-gradient-blue me-3 text-light size-font-sm-em border-radius-sm box-shadow-sm border-0 btn-active">مشاهده محصول</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-comment-doctors mt-5 px-2 px-md-5">
+            <div class="slider-comment-doctors d-flex justify-content-center position-relative">
+                <div class="card border-0 border-radius-lg box-shadow-sm bg-gray-light">
+                    <div class="card-header bg-transparent border-0 p-0 d-flex justify-content-end">
+                        <div class="card-title title-doctor bg-gradient-secondary size-font-xs-em text-light p-2 px-3">
+                            دکتر غزاله رهنما
+                        </div>
+                    </div>
+                    <div class="card-body bg-transparent d-flex flex-column p-2 py-0">
+                        <p class="card-text m-0 mt-2 mt-lg-1 color-gray text-start">
+                            مقطر گیاهی سایکودایجست ترکیبی از 9 گیاه دارویی است که ماده موثره آنها در تعدیل و دفع انباشتگی خلط سودا نقش بسزایی دارند.
+                        </p>
+                        <div class="title-product d-flex justify-content-center position-absolute">
+                            <img src="../../dist/images/products/psychodigest-logo.png" alt="آتو"/>
+                        </div>
+                    </div>
+                </div>
+                <div class="card border-0 border-radius-lg box-shadow-sm bg-gray-light">
+                    <div class="card-header bg-transparent border-0 p-0 d-flex justify-content-end">
+                        <div class="card-title title-doctor bg-gradient-secondary size-font-xs-em text-light p-2 px-3">
+                            فاطمه کاظمی
+                        </div>
+                    </div>
+                    <div class="card-body bg-transparent d-flex flex-column p-2 py-0">
+                        <p class="card-text m-0 mt-2 mt-lg-1 color-gray text-start">
+                            بعد از چند دوره استفاده و رعایت موارد ذکر شده سلامتیم کامل برگشته و ممنونم
+                        </p>
+                        <div class="title-product d-flex justify-content-center position-absolute">
+                            <img src="../../dist/images/products/shelliver-logo.png" alt="آتو"/>
+                        </div>
+                    </div>
+                </div>
+                <div class="card border-0 border-radius-lg box-shadow-sm bg-gray-light">
+                    <div class="card-header bg-transparent border-0 p-0 d-flex justify-content-end">
+                        <div class="card-title title-doctor bg-gradient-secondary size-font-xs-em text-light p-2 px-3">
+                            دکتر غزاله رهنما
+                        </div>
+                    </div>
+                    <div class="card-body bg-transparent d-flex flex-column p-2 py-0">
+                        <p class="card-text m-0 mt-2 mt-lg-1 color-gray text-start">
+                            مقطر گیاهی سایکودایجست ترکیبی از 9 گیاه دارویی است که ماده موثره آنها در تعدیل و دفع انباشتگی خلط سودا نقش بسزایی دارند.
+                        </p>
+                        <div class="title-product d-flex justify-content-center position-absolute">
+                            <img src="../../dist/images/products/parsiteb5-logo.png" alt="آتو"/>
+                        </div>
+                    </div>
+                </div>
+                <div class="card border-0 border-radius-lg box-shadow-sm bg-gray-light">
+                    <div class="card-header bg-transparent border-0 p-0 d-flex justify-content-end">
+                        <div class="card-title title-doctor bg-gradient-secondary size-font-xs-em text-light p-2 px-3">
+                            دکتر غزاله رهنما
+                        </div>
+                    </div>
+                    <div class="card-body bg-transparent d-flex flex-column p-2 py-0">
+                        <p class="card-text m-0 mt-2 mt-lg-1 color-gray text-start">
+                            مقطر گیاهی سایکودایجست ترکیبی از 9 گیاه دارویی است که ماده موثره آنها در تعدیل و دفع انباشتگی خلط سودا نقش بسزایی دارند.
+                        </p>
+                        <div class="title-product d-flex justify-content-center position-absolute">
+                            <img src="../../dist/images/products/parsiteb5-logo.png" alt="آتو"/>
+                        </div>
+                    </div>
+                </div>
+                <div class="card border-0 border-radius-lg box-shadow-sm bg-gray-light">
+                    <div class="card-header bg-transparent border-0 p-0 d-flex justify-content-end">
+                        <div class="card-title title-doctor bg-gradient-secondary size-font-xs-em text-light p-2 px-3">
+                            دکتر غزاله رهنما
+                        </div>
+                    </div>
+                    <div class="card-body bg-transparent d-flex flex-column p-2 py-0">
+                        <p class="card-text m-0 mt-2 mt-lg-1 color-gray text-start">
+                            مقطر گیاهی سایکودایجست ترکیبی از 9 گیاه دارویی است که ماده موثره آنها در تعدیل و دفع انباشتگی خلط سودا نقش بسزایی دارند.
+                        </p>
+                        <div class="title-product d-flex justify-content-center position-absolute">
+                            <img src="../../dist/images/products/ato-red-logo.png" alt="آتو" class="img-ato"/>
+                        </div>
+                    </div>
+                </div>
+                <div class="card border-0 border-radius-lg box-shadow-sm bg-gray-light">
+                    <div class="card-header bg-transparent border-0 p-0 d-flex justify-content-end">
+                        <div class="card-title title-doctor bg-gradient-secondary size-font-xs-em text-light p-2 px-3">
+                            دکتر غزاله رهنما
+                        </div>
+                    </div>
+                    <div class="card-body bg-transparent d-flex flex-column p-2 py-0">
+                        <p class="card-text m-0 mt-2 mt-lg-1 color-gray text-start">
+                            مقطر گیاهی سایکودایجست ترکیبی از 9 گیاه دارویی است که ماده موثره آنها در تعدیل و دفع انباشتگی خلط سودا نقش بسزایی دارند.
+                        </p>
+                        <div class="title-product d-flex justify-content-center position-absolute">
+                            <img src="../../dist/images/products/ato-blue-logo.png" alt="آتو" class="img-ato"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="section-representation mt-5 alert alert-dark mb-5 p-3 border-0 rounded-0">
+            <div class="row gy-3 justify-content-center">
+                <div class="col-lg-5 d-flex justify-content-center">
+                    <div class="card px-2 card-representation border-0 border-radius-lg box-shadow-sm bg-gray-light">
+                        <div class="card-body bg-transparentd d-flex flex-column px-0 py-0">
+                            <div class="row justify-content-center">
+                                <div class="col-auto d-flex flex-column justify-content-center align-items-center px-0 py-3">
+                                    <strong class="size-font-xl color-gray text-nowrap">لیست نمایندگان فروش</strong>
+                                    <div class="box-phone-representation my-2 size-font-lg">
+                                        <i class="fa-solid fa-phone color-gray"></i>
+                                        <span>5340 - 917 - 912 (98+)</span>
+                                    </div>
+                                    <button type="button" class="btn bg-gradient-blue text-light border-0 size-font-sm border-radius-sm">مشاهده لیست نمایندگان فروش</button>
+                                </div>
+                                <div class="col-auto d-flex align-items-center px-0">
+                                    <span class="icon-map-iren d-block"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-5 d-flex justify-content-center">
+                    <div class="card px-2 card-representation border-0 border-radius-lg box-shadow-sm bg-gray-light">
+                        <div class="card-body bg-transparent d-flex flex-column px-0 py-0">
+                            <div class="row row justify-content-center">
+                                <div class="col-auto d-flex flex-column justify-content-center align-items-center px-0 py-3">
+                                    <strong class="size-font-xl color-gray text-nowrap mt-2">پذیرش و امور نمایندگان</strong>
+                                    <button type="button" class="btn bg-gradient-blue my-3 text-light border-0 size-font-sm border-radius-sm d-flex align-items-center">
+                                        <i class="fa-solid fa-phone text-light me-2"></i>
+                                        <span>2828 - 906 - 938 (+98)</span>
+                                    </button>
+                                </div>
+                                <div class="col-auto d-flex align-items-center ms-2 px-0">
+                                    <span class="icon-interaction d-block"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="video-Introduction-parsiteb">
+            <video autoplay loop muted>
+                <source src="../../dist/media/parsiteb-classic.mp4" type="video/mp4">
+            </video>
+        </div>
+        <section class="section-about-parsiteb px-5 position-relative">
+            <div class="card border-0 alert alert-secondary border-radius-lg box-shadow-sm">
+                <div class="card-header border-0 bg-transparent text-center p-0">
+                    <h2 class="size-font-xl-em">درباره پارسی طب</h2>
+                </div>
+                <div class="card-body p-0">
+                    <div class="card-text color-dark">
+                        <p class="size-font-sm">
+                            شرکت پارسی طب ، با بیش از ۱۰ سال سابقه موفق در حوزه سلامت، از پزشکان محترم علاقه مند به فعالیت در زمینه طب سنتی و مکمل دعوت به همکاری می نماید.
+                        </p>
+                        <p class="size-font-sm">
+                            شرکت دارویی پارسی طب شرکتی، متکی بر دانشی است که از سال ۱۳۹۱ با هدف تولید و فرآوری داروهای گیاهی و طبیعی فعالیت خود را آغاز نموده است. پارسی طب شرکتی است که ضمن پذیرش مسئولیت های اجتماعی خود در چارچوب مدیریتی متکی بر اخلاق، در پی ایجاد الگویی جهانی با هدف تولید و عرضه محصولاتی طبیعی و گیاهی در راستای ارتقای سلامت جامعه می باشد.
+                        </p>
+                        <p class="size-font-sm m-0">
+                            از مهمترین اهداف شرکت پارسی طب، تشخیص صحیح بیماری ها و حفاظت از مردم در برابر انواع مختلف بیماری های رایج با استفاده از سیستم مشاوره پزشکی و داروهای گیاهی تولیدی این شرکت می باشد. شرکت پارسی طب در راستای این اهداف تولید جدیدترین و کارآمدترین داروهای گیاهی دنیا را در آینده نزدیک سر لوحه کار خویش قرار داده است. تولید محصولات گیاهی برای درمان بیماری های کبدچرب، اعصاب و افسردگی، گرفتگی عروق و مشکلات گوارشی و غیره پارسی طب را به برندی سرشناس در حوزه طب سنتی تبدیل کرده است
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+
+    </footer>
+</div>
+
+<script src="../../node_modules/jquery/dist/jquery.min.js"></script>
+<script src="../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../../node_modules/slick-carousel/slick/slick.min.js"></script>
+<script src="../../src/js/parsiteb.js"></script>
+<script src="../../src/js/pages/home.js"></script>
+</body>
+</html>

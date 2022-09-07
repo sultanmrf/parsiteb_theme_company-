@@ -1,0 +1,153 @@
+
+/* background custom */
+.bg-gray-light{
+  background: $bg-gray-light ;
+}
+
+.bg-gradient-blue{
+  background: $bg-gradient-blue;
+}
+
+.bg-gradient-secondary{
+  background: $bg-gradient-secondary;
+}
+/* iso text color custom */
+.color-dark{
+  color: $bg-dark;
+}
+
+.color-gray{
+  color: $bg-gray;
+}
+/* font size custom */
+.size-font-xs {
+  font-size: $size-font-xs;
+}
+
+.size-font-xxs {
+  font-size: $size-font-xxs;
+}
+
+.size-font-sm {
+  font-size: $size-font-sm;
+}
+
+.size-font-md {
+  font-size: $size-font-md;
+}
+
+.size-font-lg {
+  font-size: $size-font-lg;
+}
+
+.size-font-llg {
+  font-size: $size-font-llg;
+}
+
+.size-font-xl {
+  font-size: $size-font-xl;
+}
+
+.size-font-xxl {
+  font-size: $size-font-xxl;
+}
+
+.size-font-xxs-em{
+  font-size: $size-font-xxs-em;
+}
+
+.size-font-xs-em{
+  font-size: $size-font-xs-em;
+}
+
+.size-font-sm-em{
+  font-size: $size-font-sm-em;
+}
+
+.size-font-md-em{
+  font-size: $size-font-md-em;
+}
+
+.size-font-lg-em{
+  font-size: $size-font-lg-em;
+}
+
+.size-font-llg-em{
+  font-size: $size-font-llg-em;
+}
+
+.size-font-xl-em{
+  font-size: $size-font-xl-em;
+}
+
+
+/* iso border-radius */
+.border-radius-sm{
+  border-radius: $border-radius-sm !important;
+}
+
+.border-radius-lg{
+  border-radius: $border-radius-lg !important;
+}
+/* iso shadow */
+.text-shadow{
+  text-shadow: 0 0.188rem 0.313rem rgba(0, 0, 0, 0.5);
+}
+
+.box-shadow-sm{
+  box-shadow: -1px 1px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+/* iso font weight */
+.fw-medium{
+  font-weight: 500;
+}
+
+.fw-bold-lg{
+  font-weight: 600;
+}
+/* iso margin */
+.ms-6{
+  margin-right: 0.25rem;
+}
+
+.my-6{
+  margin: 4rem 0 4rem 0;
+}
+/* iso padding */
+.px-12{
+  padding:0 0.75rem 0 0.75rem;
+}
+
+.px-16{
+  padding:0 1rem 0 1rem;
+}
+
+/* iso space text */
+.letter-space-sm{
+  letter-spacing: $letter-space-sm;
+}
+
+.letter-space-md{
+  letter-spacing: $letter-space-md;
+}
+
+/*iso line-height */
+
+.lh-md{
+  line-height: 1.8;
+}
+
+/* iso order */
+.order-6{
+  order: 6;
+}
+
+/* z-index */
+.z-index-last{
+  z-index: 1040;
+}
+
+.z-index-first{
+  z-index: 1;
+}

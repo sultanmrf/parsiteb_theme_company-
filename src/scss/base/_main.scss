@@ -1,0 +1,70 @@
+@import "../abstracts/variables";
+body{
+	font-family: IRANSans,'sans-serif';
+	font-weight: 500;
+	background: #fff;
+	color: $bg-dark;
+	overflow-x: hidden;
+}
+
+main{
+	background: $bg-gray-light;
+}
+
+header,
+main,
+footer{
+	font-size: 16px;
+}
+
+a{
+	color: $bg-dark;
+	text-decoration: none;
+}
+
+p{
+	line-height: 1.8;
+	font-weight: 400;
+	font-size: 0.875em;
+}
+
+.btn:focus{
+	box-shadow: unset !important;
+}
+
+.form-control{
+	&:focus{
+		box-shadow: unset;
+		outline: unset;
+		border: unset;
+	}
+}
+
+.btn-active:hover{
+	background: #f8f9fa;
+	color: #00619C !important;
+}
+
+/* style swiper button */
+.swiper-button-next,
+.swiper-button-prev{
+	width: 2.813em;
+	height: 2.813em;
+	background: $bg-gradient-blue;
+}
+
+.swiper-button-disabled{
+	pointer-events: visible !important;
+	background: $bg-secondary;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after{
+	content: '' !important;
+}
+
+.swiper-pagination-bullet-active{
+	width: 1.25em;
+	border-radius: 0.5em;
+	background: $bg-gradient-blue;
+}

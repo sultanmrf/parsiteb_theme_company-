@@ -1,0 +1,476 @@
+@charset "UTF-8";
+/**
+*   color
+*/
+/**
+*   size
+*/
+/* size rem */
+/* size em */
+/**
+* border-radius
+ */
+/**
+
+* border-color
+ */
+/**
+* spacing text
+ */
+/**
+* variable custom
+ */
+/**
+* size custom
+ */
+/* background custom */
+.bg-gray-light {
+  background: #F0F1F1;
+}
+
+.bg-gradient-blue {
+  background: linear-gradient(180deg, #258ECD 0%, #00619C 56.77%);
+}
+
+.bg-gradient-secondary {
+  background: linear-gradient(180deg, #77787A 0%, #58595B 100%);
+}
+
+/* iso text color custom */
+.color-dark {
+  color: #001A34;
+}
+
+.color-gray {
+  color: #58595B;
+}
+
+/* font size custom */
+.size-font-xs {
+  font-size: 0.75rem;
+}
+
+.size-font-xxs {
+  font-size: 0.625rem;
+}
+
+.size-font-sm {
+  font-size: 0.875rem;
+}
+
+.size-font-md {
+  font-size: 1rem;
+}
+
+.size-font-lg {
+  font-size: 1.125rem;
+}
+
+.size-font-llg {
+  font-size: 1.25rem;
+}
+
+.size-font-xl {
+  font-size: 1.563rem;
+}
+
+.size-font-xxl {
+  font-size: 2.188rem;
+}
+
+.size-font-xxs-em {
+  font-size: 0.625em;
+}
+
+.size-font-xs-em {
+  font-size: 0.75em;
+}
+
+.size-font-sm-em {
+  font-size: 0.875em;
+}
+
+.size-font-md-em {
+  font-size: 1em;
+}
+
+.size-font-lg-em {
+  font-size: 1.125em;
+}
+
+.size-font-llg-em {
+  font-size: 1.25em;
+}
+
+.size-font-xl-em {
+  font-size: 1.563em;
+}
+
+/* iso border-radius */
+.border-radius-sm {
+  border-radius: 10px !important;
+}
+
+.border-radius-lg {
+  border-radius: 24px !important;
+}
+
+/* iso shadow */
+.text-shadow {
+  text-shadow: 0 0.188rem 0.313rem rgba(0, 0, 0, 0.5);
+}
+
+.box-shadow-sm {
+  box-shadow: -1px 1px 4px 0 rgba(0, 0, 0, 0.25);
+}
+
+/* iso font weight */
+.fw-medium {
+  font-weight: 500;
+}
+
+.fw-bold-lg {
+  font-weight: 600;
+}
+
+/* iso margin */
+.ms-6 {
+  margin-right: 0.25rem;
+}
+
+.my-6 {
+  margin: 4rem 0 4rem 0;
+}
+
+/* iso padding */
+.px-12 {
+  padding: 0 0.75rem 0 0.75rem;
+}
+
+.px-16 {
+  padding: 0 1rem 0 1rem;
+}
+
+/* iso space text */
+.letter-space-sm {
+  letter-spacing: 4px;
+}
+
+.letter-space-md {
+  letter-spacing: 7px;
+}
+
+/*iso line-height */
+.lh-md {
+  line-height: 1.8;
+}
+
+/* iso order */
+.order-6 {
+  order: 6;
+}
+
+/* z-index */
+.z-index-last {
+  z-index: 1040;
+}
+
+.z-index-first {
+  z-index: 1;
+}
+
+/**
+*
+*	Name:			IRAN Sans-Serif Font
+*	Version:		5.0
+*	Author:			Moslem Ebrahimi (moslemebrahimi.com)
+*	Created on:		Dec 25, 2012
+*	Updated on:		Sep 01, 2017
+*	Website:		             http://fontiran.com
+*	Copyright:		Commercial/Proprietary Software
+--------------------------------------------------------------------------------------
+فونت های ایران سن سریف یک نرم افزار مالکیتی محسوب می شود. جهت آگاهی از قوانین استفاده از این فونت ها لطفا به وب سایت (فونت ایران دات کام) مراجعه نمایید
+--------------------------------------------------------------------------------------
+IRAN Sans-serif fonts are considered a proprietary software. To gain information about the laws regarding the use of these fonts, please visit www.fontiran.com
+--------------------------------------------------------------------------------------
+This set of fonts are used in this project under the license: (.....)
+--------------------------------------------------------------------------------------
+*
+**/
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: 900;
+  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Black.eot");
+  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Black.eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum)_Black.woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum)_Black.woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum)_Black.ttf") format("truetype");
+}
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: bold;
+  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Bold.eot");
+  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Bold.eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum)_Bold.woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum)_Bold.woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum)_Bold.ttf") format("truetype");
+}
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: 500;
+  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Medium.eot");
+  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Medium.eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum)_Medium.woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum)_Medium.woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum)_Medium.ttf") format("truetype");
+}
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: 300;
+  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Light.eot");
+  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Light.eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum)_Light.woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum)_Light.woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum)_Light.ttf") format("truetype");
+}
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: 200;
+  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_UltraLight.eot");
+  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_UltraLight.eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum)_UltraLight.woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum)_UltraLight.woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum)_UltraLight.ttf") format("truetype");
+}
+@font-face {
+  font-family: IRANSans;
+  font-style: normal;
+  font-weight: normal;
+  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum).eot");
+  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum).eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum).woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum).woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum).ttf") format("truetype");
+}
+/**
+*   color
+*/
+/**
+*   size
+*/
+/* size rem */
+/* size em */
+/**
+* border-radius
+ */
+/**
+
+* border-color
+ */
+/**
+* spacing text
+ */
+/**
+* variable custom
+ */
+/**
+* size custom
+ */
+body {
+  font-family: IRANSans, "sans-serif";
+  font-weight: 500;
+  background: #fff;
+  color: #001A34;
+  overflow-x: hidden;
+}
+
+main {
+  background: #F0F1F1;
+}
+
+header,
+main,
+footer {
+  font-size: 16px;
+}
+
+a {
+  color: #001A34;
+  text-decoration: none;
+}
+
+p {
+  line-height: 1.8;
+  font-weight: 400;
+  font-size: 0.875em;
+}
+
+.btn:focus {
+  box-shadow: unset !important;
+}
+
+.form-control:focus {
+  box-shadow: unset;
+  outline: unset;
+  border: unset;
+}
+
+.btn-active:hover {
+  background: #f8f9fa;
+  color: #00619C !important;
+}
+
+/* style swiper button */
+.swiper-button-next,
+.swiper-button-prev {
+  width: 2.813em;
+  height: 2.813em;
+  background: linear-gradient(180deg, #258ECD 0%, #00619C 56.77%);
+}
+
+.swiper-button-disabled {
+  pointer-events: visible !important;
+  background: #77787A;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  content: "" !important;
+}
+
+.swiper-pagination-bullet-active {
+  width: 1.25em;
+  border-radius: 0.5em;
+  background: linear-gradient(180deg, #258ECD 0%, #00619C 56.77%);
+}
+
+.size-18, .icon-instagram-white, .icon-telegram-white {
+  width: 1.125em;
+  height: 1.125em;
+}
+
+.size-20, .icon-saudi-arabia, .icon-turkey, .icon-france, .icon-german, .icon-english, .icon-persian {
+  width: 1.25em;
+  height: 1.25em;
+}
+
+.size-24, .icon-search {
+  width: 1.5em;
+  height: 1.5em;
+}
+
+.size-25, .icon-location {
+  width: 1.563em;
+  height: 1.563em;
+}
+
+.size-60, .icon-products, .icon-permissions, .icon-representation, .icon-about-us, .icon-contact-us {
+  width: 3.8em;
+  height: 3.8em;
+}
+
+.icon-persian {
+  background: url("../../../dist/images/icons/persian.png") no-repeat;
+}
+
+.icon-english {
+  background: url("../../../dist/images/icons/english.png") no-repeat;
+}
+
+.icon-german {
+  background: url("../../../dist/images/icons/german.png") no-repeat;
+}
+
+.icon-france {
+  background: url("../../../dist/images/icons/france.png") no-repeat;
+}
+
+.icon-turkey {
+  background: url("../../../dist/images/icons/turkey.png") no-repeat;
+}
+
+.icon-saudi-arabia {
+  background: url("../../../dist/images/icons/saudi-arabia.png") no-repeat;
+}
+
+.icon-search {
+  background: url("../../../dist/images/icons/search.png") no-repeat;
+}
+
+.icon-telegram-white {
+  padding: 14px;
+  background: url("../../../dist/images/icons/telegram-white.png") center no-repeat;
+}
+
+.icon-instagram-white {
+  padding: 14px;
+  background: url("../../../dist/images/icons/instgram-white.png") center no-repeat;
+}
+
+.icon-location {
+  background: url("../../../dist/images/icons/location.png") center no-repeat;
+}
+
+.icon-contact-us {
+  background: url("../../../dist/images/icons/contact-us.png") center no-repeat;
+}
+
+.icon-about-us {
+  background: url("../../../dist/images/icons/about-us.png") center no-repeat;
+}
+
+.icon-representation {
+  background: url("../../../dist/images/icons/representation.png") center no-repeat;
+}
+
+.icon-permissions {
+  background: url("../../../dist/images/icons/permissions.png") center no-repeat;
+}
+
+.icon-products {
+  background: url("../../../dist/images/icons/products.png") center no-repeat;
+}
+
+.icon-map-iren {
+  width: 8.25em;
+  height: 7.25em;
+  background: url("../../../dist/images/icons/map-iran.png") center no-repeat;
+}
+
+.icon-interaction {
+  width: 7em;
+  height: 7em;
+  background: url("../../../dist/images/icons/interaction.png") center no-repeat;
+}
+
+header {
+  height: 12.688rem;
+}
+header .navbar {
+  z-index: 9;
+}
+header .navbar #offcanvasMenu {
+  width: 18.75rem;
+  height: 36rem;
+  border-radius: 0 0 0 24px;
+}
+header .navbar #offcanvasMenu .icons-social-network div {
+  width: 31px;
+  height: 31px;
+  padding: 6px 8px 6px 8px;
+}
+header .navbar .dropdown-language .btn, header .navbar .dropdown-language .dropdown-item {
+  background: rgba(88, 89, 91, 0.6);
+  width: 124px;
+  height: 24px;
+}
+header .navbar .dropdown-language .dropdown-menu {
+  right: -22px;
+  min-width: 160px;
+}
+header .navbar .dropdown-language .btn-edit-language .icon-up {
+  display: none;
+}
+header .navbar .dropdown-language .btn-edit-language.show .icon-down {
+  display: none;
+}
+header .navbar .dropdown-language .btn-edit-language.show .icon-up {
+  display: block;
+}
+header .banner video {
+  max-height: 12.75rem;
+}
+header .banner .logo {
+  width: 123px;
+  height: 73px;
+  background: url("../../../dist/images/logo.png");
+}
+
+/*# sourceMappingURL=parsiteb.css.map */
