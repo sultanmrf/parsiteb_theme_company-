@@ -6,15 +6,18 @@ video{
 	object-fit: cover;
 	filter: brightness(0.5);
 }
+.nav-link:hover{
+	color: #00619C !important;
+}
 .section-products{
 	.card{
 		width: $size-336;
 		height: 27.5em;
-		margin-left: 40px;
+		margin-left: $size-40;
 	}
 
 	.card-body{
-	  direction: rtl;
+		direction: rtl;
 	}
 
 	.slick-list{
@@ -32,7 +35,7 @@ video{
 	.card{
 		width: $size-336;
 		height: 8.688em;
-		margin-left: 40px;
+		margin-left: $size-40;
 	}
 
 	.slick-list{
@@ -62,47 +65,48 @@ video{
 		}
 	}
 }
+
 .section-representation{
 	.card-representation{
 		width: 27.75em;
-		height: 11.563em;
 	}
 }
+
 .section-menu{
 	.nav{
 		width: 68.5em;
-	    .nav-item{
-		    transition: ease-in-out .4s;
-		    a{
-			    color: $bg-light;
-		    }
-		    width: 13.7em;
-		    &:hover{
-			    background: $bg-light;
-			    a{
-				    color: #00619C;
-				    & .icon-products{
-					    background: url("../../../dist/images/icons/product-blue.png") center no-repeat;
-				    }
-				    & .icon-permissions{
-					    background: url("../../../dist/images/icons/permissions-blue.png") center no-repeat;
-				    }
-				    & .icon-representation{
-					    background: url("../../../dist/images/icons/representation-blue.png") center no-repeat;
-				    }
-				    & .icon-representation{
-					    background: url("../../../dist/images/icons/representation-blue.png") center no-repeat;
-				    }
-				    & .icon-contact-us{
-					    background: url("../../../dist/images/icons/contact-us-blue.png") center no-repeat;
-				    }
-				    & .icon-about-us{
-					    background: url("../../../dist/images/icons/about-us-blue.png") center no-repeat;
-				    }
-			    }
+		.nav-item{
+			transition: ease-in-out .4s;
+			a{
+				color: $bg-light;
+			}
+			width: 13.7em;
+			&:hover{
+				background: $bg-light;
+				a{
+					color: #00619C;
+					& .icon-products{
+						background: url("../../../dist/images/icons/product-blue.png") center no-repeat;
+					}
+					& .icon-permissions{
+						background: url("../../../dist/images/icons/permissions-blue.png") center no-repeat;
+					}
+					& .icon-representation{
+						background: url("../../../dist/images/icons/representation-blue.png") center no-repeat;
+					}
+					& .icon-representation{
+						background: url("../../../dist/images/icons/representation-blue.png") center no-repeat;
+					}
+					& .icon-contact-us{
+						background: url("../../../dist/images/icons/contact-us-blue.png") center no-repeat;
+					}
+					& .icon-about-us{
+						background: url("../../../dist/images/icons/about-us-blue.png") center no-repeat;
+					}
+				}
 
-		    }
-	    }
+			}
+		}
 	}
 }
 
@@ -116,8 +120,22 @@ video{
 	top: -36px;
 }
 
-/* slider section style */
+.section-lisensie {
+	.card {
+		top: -2.063em;
+	}
+}
 
+.bg-banner-parsiteb{
+	width: 100%;
+	height: 26.125em;
+	background: url("../../../dist/images/paesiteb-banner.png") no-repeat;
+	background-size: 100% 26.125em;
+	top: -1.563em;
+}
+
+
+/* slider section style */
 .slick-track{
 	padding: 10px 0 10px 0;
 }
@@ -166,6 +184,7 @@ video{
 }
 
 .slick-dots{
+	direction: rtl;
 	li{
 		margin: 0;
 		& button:before{

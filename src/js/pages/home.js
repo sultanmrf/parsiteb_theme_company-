@@ -4,21 +4,14 @@ $(document).ready(function (){
         slidesToShow: 3,
         touchMove: true,
         arrows: true,
+        rtl: false,
         responsive: [
             {
-                breakpoint: 1400,
-                settings: {
-                    arrows: false,
-                    centerMode: true,
-                    slidesToShow: 3,
-                    variableWidth: false
-                }
-            },
-            {
-                breakpoint: 992,
+                breakpoint: 1200,
                 settings: {
                     arrows: false,
                     dots: true,
+                    touchMove: true,
                     centerMode: true,
                     variableWidth: true,
                     slidesToShow: 1
@@ -34,18 +27,10 @@ $(document).ready(function (){
         arrows: true,
         responsive: [
             {
-                breakpoint: 1400,
+                breakpoint: 1200,
                 settings: {
                     arrows: false,
-                    centerMode: true,
-                    slidesToShow: 3,
-                    variableWidth: false
-                }
-            },
-            {
-                breakpoint: 992,
-                settings: {
-                    arrows: false,
+                    touchMove: true,
                     dots: true,
                     centerMode: true,
                     variableWidth: true,

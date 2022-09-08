@@ -28,10 +28,14 @@ video {
   filter: brightness(0.5);
 }
 
+.nav-link:hover {
+  color: #00619C !important;
+}
+
 .section-products .card {
   width: 21em !important;
   height: 27.5em;
-  margin-left: 40px;
+  margin-left: 2.5em;
 }
 .section-products .card-body {
   direction: rtl;
@@ -49,7 +53,7 @@ video {
 .section-comment-doctors .card {
   width: 21em !important;
   height: 8.688em;
-  margin-left: 40px;
+  margin-left: 2.5em;
 }
 .section-comment-doctors .slick-list {
   width: 68.75em;
@@ -76,7 +80,6 @@ video {
 
 .section-representation .card-representation {
   width: 27.75em;
-  height: 11.563em;
 }
 
 .section-menu .nav {
@@ -120,6 +123,18 @@ video {
 
 .section-about-parsiteb {
   top: -36px;
+}
+
+.section-lisensie .card {
+  top: -2.063em;
+}
+
+.bg-banner-parsiteb {
+  width: 100%;
+  height: 26.125em;
+  background: url("../../../dist/images/paesiteb-banner.png") no-repeat;
+  background-size: 100% 26.125em;
+  top: -1.563em;
 }
 
 /* slider section style */
@@ -167,6 +182,9 @@ video {
   content: "\f054" !important;
 }
 
+.slick-dots {
+  direction: rtl;
+}
 .slick-dots li {
   margin: 0;
 }

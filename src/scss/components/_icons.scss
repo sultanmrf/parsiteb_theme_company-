@@ -1,6 +1,6 @@
-.size-18{
-	width: 1.125em;
-	height: 1.125em;
+.size-32{
+	width: 2em;
+	height: 2em;
 }
 
 .size-20{
@@ -21,6 +21,18 @@
 .size-60{
 	width: 3.8em;
 	height: 3.8em;
+}
+
+.logo-white{
+	width: 7.688em;
+	height: 4.563em;
+	background: url("../../../dist/images/logo-white.png") no-repeat;
+}
+
+.logo-dark{
+	width: 4.938em;
+	height: 2.75em;
+	background: url("../../../dist/images/logo-dark.png") no-repeat;
 }
 
 .icon-persian{
@@ -59,15 +71,53 @@
 }
 
 .icon-telegram-white{
-	@extend .size-18;
-	padding: 14px;
+	@extend .size-32;
 	background: url("../../../dist/images/icons/telegram-white.png") center no-repeat;
 }
 
 .icon-instagram-white{
-	@extend .size-18;
-	padding: 14px;
+	@extend .size-32;
 	background: url("../../../dist/images/icons/instgram-white.png") center no-repeat;
+}
+
+.icon-twitter-white{
+	@extend .size-32;
+	background: url("../../../dist/images/icons/twitter-white.png") center no-repeat;
+}
+
+.icon-linkedin-in-white{
+	@extend .size-32;
+	background: url("../../../dist/images/icons/linkdin-white.png") center no-repeat;
+}
+
+.icon-facebook-white {
+	@extend .size-32;
+	background: url("../../../dist/images/icons/facebook-white.png") center no-repeat;
+}
+
+.icon-telegram-dark{
+	@extend .size-32;
+	background: url("../../../dist/images/icons/telegram-dark.png") center no-repeat;
+}
+
+.icon-instagram-dark{
+	@extend .size-32;
+	background: url("../../../dist/images/icons/instegram-dark.png") center no-repeat;
+}
+
+.icon-twitter-dark{
+	@extend .size-32;
+	background: url("../../../dist/images/icons/twitter-dark.png") center no-repeat;
+}
+
+.icon-linkedin-in-dark{
+	@extend .size-32;
+	background: url("../../../dist/images/icons/linkdin-dark.png") center no-repeat;
+}
+
+.icon-facebook-dark{
+	@extend .size-32;
+	background: url("../../../dist/images/icons/facebook-dark.png") center no-repeat;
 }
 
 .icon-location{

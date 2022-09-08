@@ -38,7 +38,7 @@
 
 /* iso text color custom */
 .color-dark {
-  color: #001A34;
+  color: #001A34 !important;
 }
 
 .color-gray {
@@ -108,11 +108,11 @@
 
 /* iso border-radius */
 .border-radius-sm {
-  border-radius: 10px !important;
+  border-radius: 10px;
 }
 
 .border-radius-lg {
-  border-radius: 24px !important;
+  border-radius: 24px;
 }
 
 /* iso shadow */
@@ -331,9 +331,9 @@ p {
   background: linear-gradient(180deg, #258ECD 0%, #00619C 56.77%);
 }
 
-.size-18, .icon-instagram-white, .icon-telegram-white {
-  width: 1.125em;
-  height: 1.125em;
+.size-32, .icon-facebook-dark, .icon-linkedin-in-dark, .icon-twitter-dark, .icon-instagram-dark, .icon-telegram-dark, .icon-facebook-white, .icon-linkedin-in-white, .icon-twitter-white, .icon-instagram-white, .icon-telegram-white {
+  width: 2em;
+  height: 2em;
 }
 
 .size-20, .icon-saudi-arabia, .icon-turkey, .icon-france, .icon-german, .icon-english, .icon-persian {
@@ -354,6 +354,18 @@ p {
 .size-60, .icon-products, .icon-permissions, .icon-representation, .icon-about-us, .icon-contact-us {
   width: 3.8em;
   height: 3.8em;
+}
+
+.logo-white {
+  width: 7.688em;
+  height: 4.563em;
+  background: url("../../../dist/images/logo-white.png") no-repeat;
+}
+
+.logo-dark {
+  width: 4.938em;
+  height: 2.75em;
+  background: url("../../../dist/images/logo-dark.png") no-repeat;
 }
 
 .icon-persian {
@@ -385,13 +397,43 @@ p {
 }
 
 .icon-telegram-white {
-  padding: 14px;
   background: url("../../../dist/images/icons/telegram-white.png") center no-repeat;
 }
 
 .icon-instagram-white {
-  padding: 14px;
   background: url("../../../dist/images/icons/instgram-white.png") center no-repeat;
+}
+
+.icon-twitter-white {
+  background: url("../../../dist/images/icons/twitter-white.png") center no-repeat;
+}
+
+.icon-linkedin-in-white {
+  background: url("../../../dist/images/icons/linkdin-white.png") center no-repeat;
+}
+
+.icon-facebook-white {
+  background: url("../../../dist/images/icons/facebook-white.png") center no-repeat;
+}
+
+.icon-telegram-dark {
+  background: url("../../../dist/images/icons/telegram-dark.png") center no-repeat;
+}
+
+.icon-instagram-dark {
+  background: url("../../../dist/images/icons/instegram-dark.png") center no-repeat;
+}
+
+.icon-twitter-dark {
+  background: url("../../../dist/images/icons/twitter-dark.png") center no-repeat;
+}
+
+.icon-linkedin-in-dark {
+  background: url("../../../dist/images/icons/linkdin-dark.png") center no-repeat;
+}
+
+.icon-facebook-dark {
+  background: url("../../../dist/images/icons/facebook-dark.png") center no-repeat;
 }
 
 .icon-location {
@@ -439,21 +481,16 @@ header .navbar {
 header .navbar #offcanvasMenu {
   width: 18.75rem;
   height: 36rem;
-  border-radius: 0 0 0 24px;
-}
-header .navbar #offcanvasMenu .icons-social-network div {
-  width: 31px;
-  height: 31px;
-  padding: 6px 8px 6px 8px;
+  border-radius: 0 0 0 1.5em;
 }
 header .navbar .dropdown-language .btn, header .navbar .dropdown-language .dropdown-item {
   background: rgba(88, 89, 91, 0.6);
-  width: 124px;
-  height: 24px;
+  width: 7.75em;
+  height: 1.5em;
 }
 header .navbar .dropdown-language .dropdown-menu {
-  right: -22px;
-  min-width: 160px;
+  right: -1.375em;
+  min-width: 10em;
 }
 header .navbar .dropdown-language .btn-edit-language .icon-up {
   display: none;
@@ -467,10 +504,10 @@ header .navbar .dropdown-language .btn-edit-language.show .icon-up {
 header .banner video {
   max-height: 12.75rem;
 }
-header .banner .logo {
-  width: 123px;
-  height: 73px;
-  background: url("../../../dist/images/logo.png");
+
+footer .logo {
+  filter: brightness(0%);
+  background: url("../../../dist/images/logo-dark.png");
 }
 
 /*# sourceMappingURL=parsiteb.css.map */

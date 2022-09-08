@@ -13,7 +13,7 @@
 }
 /* iso text color custom */
 .color-dark{
-  color: $bg-dark;
+  color: $bg-dark !important;
 }
 
 .color-gray{
@@ -83,11 +83,11 @@
 
 /* iso border-radius */
 .border-radius-sm{
-  border-radius: $border-radius-sm !important;
+  border-radius: $border-radius-sm ;
 }
 
 .border-radius-lg{
-  border-radius: $border-radius-lg !important;
+  border-radius: $border-radius-lg;
 }
 /* iso shadow */
 .text-shadow{

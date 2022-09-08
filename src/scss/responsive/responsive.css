@@ -1,4 +1,5 @@
-@media screen and (min-width: 992px) {
+/* variable */
+@media screen and (min-width: 62em) {
   html {
     font-size: 1.25rem;
   }
@@ -12,9 +13,31 @@
     background: rgba(88, 89, 91, 0.6);
   }
 }
-@media screen and (max-width: 992px) {
+@media screen and (max-width: 62em) {
   .section-products .swiper-slide {
     width: 334px !important;
+  }
+  .section-representation .card-representation .icon-interaction {
+    width: 4.625em;
+    height: 4.625em;
+    background-size: 4.625em 4.625em;
+  }
+  .section-representation .card-representation .icon-map-iren {
+    width: 6.25em;
+    height: 5.625em;
+    background-size: 6.25em 5.625em;
+  }
+  .section-lisensie .card {
+    border-radius: unset;
+    background: #d3d3d4;
+  }
+  .section-lisensie img {
+    width: 3.75em;
+    height: 3.75em;
+  }
+  .bg-banner-parsiteb {
+    height: 15em;
+    background-size: 100% 15em;
   }
 }
 

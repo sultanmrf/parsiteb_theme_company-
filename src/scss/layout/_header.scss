@@ -1,3 +1,4 @@
+$size-31 : 1.938em;
 header{
 	height: 12.688rem;
 	.navbar{
@@ -6,26 +7,19 @@ header{
 		#offcanvasMenu{
 			width: 18.75rem;
 			height: 36rem;
-            border-radius: 0 0 0 24px;
-			.icons-social-network{
-				div{
-					width: 31px;
-					height: 31px;
-					padding: 6px 8px 6px 8px;
-				}
-			}
+            border-radius: 0 0 0 $size-24;
 		}
 
 		.dropdown-language{
 			.btn,.dropdown-item{
 				background: rgba(88, 89, 91, 0.6);
-				width: 124px;
-				height: 24px;
+				width: 7.75em;
+				height: $size-24;
 			}
 
 			.dropdown-menu{
-				right: -22px;
-				min-width: 160px;
+				right: -1.375em;
+				min-width: 10em;
 			}
 
 			.btn-edit-language {
@@ -46,11 +40,6 @@ header{
 	.banner{
 		video{
 			max-height: 12.75rem;
-		}
-		.logo{
-			width: 123px;
-			height: 73px;
-			background: url("../../../dist/images/logo.png");
 		}
 	}
 }
