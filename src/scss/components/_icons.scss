@@ -18,9 +18,9 @@
 	height: 1.563em;
 }
 
-.size-60{
-	width: 3.8em;
-	height: 3.8em;
+.size-48{
+	width: 3em;
+	height: 3em;
 }
 
 .logo-white{
@@ -126,27 +126,27 @@
 }
 
 .icon-contact-us{
-	@extend .size-60;
+	@extend .size-48;
 	background: url("../../../dist/images/icons/contact-us.png") center no-repeat;
 }
 
 .icon-about-us{
-	@extend .size-60;
+	@extend .size-48;
 	background: url("../../../dist/images/icons/about-us.png") center no-repeat;
 }
 
 .icon-representation{
-	@extend .size-60;
+	@extend .size-48;
 	background: url("../../../dist/images/icons/representation.png") center no-repeat;
 }
 
 .icon-permissions{
-	@extend .size-60;
+	@extend .size-48;
 	background: url("../../../dist/images/icons/permissions.png") center no-repeat;
 }
 
 .icon-products{
-	@extend .size-60;
+	@extend .size-48;
 	background: url("../../../dist/images/icons/products.png") center no-repeat;
 }
 

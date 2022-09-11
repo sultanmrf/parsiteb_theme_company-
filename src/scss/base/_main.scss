@@ -1,4 +1,3 @@
-@import "../abstracts/variables";
 body{
 	font-family: IRANSans,'sans-serif';
 	font-weight: 500;
@@ -22,6 +21,10 @@ a{
 	text-decoration: none;
 }
 
+a:hover{
+	color: $bg-blue !important;
+}
+
 p{
 	line-height: 1.8;
 	font-weight: 400;
@@ -43,6 +46,13 @@ p{
 .btn-active:hover{
 	background: #f8f9fa;
 	color: #00619C !important;
+}
+
+.scroll-top{
+	left: 4%;
+	bottom: 1.60em;
+	width: 2em;
+	height: 2em;
 }
 
 /* style swiper button */

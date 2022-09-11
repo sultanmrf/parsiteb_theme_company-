@@ -1,6 +1,6 @@
 $size-31 : 1.938em;
 header{
-	height: 12.688rem;
+	height: 30.7em;
 	.navbar{
 		z-index: 9;
 
@@ -10,16 +10,25 @@ header{
             border-radius: 0 0 0 $size-24;
 		}
 
+		a:hover{
+			background: #f8f9fa;
+		}
+
 		.dropdown-language{
 			.btn,.dropdown-item{
 				background: rgba(88, 89, 91, 0.6);
 				width: 7.75em;
 				height: $size-24;
+				&:hover{
+					background:rgba(88, 89, 91, 1);
+					color: #f8f9fa !important;
+				}
 			}
 
 			.dropdown-menu{
 				right: -1.375em;
 				min-width: 10em;
+
 			}
 
 			.btn-edit-language {
@@ -38,8 +47,9 @@ header{
 		}
 	}
 	.banner{
-		video{
-			max-height: 12.75rem;
+		height: 30.7em;
+		video,.box-video{
+			max-height: 30.7em;
 		}
 	}
 }

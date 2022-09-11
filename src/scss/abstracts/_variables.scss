@@ -6,7 +6,8 @@ $bg-gray-light : #F0F1F1;
 $bg-secondary : #77787A;
 $bg-gray: #58595B;
 $bg-light: #f8f9fa;
-$bg-gradient-blue: linear-gradient(180deg, #258ECD 0%, #00619C 56.77%);
+$bg-blue: #00619C;
+$bg-gradient-blue: linear-gradient(180deg, #258ECD 0%, $bg-blue 56.77%);
 $bg-gradient-secondary: linear-gradient(180deg, $bg-secondary 0%, $bg-gray 100%);
 /**
 *   size

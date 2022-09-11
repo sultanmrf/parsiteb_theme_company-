@@ -239,30 +239,6 @@ This set of fonts are used in this project under the license: (.....)
   src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum).eot");
   src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum).eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum).woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum).woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum).ttf") format("truetype");
 }
-/**
-*   color
-*/
-/**
-*   size
-*/
-/* size rem */
-/* size em */
-/**
-* border-radius
- */
-/**
-
-* border-color
- */
-/**
-* spacing text
- */
-/**
-* variable custom
- */
-/**
-* size custom
- */
 body {
   font-family: IRANSans, "sans-serif";
   font-weight: 500;
@@ -286,6 +262,10 @@ a {
   text-decoration: none;
 }
 
+a:hover {
+  color: #00619C !important;
+}
+
 p {
   line-height: 1.8;
   font-weight: 400;
@@ -305,6 +285,13 @@ p {
 .btn-active:hover {
   background: #f8f9fa;
   color: #00619C !important;
+}
+
+.scroll-top {
+  left: 4%;
+  bottom: 1.6em;
+  width: 2em;
+  height: 2em;
 }
 
 /* style swiper button */
@@ -351,9 +338,9 @@ p {
   height: 1.563em;
 }
 
-.size-60, .icon-products, .icon-permissions, .icon-representation, .icon-about-us, .icon-contact-us {
-  width: 3.8em;
-  height: 3.8em;
+.size-48, .icon-products, .icon-permissions, .icon-representation, .icon-about-us, .icon-contact-us {
+  width: 3em;
+  height: 3em;
 }
 
 .logo-white {
@@ -473,7 +460,7 @@ p {
 }
 
 header {
-  height: 12.688rem;
+  height: 30.7em;
 }
 header .navbar {
   z-index: 9;
@@ -483,10 +470,17 @@ header .navbar #offcanvasMenu {
   height: 36rem;
   border-radius: 0 0 0 1.5em;
 }
+header .navbar a:hover {
+  background: #f8f9fa;
+}
 header .navbar .dropdown-language .btn, header .navbar .dropdown-language .dropdown-item {
   background: rgba(88, 89, 91, 0.6);
   width: 7.75em;
   height: 1.5em;
+}
+header .navbar .dropdown-language .btn:hover, header .navbar .dropdown-language .dropdown-item:hover {
+  background: rgb(88, 89, 91);
+  color: #f8f9fa !important;
 }
 header .navbar .dropdown-language .dropdown-menu {
   right: -1.375em;
@@ -501,8 +495,11 @@ header .navbar .dropdown-language .btn-edit-language.show .icon-down {
 header .navbar .dropdown-language .btn-edit-language.show .icon-up {
   display: block;
 }
-header .banner video {
-  max-height: 12.75rem;
+header .banner {
+  height: 30.7em;
+}
+header .banner video, header .banner .box-video {
+  max-height: 30.7em;
 }
 
 footer .logo {
