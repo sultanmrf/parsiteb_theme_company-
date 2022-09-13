@@ -22,32 +22,21 @@
 /**
 * size custom
  */
-video {
-  width: 100%;
-  object-fit: cover;
-  filter: brightness(0.5);
-}
-
 .section-products .card {
-  width: 21em !important;
   height: 27.5em;
-  margin-left: 2.5em;
+  margin-left: 44px;
 }
-.section-products .card-body {
-  direction: rtl;
+.section-products .card .img-product {
+  width: 14.375em;
+  height: 13.125em;
 }
 .section-products .slick-list {
   width: 68.75em;
   height: 30em;
-}
-
-.slider-comment-doctors,
-.slider-products {
-  direction: ltr;
+  animation-delay: 1s;
 }
 
 .section-comment-doctors .card {
-  width: 21em !important;
   height: 8.688em;
   margin-left: 2.5em;
 }
@@ -79,7 +68,7 @@ video {
 }
 
 .section-menu .nav {
-  width: 68.5em;
+  width: 68.499em;
 }
 .section-menu .nav .nav-item {
   transition: ease-in-out 0.4s;
@@ -131,73 +120,6 @@ video {
   background: url("../../../dist/images/paesiteb-banner-lg.png") no-repeat;
   background-size: 100% 26.125em;
   top: -1.563em;
-}
-
-/* slider section style */
-.slick-track {
-  padding: 10px 0 10px 0;
-}
-
-.slick-next,
-.slick-prev {
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-}
-.slick-next:before,
-.slick-prev:before {
-  font-family: "Font Awesome 6 Free";
-  font-weight: 900;
-  font-size: 27px;
-  color: #fff;
-  opacity: 1;
-}
-
-.slick-prev:before {
-  content: "\f053" !important;
-}
-
-.slick-arrow {
-  background: linear-gradient(180deg, #258ECD 0%, #00619C 56.77%);
-}
-.slick-arrow:hover, .slick-arrow:focus {
-  background: linear-gradient(180deg, #258ECD 0%, #00619C 56.77%);
-}
-
-[dir=rtl] .slick-prev {
-  right: auto;
-  left: -23px;
-}
-
-[dir=rtl] .slick-next {
-  right: -25px;
-  left: auto;
-}
-
-.slick-next:before {
-  content: "\f054" !important;
-}
-
-.slick-dots {
-  direction: rtl;
-}
-.slick-dots li {
-  margin: 0;
-}
-.slick-dots li button:before {
-  font-size: 8px;
-  line-height: 23px;
-  color: #C4C4C4;
-  opacity: 1;
-}
-.slick-dots .slick-active button {
-  width: 20px !important;
-  height: unset !important;
-  border-radius: 0.5rem;
-  background: linear-gradient(180deg, #258ECD 0%, #00619C 56.77%) !important;
-}
-.slick-dots .slick-active button:before {
-  content: " " !important;
 }
 
 /*# sourceMappingURL=home.css.map */

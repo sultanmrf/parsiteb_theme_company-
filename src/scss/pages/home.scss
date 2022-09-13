@@ -1,37 +1,24 @@
 @import "../../scss/abstracts/variables";
 
-$size-336: 21em !important;
-video{
-	width: 100%;
-	object-fit: cover;
-	filter: brightness(0.5);
-}
-
 .section-products{
 	.card{
-		width: $size-336;
 		height: 27.5em;
-		margin-left: $size-40;
-	}
-
-	.card-body{
-		direction: rtl;
+		margin-left: 44px;
+		.img-product{
+			width: 14.375em;
+			height: 13.125em;
+		}
 	}
 
 	.slick-list{
 		width: 68.75em;
 		height: 30em;
+		animation-delay: 1s;
 	}
-}
-
-.slider-comment-doctors,
-.slider-products{
-	direction: ltr;
 }
 
 .section-comment-doctors{
 	.card{
-		width: $size-336;
 		height: 8.688em;
 		margin-left: $size-40;
 	}
@@ -72,7 +59,7 @@ video{
 
 .section-menu{
 	.nav{
-		width: 68.5em;
+		width: 68.499em;
 		.nav-item{
 			transition: ease-in-out .4s;
 			a{
@@ -130,76 +117,4 @@ video{
 	background: url("../../../dist/images/paesiteb-banner-lg.png") no-repeat;
 	background-size: 100% 26.125em;
 	top: -1.563em;
-}
-
-
-/* slider section style */
-.slick-track{
-	padding: 10px 0 10px 0;
-}
-
-.slick-next,
-.slick-prev{
-	width: 48px;
-	height: 48px;
-	border-radius: 50%;
-	&:before{
-		font-family: "Font Awesome 6 Free";
-		font-weight: 900;
-		font-size: 27px;
-		color: #fff;
-		opacity: 1;
-	}
-}
-
-.slick-prev{
-	&:before{
-		content: "\f053" !important;
-	}
-}
-
-.slick-arrow{
-	background: $bg-gradient-blue;
-	&:hover,&:focus{
-		background: $bg-gradient-blue;
-	}
-}
-
-[dir='rtl'] .slick-prev{
-	right: auto;
-	left: -23px;
-}
-
-[dir='rtl'] .slick-next{
-	right: -25px;
-	left: auto;
-}
-
-.slick-next{
-	&:before{
-		content: "\f054" !important;
-	}
-}
-
-.slick-dots{
-	direction: rtl;
-	li{
-		margin: 0;
-		& button:before{
-			font-size: 8px;
-			line-height: 23px;
-			color: #C4C4C4;
-			opacity: 1;
-		}
-	}
-	.slick-active button {
-		width: 20px !important;
-		height: unset !important;
-		border-radius: 0.5rem;
-		background: $bg-gradient-blue !important;
-
-		&:before {
-			content: " " !important;
-		}
-	}
 }

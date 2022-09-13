@@ -15,10 +15,23 @@ $size-992 : 62em;
 			background: rgba(88, 89, 91, 0.6);
 		}
 	}
+	.section-all-products{
+		.row{
+			div{
+				padding: 0 0 0 44px;
+			}
+		}
+	}
 }
 @media screen and (max-width: $size-992) {
 	.size-h-203{
 		height: 12.688em;
+	}
+	.size-h-50{
+		height: 3.125em;
+	}
+	.size-w-50{
+		width: 3.625em;
 	}
 	header{
 		@extend .size-h-203;
@@ -53,9 +66,21 @@ $size-992 : 62em;
 			border-radius: unset;
 			background: #d3d3d4;
 		}
-		img{
-			width: $size-60;
-			height: $size-60;
+		.lionesses-1{
+			@extend .size-w-50;
+			height: $size-24;
+		}
+		.lionesses-2{
+			@extend .size-w-50;
+			@extend .size-h-50;
+		}
+		.lionesses-3{
+			width: 2.375em;
+			@extend .size-h-50;
+		}
+		.lionesses-4{
+			width: 2.625em;
+			@extend .size-h-50;
 		}
 	}
 	.bg-banner-parsiteb{
@@ -76,8 +101,13 @@ $size-992 : 62em;
 
 		}
 	}
-	.bg-banner-parsiteb{
-		background: url("../../../dist/images/parsiteb-banner-sm.png") no-repeat;
-	}
+    .px-90{
+	    padding: 0 12px 0 12px;
+    }
 }
 
+@media screen and (max-width: 576px) {
+	.bg-banner-parsiteb{
+		background: url("../../../dist/images/parsiteb-banner-sm.png") center no-repeat;
+	}
+}

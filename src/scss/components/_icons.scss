@@ -161,3 +161,8 @@
 	height: 7em;
 	background: url("../../../dist/images/icons/interaction.png") center no-repeat;
 }
+
+.icon-download{
+	@extend .size-24;
+	background: url("../../../dist/images/icons/downlaod.png") center no-repeat;
+}

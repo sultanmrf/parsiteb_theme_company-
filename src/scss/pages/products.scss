@@ -1,0 +1,27 @@
+@import "../../scss/abstracts/variables";
+
+.section-all-products {
+	.card {
+		height: 8em;
+		img {
+			width: 7.75em;
+			height: 7em;
+		}
+	}
+}
+
+section{
+	h2{
+		border-right: 2px solid;
+	}
+}
+
+.slider-psycho-digest{
+	.slick-active button {
+		background: $bg-pink-dark !important;
+	}
+}
+
+.card-text{
+	height: 72px;
+}
