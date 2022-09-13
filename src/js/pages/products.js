@@ -23,8 +23,6 @@ $(document).ready(function (){
         setAnimateTag(".section-description-product-for-sales-representatives",['animate__animated','animate__bounceInUp','animate__slower']);
     });
 
-    // hideText(".section-description-product-for-sales-representatives .card-text",600);
-
     $(".continuation-text").click(function (){
         let val_expended = $(this).attr('aria-expanded');
         debugger;
