@@ -33,6 +33,9 @@
   .section-all-products .row div {
     padding: 0 0 0 44px;
   }
+  .offcanvas-backdrop {
+    display: none;
+  }
 }
 @media screen and (max-width: 62em) {
   .size-h-203, header .banner, header {

@@ -15,4 +15,8 @@ $(document).ready(function (){
         setAnimateTag(".footer-links",['animate__animated', 'animate__fadeInUp','animate-delay-1-5s']);
         setAnimateTag(".footer-way-communicational",['animate__animated', 'animate__fadeInUp','animate__delay-2s']);
     });
+
+    $(window).on('load', function (ss) {
+        $(".box-loader").addClass(["opacity-0","z-index-ziro"]);
+    });
 });

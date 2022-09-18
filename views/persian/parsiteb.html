@@ -19,6 +19,11 @@
     <link href="../../src/scss/responsive/responsive.css" rel="stylesheet">
 </head>
 <body>
+<div class="box-loader">
+    <div class="loader">
+        <div class="loader-lines"></div>
+    </div>
+</div>
 <div class="container-xxl px-0">
     <!-- section header start -->
     <header class="w-100 z-index-first position-relative animate__animated animate__fadeInDown">
@@ -26,7 +31,7 @@
             <div class="menu-lg d-none d-lg-flex">
                 <ul class="nav justify-content-end align-items-center">
                     <li class="nav-item">
-                        <a href="#" class="nav-link text-light px-2 py-1 border-radius-sm">صفحه اصلی</a>
+                        <a href="parsiteb.html" class="nav-link text-light px-2 py-1 border-radius-sm">صفحه اصلی</a>
                     </li>
                     <li class="nav-item ms-2">
                         <a href="#" class="nav-link text-light px-2 py-1 border-radius-sm">تماس با ما</a>
@@ -35,7 +40,7 @@
                         <a href="#" class="nav-link text-light px-2 py-1 border-radius-sm">درباره ما</a>
                     </li>
                     <li class="nav-item ms-2">
-                        <a href="#" class="nav-link text-light px-2 py-1 border-radius-sm">لیست محصولات</a>
+                        <a href="products.html" class="nav-link text-light px-2 py-1 border-radius-sm">لیست محصولات</a>
                     </li>
                     <li class="nav-item ms-2">
                         <a href="#" class="nav-link text-light px-2 py-1 border-radius-sm">مجوزها و گواهی نامه ها</a>
@@ -45,14 +50,14 @@
                     </li>
                 </ul>
             </div>
-            <button class="btn-menu btn d-block d-lg-none px-0 border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasMenu" aria-controls="offcanvasMenu">
+            <button class="btn-menu btn d-flex d-lg-none px-0 border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvas_menu" aria-controls="offcanvas_menu">
                 <i class="fa-solid fa-bars text-light size-font-xl"></i>
             </button>
-            <div class="offcanvas offcanvas-start bg-dark text-light border-radius-bottom-right" tabindex="-1" id="offcanvasMenu" aria-labelledby="offcanvasMenuLabel">
+            <div class="offcanvas offcanvas-start bg-dark text-light border-radius-bottom-right" tabindex="-1" id="offcanvas_menu">
                 <div class="offcanvas-header d-flex flex-row-reverse p-1 pe-3">
                     <div class="input-group w-75">
-                        <input type="text" class="form-control size-font-md fw-normal border-0 py-2" placeholder="جستجو" aria-label="search" aria-describedby="basic-addon1">
-                        <div class="input-group-text bg-white border-0" id="basic-addon1">
+                        <input type="text" class="form-control size-font-md fw-normal border-0 py-2" placeholder="جستجو" aria-label="search">
+                        <div class="input-group-text bg-white border-0">
                             <button type="button" class="btn p-0 border-0">
                                 <span class="icon-search d-block"></span>
                             </button>
@@ -63,7 +68,7 @@
                 <div class="offcanvas-body d-flex flex-column justify-content-between px-2">
                     <ul class="list-links-menu list-group size-font-sm fw-medium px-0">
                         <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
-                            <a href="parsiteb.html" class="text-light px-2 py-1 border-radius-sm">صفحه اصلی</a>
+                            <a href="../parsiteb.html" class="text-light px-2 py-1 border-radius-sm">صفحه اصلی</a>
                         </li>
                         <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
                             <a href="" class="text-light px-2 py-1 border-radius-sm">تماس با ما</a>
@@ -115,13 +120,13 @@
                 </div>
             </div>
             <div class="dropdown dropdown-language">
-                <a class="btn btn-edit-language btn-secondary py-1 border-0 d-flex align-items-center justify-content-end size-font-md-em px-1" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+                <a class="btn btn-edit-language btn-secondary py-1 border-0 d-flex align-items-center justify-content-end size-font-md-em px-1" href="#" role="button" id="dropdown_menu_link" data-bs-toggle="dropdown" aria-expanded="false">
                     <i class="icon-down fa-solid fa-angle-down size-font-md-em py-0"></i>
                     <i class="icon-up fa-solid fa-angle-up size-font-md-em py-0"></i>
                     <span class="mx-2 size-font-sm-em border-start ps-3 ps-lg-2 fw-medium">Persian</span>
                     <span class="icon-persian rounded-circle"></span>
                 </a>
-                <ul class="dropdown-menu bg-transparent border-0 p-0 fw-medium size-font-md-em" aria-labelledby="dropdownMenuLink">
+                <ul class="dropdown-menu bg-transparent border-0 p-0 fw-medium size-font-md-em" aria-labelledby="dropdown_menu_link">
                     <li class="d-flex justify-content-center mt-1">
                         <a class="dropdown-item ms-2 border-0 p-1 text-light d-flex justify-content-end align-items-center border-radius-sm" href="#">
                             <span class="mx-2 size-font-sm-em">English</span>
@@ -157,7 +162,7 @@
         </nav>
         <div class="banner position-relative d-flex justify-content-center align-items-center">
             <div class="box-video w-100 position-absolute">
-                <video autoplay loop muted>
+                <video autoplay loop muted preload="auto">
                     <source src="../../dist/media/parsiteb-professional.mp4" type="video/mp4">
                 </video>
             </div>
@@ -368,7 +373,7 @@
                 </div>
                 <div class="card card-product border-0 border-radius-lg box-shadow-sm bg-gray-light ">
                     <div class="card-header bg-transparent d-flex justify-content-center align-items-center position-relative border-0 pb-0 pt-0">
-                        <img src="../../dist/images/products/ato-red.png" class="img-product mt-3" alt="آتو">
+                        <img src="../../dist/images/products/ato-seven-plants.png" class="img-product mt-3" alt="آتو">
                         <img src="../../dist/images/products/plant-ato-red.png" class="img-plant position-absolute top-0 end-0 m-2 mt-4" alt="پلنت آتو">
                     </div>
                     <div class="card-body bg-transparentd d-flex p-2 py-0">
@@ -377,7 +382,7 @@
                         </div>
                         <div class="description-work-product">
                             <div class="title-product mb-2 d-flex ms-2">
-                                <img src="../../dist/images/products/ato-red-logo.png" alt="آتو"/>
+                                <img src="../../dist/images/products/ato-seven-plants-logo.png" alt="آتو"/>
                             </div>
                             <div class="card-text">
                                 <ul class="list-group px-0 size-font-xs-em fw-normal">
@@ -395,7 +400,7 @@
                 </div>
                 <div class="card card-product border-0 border-radius-lg box-shadow-sm bg-gray-light ">
                     <div class="card-header bg-transparent d-flex justify-content-center align-items-center position-relative border-0 pb-0 pt-0">
-                        <img src="../../dist/images/products/ato-blue.png" class="img-product mt-3" alt="آتو">
+                        <img src="../../dist/images/products/ato-five-plants.png" class="img-product mt-3" alt="آتو">
                         <img src="../../dist/images/products/plant-ato-blue.png" class="img-plant position-absolute top-0 end-0 m-2 mt-4" alt="پلنت آتو">
                     </div>
                     <div class="card-body bg-transparentd d-flex p-2 pe-0 py-0">
@@ -404,7 +409,7 @@
                         </div>
                         <div class="description-work-product">
                             <div class="title-product mb-2 d-flex ms-2">
-                                <img src="../../dist/images/products/ato-blue-logo.png" alt="آتو"/>
+                                <img src="../../dist/images/products/ato-five-plants-logo.png" alt="آتو"/>
                             </div>
                             <div class="card-text">
                                 <ul class="list-group px-0 size-font-xs-em fw-normal">
@@ -495,7 +500,7 @@
                             مقطر گیاهی سایکودایجست ترکیبی از 9 گیاه دارویی است که ماده موثره آنها در تعدیل و دفع انباشتگی خلط سودا نقش بسزایی دارند.
                         </p>
                         <div class="title-product d-flex justify-content-center position-absolute">
-                            <img src="../../dist/images/products/ato-red-logo.png" alt="آتو" class="img-ato"/>
+                            <img src="../../dist/images/products/ato-seven-plants-logo.png" alt="آتو" class="img-ato"/>
                         </div>
                     </div>
                 </div>
@@ -510,7 +515,7 @@
                             مقطر گیاهی سایکودایجست ترکیبی از 9 گیاه دارویی است که ماده موثره آنها در تعدیل و دفع انباشتگی خلط سودا نقش بسزایی دارند.
                         </p>
                         <div class="title-product d-flex justify-content-center position-absolute">
-                            <img src="../../dist/images/products/ato-blue-logo.png" alt="آتو" class="img-ato"/>
+                            <img src="../../dist/images/products/ato-five-plants-logo.png" alt="آتو" class="img-ato"/>
                         </div>
                     </div>
                 </div>
@@ -558,7 +563,7 @@
             </div>
         </div>
         <div class="video-Introduction-parsiteb animated opacity-0" id="video_Introduction_parsiteb" data-class_name="video-Introduction-parsiteb">
-            <video autoplay loop muted>
+            <video autoplay loop muted preload="auto">
                 <source src="../../dist/media/parsiteb-classic.mp4" type="video/mp4">
             </video>
         </div>

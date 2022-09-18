@@ -23,17 +23,17 @@ $(document).ready(function (){
         setAnimateTag(".section-description-product-for-sales-representatives",['animate__animated','animate__bounceInUp','animate__slower']);
     });
 
-    $(".continuation-text").click(function (){
-        let val_expended = $(this).attr('aria-expanded');
-        debugger;
-        if (val_expended == 'true') {
-            $(this).attr('aria-expanded',false);
-            $(this).parents('.card').find(".card-text").removeClass("h-100");
-            $(this).text('ادامه مطلب');
-        } else {
-            $(this).attr('aria-expanded',true);
-            $(this).parents('.card').find(".card-text").addClass("h-100");
-            $(this).text('بستن ادامه');
-        }
-    })
+    if(check_size_media(900,false)){
+        $(".continuation-text").click(function (){
+            $(this).parents('.card').find(".card-text").toggleClass('show');
+            let val_expended = $(this).attr('aria-expanded');
+            if (val_expended == 'true') {
+                $(this).attr('aria-expanded',false);
+                $(this).text('ادامه مطلب');
+            } else {
+                $(this).attr('aria-expanded',true);
+                $(this).text('بستن ادامه');
+            }
+        })
+    }
 });

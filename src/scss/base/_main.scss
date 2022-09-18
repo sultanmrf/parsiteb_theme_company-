@@ -3,6 +3,7 @@ body{
 	font-weight: 500;
 	background: #fff;
 	color: $bg-dark;
+	overflow-y: scroll !important;
 	overflow-x: hidden;
 }
 
@@ -25,14 +26,44 @@ a:hover{
 	color: $bg-blue !important;
 }
 
-p{
+.line-height-medium{
 	line-height: 1.8;
+}
+
+p{
+	@extend .line-height-medium;
 	font-weight: 400;
 	font-size: 14px;
 }
 
 h1{
+	@extend .line-height-medium;
 	font-size: 24px;
+}
+
+h2{
+	@extend .line-height-medium;
+	font-size: 22px;
+}
+
+h3{
+	@extend .line-height-medium;
+	font-size: 20px;
+}
+
+h4{
+	@extend .line-height-medium;
+	font-size: 18px;
+}
+
+h5{
+	@extend .line-height-medium;
+	font-size: 16px;
+}
+
+h6{
+	@extend .line-height-medium;
+	font-size: 14px;
 }
 
 .btn:focus{
@@ -69,7 +100,6 @@ video{
 .card-comment-doctor{
   width: $size-336;
 }
-
 
 /* slider section style */
 .slick-track{
@@ -139,5 +169,114 @@ video{
 		&:before {
 			content: " " !important;
 		}
+	}
+}
+
+
+/* section loader */
+.box-loader{
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: $bg-gray;
+	z-index: 10000;
+	transition: 0.6s ease-in;
+}
+
+.loader {
+	background-image: url("../../../dist/images/parsiteb-logo-dark.png");
+	background-size: 3.125em;
+	background-repeat: no-repeat;
+	background-position: center 70%;
+	top: 45%;
+	width: 6.25em;
+	position: fixed;
+	height: 6.25em;
+	left: 45%;
+	z-index: 1070;
+	-webkit-transform: rotate(0deg);
+	-moz-transform: rotate(0deg);
+}
+
+.loader-lines {
+	display: block;
+	position: relative;
+	left: 24%;
+	top: 47%;
+	width: 9.375em;
+	height: 9.375em;
+	margin: -75px 0 0 -75px;
+	border-radius: 50%;
+	border: 3px solid transparent;
+	border-top-color: #1f85c4;
+	-webkit-animation: spin 2s linear infinite;
+	animation: spin 2s linear infinite;
+	z-index: 1071;
+}
+
+.loader-lines:before {
+	content: "";
+	position: absolute;
+	top: 5px;
+	left: 5px;
+	right: 5px;
+	bottom: 5px;
+	border-radius: 50%;
+	border: 3px solid transparent;
+	border-top-color: #50b848;
+	-webkit-animation: spin 3s linear infinite;
+	animation: spin 3s linear infinite;
+}
+
+.loader-lines:after {
+	content: "";
+	position: absolute;
+	top: 15px;
+	left: 15px;
+	right: 15px;
+	bottom: 15px;
+	border-radius: 50%;
+	border: 3px solid transparent;
+	border-top-color: #ffcd09;
+	-webkit-animation: spin 1.5s linear infinite;
+	animation: spin 1.5s linear infinite;
+}
+
+.loader-logo {
+	display: block;
+	position: absolute;
+	left: 48%;
+	top: 46%;
+	background: url("../../../dist/images/parsiteb-logo-dark.png") no-repeat center center;
+	z-index: 1071;
+}
+
+@-webkit-keyframes spin {
+	0% {
+		-webkit-transform: rotate(0deg);
+		-ms-transform: rotate(0deg);
+		transform: rotate(0deg);
+	}
+
+	100% {
+		-webkit-transform: rotate(360deg);
+		-ms-transform: rotate(360deg);
+		transform: rotate(360deg);
+	}
+}
+
+@keyframes spin {
+	0% {
+		-webkit-transform: rotate(0deg);
+		-ms-transform: rotate(0deg);
+		transform: rotate(0deg);
+	}
+
+	100% {
+		-webkit-transform: rotate(360deg);
+		-ms-transform: rotate(360deg);
+		transform: rotate(360deg);
 	}
 }

@@ -1,0 +1,10 @@
+@import "classes";
+@mixin active-btn-product($color){
+	color: $color !important;
+	background: $bg-light !important;
+    @extend .box-shadow-sm;
+}
+
+@mixin set-bg-slick-dots-slider($color){
+	background: $color !important;
+}

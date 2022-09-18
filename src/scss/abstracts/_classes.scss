@@ -24,8 +24,8 @@
   background: $bg-red;
 }
 
-.bg-gray-dark{
-  background: $bg-gray-dark;
+.bg-gray{
+  background: $bg-gray;
 }
 
 .bg-green{
@@ -61,8 +61,8 @@
   color: $bg-red;
 }
 
-.text-gray-dark{
-  color: $bg-gray-dark;
+.text-gray{
+  color: $bg-gray;
 }
 
 .text-green{
@@ -157,35 +157,35 @@
 
 /* border color custom */
 .border-pink-dark{
-  border-color: $bg-pink-dark;
+  border-color: $bg-pink-dark !important;
 }
 
 .border-orange{
-  border-color: $bg-orange;
+  border-color: $bg-orange !important;
 }
 
 .border-red{
-  border-color: $bg-red;
+  border-color: $bg-red !important;
 }
 
-.border-gray-dark{
-  border-color: $bg-gray-dark;
+.border-gray{
+  border-color: $bg-gray !important;
 }
 
 .border-green{
-  border-color: $bg-green;
+  border-color: $bg-green !important;
 }
 
 .border-blue-dark{
-  border-color: $bg-blue-dark;
+  border-color: $bg-blue-dark !important;
 }
 
 .border-red-dark{
-  border-color: $bg-red-dark;
+  border-color: $bg-red-dark !important;
 }
 
 .border-purple{
-  border-color: $bg-purple;
+  border-color: $bg-purple !important;
 }
 
 /* shadow custom*/
@@ -246,6 +246,10 @@
   z-index: 1;
 }
 
+.z-index-ziro{
+  z-index: -1 !important;
+}
+
 /* animation delay custom */
 .animate-delay-1-5s{
   animation-delay: 1.5s;
@@ -265,4 +269,9 @@
 
 .animate-slow-1-7s{
   animation-duration: 1.7s;
+}
+
+/* ltr */
+.ltr{
+  direction: ltr;
 }

@@ -1,4 +1,5 @@
 @import "../../scss/abstracts/variables";
+@import "../../scss/abstracts/mixins";
 
 .section-all-products {
 	.card {
@@ -16,12 +17,74 @@ section{
 	}
 }
 
-.slider-psycho-digest{
-	.slick-active button {
-		background: $bg-pink-dark !important;
+.section-details-product{
+	.slick-list{
+		width: 296px;
 	}
 }
 
-.card-text{
-	height: 72px;
+
+@mixin set-color-slick-btn($color,$class){
+	#{$class} {
+		.slick-active button {
+			background: $color !important;
+		}
+	}
+}
+
+@include set-color-slick-btn($bg-pink-dark,".slider-psycho-digest");
+@include set-color-slick-btn($bg-orange,".slider-shelliver");
+@include set-color-slick-btn($bg-red,".slider-cardiay");
+@include set-color-slick-btn($bg-green,".slider-parsiteb5");
+@include set-color-slick-btn($bg-blue-dark,".slider-parsiteb9");
+@include set-color-slick-btn($bg-gray,".slider-parsiteb11");
+@include set-color-slick-btn($bg-red-dark,".slider-ato-five-plants");
+
+.description-product{
+	height: 83px;
+}
+
+.description-product.show{
+	height: auto;
+}
+
+.btn-buy-product{
+	transition: 0.2s ease-in-out;
+	height: 3rem;
+}
+
+.btn-active-psycho-digest:hover{
+	@include active-btn-product($bg-pink-dark);
+}
+
+.btn-active-shelliver:hover{
+	@include active-btn-product($bg-orange);
+}
+
+.btn-active-cardiay:hover{
+	@include active-btn-product($bg-red);
+}
+
+.btn-active-parsiteb5:hover{
+	@include active-btn-product($bg-green);
+}
+
+.btn-active-parsiteb11:hover{
+	@include active-btn-product($bg-gray);
+}
+
+.btn-active-parsiteb9:hover{
+	@include active-btn-product($bg-blue-dark);
+}
+
+.btn-active-ato-seven-plants:hover{
+	@include active-btn-product($bg-red-dark);
+}
+
+.btn-active-ato-five-plants:hover{
+	@include active-btn-product($bg-purple);
+}
+
+.offcanvas-title{
+	border-bottom: 1px solid;
 }

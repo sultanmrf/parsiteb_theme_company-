@@ -22,6 +22,9 @@ $size-992 : 62em;
 			}
 		}
 	}
+	.offcanvas-backdrop{
+		display: none;
+	}
 }
 @media screen and (max-width: $size-992) {
 	.size-h-203{

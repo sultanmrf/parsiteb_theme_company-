@@ -1,5 +1,5 @@
 function getScrollTopTag(tag){
-    let number_decrease_of_tag = 790; /* برای اینکه مقدار اسکرول از مقدار فاصله تا تگ کمی بیشتر جلو بیوفته این مقدار بهش میدیم */
+    let number_decrease_of_tag = 800; /* برای اینکه مقدار اسکرول از مقدار فاصله تا تگ کمی بیشتر جلو بیوفته این مقدار بهش میدیم */
     let scrolled = $(window).scrollTop();
     let offsetTop = Math.abs(tag.offset().top - number_decrease_of_tag);
     return {
@@ -23,5 +23,15 @@ function hideText(target,length_show_text){
             $(this).html(text.substr(0, length_show_text) + ' ...');
         }
     })
+}
+
+function check_size_media(min_width,max_width){
+    if(min_width === false){
+        return window.matchMedia("(max-width: " + max_width + "px)").matches;
+    }else if(max_width === false) {
+        return window.matchMedia("(min-width: " + min_width + "px)").matches;
+    }else {
+        return window.matchMedia("(min-width: " + min_width + "px) and (max-width: " +  max_width + "px)").matches;
+    }
 }
 
