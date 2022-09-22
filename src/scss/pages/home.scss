@@ -62,13 +62,13 @@
 		.nav-item{
 			transition: ease-in-out .4s;
 			a{
-				color: $bg-light;
+				color: $color-light;
 			}
 			width: 13.7em;
 			&:hover{
-				background: $bg-light;
+				background: $color-light;
 				a{
-					color: $bg-blue;
+					color: $color-blue;
 					& .icon-products{
 						background: url("../../../dist/images/icons/product-blue.png") center no-repeat;
 					}

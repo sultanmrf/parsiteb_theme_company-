@@ -32,13 +32,14 @@ section{
 	}
 }
 
-@include set-color-slick-btn($bg-pink-dark,".slider-psycho-digest");
-@include set-color-slick-btn($bg-orange,".slider-shelliver");
-@include set-color-slick-btn($bg-red,".slider-cardiay");
-@include set-color-slick-btn($bg-green,".slider-parsiteb5");
-@include set-color-slick-btn($bg-blue-dark,".slider-parsiteb9");
-@include set-color-slick-btn($bg-gray,".slider-parsiteb11");
-@include set-color-slick-btn($bg-red-dark,".slider-ato-five-plants");
+@include set-color-slick-btn($color-pink-dark,".slider-psycho-digest");
+@include set-color-slick-btn($color-orange,".slider-shelliver");
+@include set-color-slick-btn($color-red,".slider-cardiay");
+@include set-color-slick-btn($color-green,".slider-parsiteb5");
+@include set-color-slick-btn($color-blue-dark,".slider-parsiteb9");
+@include set-color-slick-btn($color-gray,".slider-parsiteb11");
+@include set-color-slick-btn($color-purple,".slider-ato-five-plants");
+@include set-color-slick-btn($color-red-dark,".slider-ato-seven-plants");
 
 .description-product{
 	height: 83px;
@@ -54,35 +55,35 @@ section{
 }
 
 .btn-active-psycho-digest:hover{
-	@include active-btn-product($bg-pink-dark);
+	@include active-btn-product($color-pink-dark);
 }
 
 .btn-active-shelliver:hover{
-	@include active-btn-product($bg-orange);
+	@include active-btn-product($color-orange);
 }
 
 .btn-active-cardiay:hover{
-	@include active-btn-product($bg-red);
+	@include active-btn-product($color-red);
 }
 
 .btn-active-parsiteb5:hover{
-	@include active-btn-product($bg-green);
+	@include active-btn-product($color-green);
 }
 
 .btn-active-parsiteb11:hover{
-	@include active-btn-product($bg-gray);
+	@include active-btn-product($color-gray);
 }
 
 .btn-active-parsiteb9:hover{
-	@include active-btn-product($bg-blue-dark);
+	@include active-btn-product($color-blue-dark);
 }
 
 .btn-active-ato-seven-plants:hover{
-	@include active-btn-product($bg-red-dark);
+	@include active-btn-product($color-red-dark);
 }
 
 .btn-active-ato-five-plants:hover{
-	@include active-btn-product($bg-purple);
+	@include active-btn-product($color-purple);
 }
 
 .offcanvas-title{

@@ -1,7 +1,7 @@
 @import "classes";
 @mixin active-btn-product($color){
 	color: $color !important;
-	background: $bg-light !important;
+	background: $color-light !important;
     @extend .box-shadow-sm;
 }
 

@@ -1,0 +1,49 @@
+/**
+*   colors
+*/
+/**
+*   sizes
+*/
+/* size rem */
+/* size em */
+/**
+* border-radius
+ */
+/**
+
+* border-color
+ */
+/**
+* spacing text
+ */
+/**
+* variable custom
+ */
+/**
+* size custom
+ */
+.img-map-ir {
+  width: 18.75em;
+  height: 16.875em;
+  background: url("../../../dist/images/map-ir.png");
+}
+
+.accordion,
+.accordion-button {
+  background: #D3D3D4 !important;
+}
+
+.accordion-button:after {
+  all: unset;
+}
+
+.line-dashed-style {
+  width: 100%;
+  height: 1.5px;
+  background-position: top;
+  background-repeat: repeat-x;
+  background-image: linear-gradient(to right, #D3D3D4 50%, #001A34 50%);
+  background-size: 16px 10px;
+}
+
+/*# sourceMappingURL=representation.css.map */

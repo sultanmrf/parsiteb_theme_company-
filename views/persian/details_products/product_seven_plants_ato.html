@@ -14,110 +14,49 @@
     <link href="../../../node_modules/slick-carousel/slick/slick.css" rel="stylesheet">
     <link href="../../../node_modules/slick-carousel/slick/slick-theme.css" rel="stylesheet">
     <link href="../../../node_modules/animate.css/animate.min.css" rel="stylesheet">
+    <link href="../../../node_modules/lightbox2/dist/css/lightbox.min.css" rel="stylesheet">
     <link href="../../../src/scss/parsiteb.css" rel="stylesheet">
     <link href="../../../src/scss/pages/products.css" rel="stylesheet">
     <link href="../../../src/scss/responsive/responsive.css" rel="stylesheet">
 </head>
 <body>
-<div class="box-loader">
+<!-- section loading start -->
+<div class="box-loader d-flex justify-content-center align-items-center">
     <div class="loader">
-        <div class="loader-lines"></div>
+        <div class="loader-lines position-relative"></div>
     </div>
 </div>
+<!-- section loading end -->
 <div class="container-xxl px-0">
+    <!-- section header start -->
     <header class="w-100 z-index-first position-relative animate__animated animate__fadeInDown">
         <nav class="navbar px-3 w-100 position-absolute d-flex justify-content-between py-2">
             <div class="menu-lg d-none d-lg-flex">
                 <ul class="nav justify-content-end align-items-center">
                     <li class="nav-item">
-                        <a href="../parsiteb.html" class="nav-link text-light px-2 py-1 border-radius-sm">صفحه اصلی</a>
+                        <a href="../index.html" class="nav-link text-light px-2 py-1 border-radius-sm">صفحه اصلی</a>
                     </li>
                     <li class="nav-item ms-2">
-                        <a href="#" class="nav-link text-light px-2 py-1 border-radius-sm">تماس با ما</a>
+                        <a class="nav-link btn-contact-us text-light px-2 py-1 border-radius-sm pointer-event" role="button">تماس با ما</a>
                     </li>
                     <li class="nav-item ms-2">
-                        <a href="#" class="nav-link text-light px-2 py-1 border-radius-sm">درباره ما</a>
+                        <a href="../index.html#section_about_parsiteb" class="nav-link text-light px-2 py-1 border-radius-sm">درباره ما</a>
                     </li>
                     <li class="nav-item ms-2">
                         <a href="../products.html" class="nav-link text-light px-2 py-1 border-radius-sm">لیست محصولات</a>
                     </li>
                     <li class="nav-item ms-2">
-                        <a href="#" class="nav-link text-light px-2 py-1 border-radius-sm">مجوزها و گواهی نامه ها</a>
+                        <a href="../permissions.html" class="nav-link text-light px-2 py-1 border-radius-sm">مجوزها و گواهی نامه ها</a>
                     </li>
                     <li class="nav-item ms-2">
-                        <a href="#" class="nav-link text-light px-2 py-1 border-radius-sm">نحوه خرید و لیست نمایندگی ها</a>
+                        <a href="../representation.html" class="nav-link text-light px-2 py-1 border-radius-sm">نحوه خرید و لیست نمایندگی ها</a>
                     </li>
                 </ul>
             </div>
-            <button class="btn-menu btn d-flex d-lg-none px-0 border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvas_menu" aria-controls="offcanvas_menu">
+            <button class="btn-menu btn d-flex d-lg-none px-0 border-0" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvas_menu_sm" aria-controls="offcanvas_menu_sm">
                 <i class="fa-solid fa-bars text-light size-font-xl"></i>
             </button>
-            <div class="offcanvas offcanvas-start bg-dark text-light border-radius-bottom-right" tabindex="-1" id="offcanvas_menu">
-                <div class="offcanvas-header d-flex flex-row-reverse p-1 pe-3">
-                    <div class="input-group w-75">
-                        <input type="text" class="form-control size-font-md fw-normal border-0 py-2" placeholder="جستجو" aria-label="search">
-                        <div class="input-group-text bg-white border-0">
-                            <button type="button" class="btn p-0 border-0">
-                                <span class="icon-search d-block"></span>
-                            </button>
-                        </div>
-                    </div>
-                    <button type="button" class="btn fa-solid fa-xmark text-light size-font-xxl border-0" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-                </div>
-                <div class="offcanvas-body d-flex flex-column justify-content-between px-2">
-                    <ul class="list-links-menu list-group size-font-sm fw-medium px-0">
-                        <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
-                            <a href="../parsiteb.html" class="text-light px-2 py-1 border-radius-sm">صفحه اصلی</a>
-                        </li>
-                        <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
-                            <a href="" class="text-light px-2 py-1 border-radius-sm">تماس با ما</a>
-                        </li>
-                        <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
-                            <a href="" class="text-light px-2 py-1 border-radius-sm">درباره ما</a>
-                        </li>
-                        <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
-                            <a href="" class="text-light px-2 py-1 border-radius-sm">لیست محصولات</a>
-                        </li>
-                        <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
-                            <a href="" class="text-light px-2 py-1 border-radius-sm">مجوزها و گواهی نامه ها</a>
-                        </li>
-                        <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
-                            <a href="" class="text-light px-2 py-1 border-radius-sm">نحوه خرید و لیست نمایندگی ها</a>
-                        </li>
-                    </ul>
-                    <div class="address-communication-details">
-                        <address class="d-flex align-items-center justify-content-between">
-                            <span class="icon-location w-25"></span>
-                            <p class="fw-medium m-0">
-                                آدرس : ایران - خراسان رضوی - مشهد - بلوار سجاد - بزرگمهر 13 - یاسمن 15 - پلاک 18
-                            </p>
-                        </address>
-                        <div class="icons-social-network d-flex justify-content-center">
-                            <a href="https://t.me/parsitebamozesh" target="_blank" class="d-flex">
-                                <span class="icon-telegram-white rounded-circle"></span>
-                            </a>
-                            <a href="https://www.instagram.com/parsitebco" target="_blank" class="d-flex">
-                                <span class="icon-instagram-white ms-2 rounded-circle"></span>
-                            </a>
-                            <a href="https://www.linkedin.com/company/parsiteb" target="_blank" class="d-flex">
-                                <div class="box-linkedin-in d-flex align-items-center justify-content-center rounded-circle">
-                                    <span class="icon-linkedin-in-white ms-2 rounded-circle"></span>
-                                </div>
-                            </a>
-                            <a href="https://twitter.com/parsitebco" target="_blank" class="d-flex">
-                                <div class="box-twitter d-flex align-items-center justify-content-center rounded-circle">
-                                    <span class="icon-twitter-white ms-2 rounded-circle"></span>
-                                </div>
-                            </a>
-                            <a href="https://www.facebook.com/parsiteb" target="_blank" class="d-flex">
-                                <div class="box-facebook d-flex align-items-center justify-content-center rounded-circle">
-                                    <span class="icon-facebook-white ms-2 rounded-circle"></span>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+
             <div class="dropdown dropdown-language">
                 <a class="btn btn-edit-language btn-secondary py-1 border-0 d-flex align-items-center justify-content-end size-font-md-em px-1" href="#" role="button" id="dropdown_menu_link" data-bs-toggle="dropdown" aria-expanded="false">
                     <i class="icon-down fa-solid fa-angle-down size-font-md-em py-0"></i>
@@ -165,16 +104,19 @@
                     <source src="../../../dist/media/parsiteb-professional.mp4" type="video/mp4">
                 </video>
             </div>
-            <a href="../parsiteb.html" class="d-flex justify-content-center align-items-center">
+            <a href="../index.html" class="d-flex justify-content-center align-items-center">
                 <span class="logo-white position-absolute"></span>
             </a>
         </div>
     </header>
+    <!-- section header end -->
+
+    <!-- section main start -->
     <main class="overflow-hidden px-90">
         <nav aria-label="breadcrumb" class="animate__animated animate__fadeInDown animate__delay-1s">
             <ol class="breadcrumb my-3 size-font-sm-em fw-normal">
                 <li class="breadcrumb-item">
-                    <a href="../parsiteb.html" class="text-primary">پارسی طب</a>
+                    <a href="../index.html" class="text-primary">پارسی طب</a>
                 </li>
                 <li class="breadcrumb-item">
                     <a href="../products.html" class="text-primary">محصولات پارسی طب</a>
@@ -186,11 +128,19 @@
             <div class="section-body alert alert-secondary border-radius-lg box-shadow-sm">
                 <div class="row">
                     <div class="col-lg-3">
-                        <div class="slider-ato-five-plants slider d-flex justify-content-center">
-                            <img src="../../../dist/images/products/ato-seven-plants.png" class="img-product mt-3" alt="شامپو 7 گیاه آتو">
-                            <img src="../../../dist/images/products/ato-seven-plants.png" class="img-product mt-3" alt="شامپو 7 گیاه آتو">
-                            <img src="../../../dist/images/products/ato-seven-plants.png" class="img-product mt-3" alt="شامپو 7 گیاه آتو">
-                            <img src="../../../dist/images/products/ato-seven-plants.png" class="img-product mt-3" alt="شامپو 7 گیاه آتو">
+                        <div class="slider-ato-seven-plants slider d-flex justify-content-center">
+                            <a href="../../../dist/images/products/ato-seven-plants.png" data-lightbox="image-1" data-title="شامپو 7 گیاه آتو">
+                                <img src="../../../dist/images/products/ato-seven-plants.png" class="img-product mt-3" alt="شامپو 7 گیاه آتو">
+                            </a>
+                            <a href="../../../dist/images/products/ato-seven-plants.png" data-lightbox="image-1" data-title="شامپو 7 گیاه آتو">
+                                <img src="../../../dist/images/products/ato-seven-plants.png" class="img-product mt-3" alt="شامپو 7 گیاه آتو">
+                            </a>
+                            <a href="../../../dist/images/products/ato-seven-plants.png" data-lightbox="image-1" data-title="شامپو 7 گیاه آتو">
+                                <img src="../../../dist/images/products/ato-seven-plants.png" class="img-product mt-3" alt="شامپو 7 گیاه آتو">
+                            </a>
+                            <a href="../../../dist/images/products/ato-seven-plants.png" data-lightbox="image-1" data-title="شامپو 7 گیاه آتو">
+                                <img src="../../../dist/images/products/ato-seven-plants.png" class="img-product mt-3" alt="شامپو 7 گیاه آتو">
+                            </a>
                         </div>
                         <div class="section-title-product d-flex justify-content-center mt-4">
                             <img src="../../../dist/images/products/ato-seven-plants-logo.png" alt="شامپو 7 گیاه آتو"/>
@@ -229,7 +179,7 @@
                         </div>
                     </div>
                     <div class="col-12 section-btn d-flex justify-content-center mt-4">
-                        <a href="../permissions.html" class="btn-buy-product bg-red-dark p-2 px-3 text-light border-radius-sm size-font-lg-em d-flex align-items-center btn-active-ato-seven-plants">خرید شامپو آتو</a>
+                        <a href="../representation.html" class="btn-buy-product bg-red-dark p-2 px-3 text-light border-radius-sm size-font-lg-em d-flex align-items-center btn-active-ato-seven-plants">خرید شامپو آتو</a>
                     </div>
                 </div>
             </div>
@@ -699,10 +649,101 @@
             </div>
         </div>
 
+        <!-- menu header sm start  -->
+        <div class="offcanvas offcanvas-start bg-dark text-light border-radius-bottom-right" tabindex="-1" id="offcanvas_menu_sm">
+            <div class="offcanvas-header d-flex flex-row-reverse p-1 pe-3">
+                <div class="input-group w-75">
+                    <input type="text" class="form-control size-font-md fw-normal border-0 py-2" placeholder="جستجو" aria-label="search">
+                    <div class="input-group-text bg-white border-0">
+                        <button type="button" class="btn p-0 border-0">
+                            <span class="icon-search d-block"></span>
+                        </button>
+                    </div>
+                </div>
+                <button type="button" class="btn fa-solid fa-xmark text-light size-font-xxl border-0" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body d-flex flex-column justify-content-between px-2">
+                <ul class="list-links-menu list-group size-font-sm fw-medium px-0">
+                    <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
+                        <a href="../index.html" class="text-light px-2 py-1 border-radius-sm">صفحه اصلی</a>
+                    </li>
+                    <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
+                        <a class="btn-contact-us text-light px-2 py-1 border-radius-sm pointer-event" role="button" data-bs-dismiss="offcanvas" aria-label="Close">تماس با ما</a>
+                    </li>
+                    <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
+                        <a href="../index.html#section_about_parsiteb" class="text-light px-2 py-1 border-radius-sm">درباره ما</a>
+                    </li>
+                    <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
+                        <a href="../products.html" class="text-light px-2 py-1 border-radius-sm">لیست محصولات</a>
+                    </li>
+                    <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
+                        <a href="../permissions.html" class="text-light px-2 py-1 border-radius-sm">مجوزها و گواهی نامه ها</a>
+                    </li>
+                    <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
+                        <a href="../representation.html" class="text-light px-2 py-1 border-radius-sm">نحوه خرید و لیست نمایندگی ها</a>
+                    </li>
+                </ul>
+                <div class="address-communication-details">
+                    <address class="d-flex align-items-center justify-content-between">
+                        <span class="icon-location w-25"></span>
+                        <p class="fw-medium m-0">
+                            آدرس : ایران - خراسان رضوی - مشهد - بلوار سجاد - بزرگمهر 13 - یاسمن 15 - پلاک 18
+                        </p>
+                    </address>
+                    <div class="icons-social-network d-flex justify-content-center">
+                        <a href="https://t.me/parsitebamozesh" target="_blank" class="d-flex">
+                            <span class="icon-telegram-white rounded-circle"></span>
+                        </a>
+                        <a href="https://www.instagram.com/parsitebco" target="_blank" class="d-flex">
+                            <span class="icon-instagram-white ms-2 rounded-circle"></span>
+                        </a>
+                        <a href="https://www.linkedin.com/company/parsiteb" target="_blank" class="d-flex">
+                            <div class="box-linkedin-in d-flex align-items-center justify-content-center rounded-circle">
+                                <span class="icon-linkedin-in-white ms-2 rounded-circle"></span>
+                            </div>
+                        </a>
+                        <a href="https://twitter.com/parsitebco" target="_blank" class="d-flex">
+                            <div class="box-twitter d-flex align-items-center justify-content-center rounded-circle">
+                                <span class="icon-twitter-white ms-2 rounded-circle"></span>
+                            </div>
+                        </a>
+                        <a href="https://www.facebook.com/parsiteb" target="_blank" class="d-flex">
+                            <div class="box-facebook d-flex align-items-center justify-content-center rounded-circle">
+                                <span class="icon-facebook-white ms-2 rounded-circle"></span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- menu header sm end  -->
+        <div class="section-contact-us d-flex bg-green-dark position-fixed top-50 z-index-zero">
+            <div class="section-body text-light size-font-sm-em fw-normal">
+                <div class="section-department-customers d-flex justify-content-between">
+                    <span>دپارتمان مشتریان :</span>
+                    <span class="ms-2">9389062828 (98+)</span>
+                </div>
+                <div class="section-department-doctors d-flex justify-content-between my-2">
+                    <span>دپارتمان پزشکان :</span>
+                    <div class="phones-department-doctors d-flex align-items-end flex-column ms-2">
+                        <span>051-37648693 (98+)</span>
+                        <span>0915-6510022 (98+)</span>
+                    </div>
+                </div>
+                <button type="button" class="btn btn-send-message bg-gradient-blue size-font-sm-em fw-medium text-light btn-active position-absolute">ارسال پیام </button>
+            </div>
+            <button type="button" class="btn btn-contact-us rounded-0 size-font-md-em border-start border-0 border d-flex flex-column justify-content-center align-items-center text-light position-relative">
+                <span class="title size-font-sm-em text-nowrap fw-normal position-absolute">ارتباط با ما</span>
+                <span class="icon-phone d-block position-absolute"></span>
+            </button>
+        </div>
         <div class="scroll-top box-shadow-sm position-fixed border-radius-sm align-items-center justify-content-center d-none bg-gradient-blue pointer-event z-index-last" role="button">
             <i class="fa-solid fa-chevron-up text-light iso-font-llg-em"></i>
         </div>
     </main>
+    <!-- section main end -->
+
+    <!-- section footer start -->
     <footer class="alert alert-success border-0 rounded-0 m-0 animated opacity-0 overflow-hidden" data-class_name="footer">
         <div class="row gy-3">
             <div class="footer-title col-lg-4 d-flex flex-column justify-content-center align-items-center animated opacity-0" data-class_name="footer-title">
@@ -712,24 +753,24 @@
             <div class="footer-links col-lg-4 d-flex justify-content-around animated opacity-0 px-0" data-class_name="footer-links">
                 <ul class="nav flex-column">
                     <li class="nav-item">
-                        <a href="#" class="nav-link text-dark size-font-sm fw-medium">صفحه اصلی</a>
+                        <a href="../index.html" class="nav-link text-dark size-font-sm fw-medium">صفحه اصلی</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#" class="nav-link text-dark size-font-sm fw-medium">تماس با ما</a>
+                        <a class="nav-link btn-contact-us text-dark size-font-sm fw-medium pointer-event" role="button">تماس با ما</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#" class="nav-link text-dark size-font-sm fw-medium">درباره ما</a>
+                        <a href="../index.html#section_about_parsiteb" class="nav-link text-dark size-font-sm fw-medium">درباره ما</a>
                     </li>
                 </ul>
                 <ul class="nav flex-column">
                     <li class="nav-item">
-                        <a href="#" class="nav-link text-dark size-font-sm fw-medium">لیست محصولات</a>
+                        <a href="../products.html" class="nav-link text-dark size-font-sm fw-medium">لیست محصولات</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#" class="nav-link text-dark size-font-sm fw-medium">مجوز ها و گواهی نامه ها</a>
+                        <a href="../permissions.html" class="nav-link text-dark size-font-sm fw-medium">مجوز ها و گواهی نامه ها</a>
                     </li>
                     <li class="nav-item">
-                        <a href="#" class="nav-link text-dark size-font-sm fw-medium">نحوه خرید و لیست نمایندگی ها</a>
+                        <a href="../representation.html" class="nav-link text-dark size-font-sm fw-medium">نحوه خرید و لیست نمایندگی ها</a>
                     </li>
                 </ul>
             </div>
@@ -764,11 +805,13 @@
         </div>
 
     </footer>
+    <!-- section footer end -->
 </div>
 
 <script src="../../../node_modules/jquery/dist/jquery.min.js"></script>
 <script src="../../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 <script src="../../../node_modules/slick-carousel/slick/slick.min.js"></script>
+<script src="../../../node_modules/lightbox2/dist/js/lightbox.min.js"></script>
 <script src="../../../src/js/general_function.js"></script>
 <script src="../../../src/js/parsiteb.js"></script>
 <script src="../../../src/js/pages/products.js"></script>

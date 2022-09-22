@@ -1,88 +1,92 @@
 
 /* background custom */
 .bg-gray-light{
-  background: $bg-gray-light ;
+  background: $color-gray-light ;
 }
 
 .bg-gradient-blue{
-  background: $bg-gradient-blue;
+  background: $color-gradient-blue;
 }
 
 .bg-gradient-secondary{
-  background: $bg-gradient-secondary;
+  background: $color-gradient-secondary;
 }
 
 .bg-pink-dark{
-  background: $bg-pink-dark;
+  background: $color-pink-dark;
 }
 
 .bg-orange{
-  background: $bg-orange;
+  background: $color-orange;
 }
 
 .bg-red{
-  background: $bg-red;
+  background: $color-red;
 }
 
 .bg-gray{
-  background: $bg-gray;
+  background: $color-gray;
 }
 
 .bg-green{
-  background: $bg-green;
+  background: $color-green;
+}
+
+.bg-green-dark{
+  background: $color-green-dark;
 }
 
 .bg-blue-dark{
-  background: $bg-blue-dark;
+  background: $color-blue-dark;
 }
 
 .bg-red-dark{
-  background: $bg-red-dark;
+  background: $color-red-dark;
 }
 
 .bg-purple{
-  background: $bg-purple;
+  background: $color-purple;
 }
 
 /* iso text color custom */
 .text-dark{
-  color: $bg-dark !important;
+  color: $color-dark !important;
 }
 
 .text-pink-dark{
-  color: $bg-pink-dark;
+  color: $color-pink-dark;
 }
 
 .text-orange{
-  color: $bg-orange;
+  color: $color-orange;
 }
 
 .text-red{
-  color: $bg-red;
+  color: $color-red;
 }
 
 .text-gray{
-  color: $bg-gray;
+  color: $color-gray;
 }
 
 .text-green{
-  color: $bg-green;
+  color: $color-green;
 }
 
 .text-blue-dark{
-  color: $bg-blue-dark;
+  color: $color-blue-dark;
 }
 
 .text-red-dark{
-  color: $bg-red-dark;
+  color: $color-red-dark;
 }
 
 .text-purple{
-  color: $bg-purple;
+  color: $color-purple;
 }
 
 .text-gray{
-  color: $bg-gray;
+  color: $color-gray;
 }
 /* font size custom */
 .size-font-xs {
@@ -152,40 +156,60 @@
 }
 
 .border-radius-lg{
-  border-radius: $border-radius-lg;
+  border-radius: $border-radius-lg !important;
+}
+
+.border-radius-bottom{
+  border-radius: 0 0 $border-radius-lg $border-radius-lg !important;
+}
+
+.border-radius-top{
+  border-radius: $border-radius-lg $border-radius-lg 0 0 !important;
+}
+
+.border-radius-start{
+  border-radius:  0 $border-radius-lg $border-radius-lg 0 !important;
+}
+
+.border-radius-end{
+  border-radius: $border-radius-lg 0 0 $border-radius-lg !important;
 }
 
 /* border color custom */
 .border-pink-dark{
-  border-color: $bg-pink-dark !important;
+  border-color: $color-pink-dark !important;
+}
+
+.border-dark{
+  border-color: $color-dark !important;
 }
 
 .border-orange{
-  border-color: $bg-orange !important;
+  border-color: $color-orange !important;
 }
 
 .border-red{
-  border-color: $bg-red !important;
+  border-color: $color-red !important;
 }
 
 .border-gray{
-  border-color: $bg-gray !important;
+  border-color: $color-gray !important;
 }
 
 .border-green{
-  border-color: $bg-green !important;
+  border-color: $color-green !important;
 }
 
 .border-blue-dark{
-  border-color: $bg-blue-dark !important;
+  border-color: $color-blue-dark !important;
 }
 
 .border-red-dark{
-  border-color: $bg-red-dark !important;
+  border-color: $color-red-dark !important;
 }
 
 .border-purple{
-  border-color: $bg-purple !important;
+  border-color: $color-purple !important;
 }
 
 /* shadow custom*/
@@ -246,8 +270,8 @@
   z-index: 1;
 }
 
-.z-index-ziro{
-  z-index: -1 !important;
+.z-index-zero{
+  z-index: 0;
 }
 
 /* animation delay custom */

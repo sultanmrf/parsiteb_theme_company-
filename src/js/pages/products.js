@@ -11,6 +11,7 @@ $(document).ready(function (){
         dots: true,
         arrows: false,
         rtl:true,
+        infinite:false,
         touchMove: true,
         slidesToShow: 3,
         centerMode: true,

@@ -1,8 +1,8 @@
 /**
-*   color
+*   colors
 */
 /**
-*   size
+*   sizes
 */
 /* size rem */
 /* size em */
@@ -53,6 +53,10 @@
 
 .bg-green {
   background: #3F9845;
+}
+
+.bg-green-dark {
+  background: #146039;
 }
 
 .bg-blue-dark {
@@ -175,12 +179,32 @@
 }
 
 .border-radius-lg {
-  border-radius: 24px;
+  border-radius: 24px !important;
+}
+
+.border-radius-bottom {
+  border-radius: 0 0 24px 24px !important;
+}
+
+.border-radius-top {
+  border-radius: 24px 24px 0 0 !important;
+}
+
+.border-radius-start {
+  border-radius: 0 24px 24px 0 !important;
+}
+
+.border-radius-end {
+  border-radius: 24px 0 0 24px !important;
 }
 
 /* border color custom */
 .border-pink-dark {
   border-color: #7E3C88 !important;
+}
+
+.border-dark {
+  border-color: #001A34 !important;
 }
 
 .border-orange {
@@ -271,8 +295,8 @@
   z-index: 1;
 }
 
-.z-index-ziro {
-  z-index: -1 !important;
+.z-index-zero {
+  z-index: 0;
 }
 
 /* animation delay custom */
@@ -342,6 +366,10 @@ section h2 {
 }
 
 .slider-ato-five-plants .slick-active button {
+  background: #38489E !important;
+}
+
+.slider-ato-seven-plants .slick-active button {
   background: #AD2A4E !important;
 }
 

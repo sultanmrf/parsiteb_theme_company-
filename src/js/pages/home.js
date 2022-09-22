@@ -51,4 +51,8 @@ $(document).ready(function (){
         setAnimateTag(".section-lionesses",['animate__animated','animate__fadeInUp','animate__delay-3s']);
         setAnimateTag(".bg-banner-parsiteb",['animate__animated','animate__fadeIn', 'animate__delay-3s']);
     });
+
+    $(".btn-about-us").click(function (){
+        $("html").animate({scrollTop : 1500},50);
+    });
 });

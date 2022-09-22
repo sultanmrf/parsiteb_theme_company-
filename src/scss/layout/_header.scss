@@ -4,12 +4,6 @@ header{
 	.navbar{
 		z-index: 9;
 
-		#offcanvas_menu{
-			width: 18.75rem;
-			min-height: 89.5vh;
-            border-radius: 0 0 0 $size-24;
-		}
-
 		a:hover{
 			background: #f8f9fa;
 		}

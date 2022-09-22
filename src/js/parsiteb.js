@@ -17,6 +17,10 @@ $(document).ready(function (){
     });
 
     $(window).on('load', function (ss) {
-        $(".box-loader").addClass(["opacity-0","z-index-ziro"]);
+        $(".box-loader").addClass("d-none");
+    });
+
+    $(".btn-contact-us").click(function (){
+        $(".section-contact-us").toggleClass('translate-x-0');
     });
 });

@@ -166,3 +166,8 @@
 	@extend .size-24;
 	background: url("../../../dist/images/icons/downlaod.png") center no-repeat;
 }
+
+.icon-phone{
+	@extend .size-20;
+	background: url("../../../dist/images/icons/phone.png") center no-repeat;
+}
