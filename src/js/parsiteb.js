@@ -10,7 +10,7 @@ $(document).ready(function (){
         }else{
             $(".scroll-top").removeClass('d-flex').addClass('d-none');
         }
-        setAnimateTag("footer",['animate__animated','animate__fadeIn','animate__delay-1s']);
+        setAnimateTag("footer",['animate__animated','animate__fadeIn']);
         setAnimateTag(".footer-title",['animate__animated', 'animate__fadeInUp' , 'animate__delay-1s']);
         setAnimateTag(".footer-links",['animate__animated', 'animate__fadeInUp','animate-delay-1-5s']);
         setAnimateTag(".footer-way-communicational",['animate__animated', 'animate__fadeInUp','animate__delay-2s']);

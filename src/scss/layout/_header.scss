@@ -3,11 +3,9 @@ header{
 	height: 30.7em;
 	.navbar{
 		z-index: 9;
-
-		a:hover{
+		a:not(.btn-menu):hover{
 			background: #f8f9fa;
 		}
-
 		.dropdown-language{
 			.btn,.dropdown-item{
 				background: rgba(88, 89, 91, 0.6);

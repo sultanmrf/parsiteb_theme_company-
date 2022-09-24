@@ -1118,7 +1118,7 @@ header {
 header .navbar {
   z-index: 9;
 }
-header .navbar a:hover {
+header .navbar a:not(.btn-menu):hover {
   background: #f8f9fa;
 }
 header .navbar .dropdown-language .btn, header .navbar .dropdown-language .dropdown-item {

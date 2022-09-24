@@ -24,8 +24,8 @@ $(document).ready(function (){
         setAnimateTag(".section-description-product-for-sales-representatives",['animate__animated','animate__bounceInUp','animate__slower']);
     });
 
-    if(check_size_media(900,false)){
-        $(".continuation-text").click(function (){
+    if(check_size_media(992,false)){
+        $(".btn-more-description").click(function (){
             $(this).parents('.card').find(".card-text").toggleClass('show');
             let val_expended = $(this).attr('aria-expanded');
             if (val_expended == 'true') {
