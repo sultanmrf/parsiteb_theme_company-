@@ -164,15 +164,15 @@
 }
 
 .border-radius-top{
-  border-radius: $border-radius-lg $border-radius-lg 0 0 !important;
+  border-radius: $border-radius-sm $border-radius-sm 0 0 !important;
 }
 
 .border-radius-start{
-  border-radius:  0 $border-radius-lg $border-radius-lg 0 !important;
+  border-radius:  0 $border-radius-sm $border-radius-sm 0 !important;
 }
 
 .border-radius-end{
-  border-radius: $border-radius-lg 0 0 $border-radius-lg !important;
+  border-radius: $border-radius-sm 0 0 $border-radius-sm !important;
 }
 
 /* border color custom */

@@ -1,7 +1,13 @@
 $(document).ready(function (){
+    let array_href = window.location.href.split('/');
+    let resume_search = array_href.filter((tag)=>{
+        return tag === 'en';
+    });
+    let check_lang = resume_search.length > 0 ? false : true;
+
     $('.section-products .slider').slick({
         arrows: true,
-        rtl:true,
+        rtl:check_lang,
         touchMove: true,
         slidesToShow: 3,
         centerMode: true,
@@ -19,7 +25,7 @@ $(document).ready(function (){
     });
     $('.section-comment-doctors .slider').slick({
         arrows: true,
-        rtl:true,
+        rtl:check_lang,
         touchMove: true,
         slidesToShow: 3,
         centerMode: true,
@@ -51,12 +57,9 @@ $(document).ready(function (){
         setAnimateTag(".bg-banner-parsiteb",['animate__animated','animate__fadeIn', 'animate__delay-1s']);
     });
 
-    $(".btn-about-us").click(function (){
-        $("html").animate({scrollTop : 1500},50);
-    });
 
     let offcanvas_menu_sm = document.getElementById('offcanvas_menu_sm')
-    offcanvas_menu_sm.addEventListener('hidden.bs.offcanvas', function () {
+    offcanvas_menu_sm.addEventListener('hidden.bs.offcanvas', function (tag) {
         $("html").animate({scrollTop : 1500},50);
     })
 });
