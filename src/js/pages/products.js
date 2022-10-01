@@ -7,16 +7,19 @@ $(document).ready(function (){
         $(this).addClass(['animate__animated','animate__bounceInRight']).css('animation-delay',`${delay_counter}s`);
     })
 
-    $('.section-details-product .slider').slick({
+    init_slick('.slider-ltr',{
+        dots: true,
+        arrows: false,
+        rtl:false,
+        slidesToShow: 3,
+    })
+
+    init_slick('.slider-rtl',{
         dots: true,
         arrows: false,
         rtl:true,
-        infinite:false,
-        touchMove: true,
         slidesToShow: 3,
-        centerMode: true,
-        variableWidth: true
-    });
+    })
 
     $(window).on('scroll', function (){
         setAnimateTag(".section-description-product-for-users",['animate__animated','animate__bounceInUp','animate__slower']);

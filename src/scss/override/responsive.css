@@ -23,15 +23,18 @@
 * size custom
  */
 /* variable */
-@media screen and (min-width: 62em) {
+@media screen and (min-width: 62.063em) {
   html {
     font-size: 1.25rem;
   }
   header .navbar {
     background: rgba(88, 89, 91, 0.6);
   }
-  .section-all-products .row div {
+  .section-all-products .row .ps-fold-right {
     padding: 0 0 0 44px;
+  }
+  .section-all-products .row .ps-fold-left {
+    padding: 0 44px 0 0;
   }
   .offcanvas-backdrop {
     display: none;
@@ -95,10 +98,10 @@
     padding: 0 12px 0 12px;
   }
 }
-@media screen and (max-width: 576px) {
+@media screen and (max-width: 36em) {
   .bg-banner-parsiteb {
     background: url("../../../dist/images/parsiteb-banner-sm.png") center no-repeat;
   }
 }
 
-/*# sourceMappingURL=responsive.css.map */
+/*# sourceMappingURL=override.css.map */

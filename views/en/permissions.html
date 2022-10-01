@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -28,7 +28,7 @@
     <link href="../../node_modules/lightbox2/dist/css/lightbox.min.css" rel="stylesheet">
     <link href="../../src/scss/parsiteb.css" rel="stylesheet">
     <link href="../../src/scss/pages/permissions.css" rel="stylesheet">
-    <link href="../../src/scss/responsive/responsive.css" rel="stylesheet">
+    <link href="../../src/scss/override/responsive.css" rel="stylesheet">
 </head>
 <body>
 <!-- section loading start -->
@@ -49,7 +49,7 @@
                         <a href="index.html" class="nav-link text-light px-2 py-1 border-radius-sm">صفحه اصلی</a>
                     </li>
                     <li class="nav-item ms-2">
-                        <a class="nav-link btn-contact-us text-light px-2 py-1 border-radius-sm pointer-event" role="button">تماس با ما</a>
+                        <a class="nav-link btn-contact-us-ltr text-light px-2 py-1 border-radius-sm pointer-event" role="button">تماس با ما</a>
                     </li>
                     <li class="nav-item ms-2">
                         <a href="#section_about_parsiteb" class="nav-link text-light px-2 py-1 border-radius-sm">درباره ما</a>
@@ -160,7 +160,7 @@
                     </div>
                     <div class="col-lg-8 px-0 px-lg-2 animate__animated animate__bounceInLeft animate__delay-3s">
                          <div class="section-img">
-                             <div class="slider-permissions slider d-flex justify-content-center">
+                             <div class="slider-permissions slider-ltr d-flex justify-content-center">
                                  <a href="../../dist/images/permission-one.png" data-lightbox="image-1" data-title="گواهی نامه ثبت اختراع">
                                      <img src="../../dist/images/permission-one.png" class="img-product mt-3" alt="گواهی نامه ثبت اختراع">
                                  </a>
@@ -177,22 +177,20 @@
 
         <!-- section contact us start -->
         <div class="section-contact-us d-flex bg-green-dark position-fixed top-50 z-index-last">
-            <div class="section-body text-light size-font-sm-em fw-normal">
-                <div class="section-department-customers d-flex justify-content-between">
-                    <span>دپارتمان مشتریان :</span>
-                    <span class="ms-2">9389062828 (98+)</span>
+            <div class="section-body text-light d-flex size-font-sm-em fw-normal">
+                <div class="section-title-department d-flex flex-column ">
+                    <span>Customer department :</span>
+                    <span class="my-2">Doctors department :</span>
                 </div>
-                <div class="section-department-doctors d-flex justify-content-between my-2">
-                    <span>دپارتمان پزشکان :</span>
-                    <div class="phones-department-doctors d-flex align-items-end flex-column ms-2">
-                        <span>051-37648693 (98+)</span>
-                        <span>0915-6510022 (98+)</span>
-                    </div>
+                <div class="section-phones-department d-flex align-items-start flex-column me-3">
+                    <span>(98+) 9389062828</span>
+                    <span class="mt-2">(98+) 051-37648693</span>
+                    <span>(98+) 0915-6510022</span>
                 </div>
-                <button type="button" class="btn btn-send-message bg-gradient-blue size-font-sm-em fw-medium text-light btn-active position-absolute">ارسال پیام </button>
+                <button type="button" class="btn btn-send-message bg-gradient-blue border-0 size-font-md-em fw-medium text-light btn-active position-absolute">Send Message</button>
             </div>
-            <button type="button" class="btn btn-contact-us rounded-0 size-font-md-em border-start border-0 border d-flex flex-column justify-content-center align-items-center text-light position-relative">
-                <span class="title size-font-sm-em text-nowrap fw-normal position-absolute">ارتباط با ما</span>
+            <button type="button" class="btn btn-contact-us-ltr rounded-0 size-font-md-em border-end border-0 border d-flex flex-column justify-content-center align-items-center text-light position-relative">
+                <span class="title size-font-sm-em text-nowrap fw-normal position-absolute">Contact us</span>
                 <span class="icon-phone d-block position-absolute"></span>
             </button>
         </div>
@@ -223,7 +221,7 @@
                         <a href="index.html" class="text-light px-2 py-1 border-radius-sm">صفحه اصلی</a>
                     </li>
                     <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
-                        <a class="btn-contact-us text-light px-2 py-1 border-radius-sm pointer-event" role="button" data-bs-dismiss="offcanvas" aria-label="Close">تماس با ما</a>
+                        <a class="btn-contact-us-ltr text-light px-2 py-1 border-radius-sm pointer-event" role="button" data-bs-dismiss="offcanvas" aria-label="Close">تماس با ما</a>
                     </li>
                     <li class="list-group-item border-0 bg-transparent px-2" aria-disabled="true">
                         <a href="index.html#section_about_parsiteb" class="text-light px-2 py-1 border-radius-sm">درباره ما</a>
@@ -276,7 +274,7 @@
     <!-- section main end -->
 
     <!-- section footer start -->
-    <footer class="alert alert-success border-0 rounded-0 m-0 opacity-0 overflow-hidden" data-class_name="footer">
+    <footer class="alert alert-success border-0 rounded-0 m-0 opacity-0 overflow-hidden">
         <div class="row gy-3">
             <!-- section footer title start -->
             <div class="footer-title col-lg-4 d-flex flex-column justify-content-center align-items-center opacity-0" data-class_name="footer-title">
@@ -292,7 +290,7 @@
                         <a href="index.html" class="nav-link text-dark size-font-sm fw-medium">صفحه اصلی</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link btn-contact-us text-dark size-font-sm fw-medium pointer-event" role="button">تماس با ما</a>
+                        <a class="nav-link btn-contact-us-ltr text-dark size-font-sm fw-medium pointer-event" role="button">تماس با ما</a>
                     </li>
                     <li class="nav-item">
                         <a href="#section_about_parsiteb" class="nav-link text-dark size-font-sm fw-medium">درباره ما</a>
@@ -351,6 +349,7 @@
 <script src="../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 <script src="../../node_modules/slick-carousel/slick/slick.min.js"></script>
 <script src="../../node_modules/lightbox2/dist/js/lightbox.min.js"></script>
+<script src="../../src/js/init/init_slick.js"></script>
 <script src="../../src/js/general_function.js"></script>
 <script src="../../src/js/parsiteb.js"></script>
 <script src="../../src/js/pages/permissions.js"></script>

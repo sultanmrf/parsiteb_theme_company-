@@ -23,12 +23,16 @@
 * size custom
  */
 .section-products .card {
+  width: 21em;
   height: 27.5em;
   margin-left: 44px;
 }
 .section-products .card .img-product {
   width: 14.375em;
   height: 13.125em;
+}
+.section-products .card .card-footer {
+  padding: 16px;
 }
 .section-products .slick-list {
   width: 68.75em;
@@ -37,6 +41,7 @@
 }
 
 .section-comment-doctors .card {
+  width: 21em;
   height: 8.688em;
   margin-left: 2.5em;
 }

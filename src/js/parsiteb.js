@@ -16,11 +16,15 @@ $(document).ready(function (){
         setAnimateTag(".footer-way-communicational",['animate__animated', 'animate__fadeInUp','animate__delay-2s']);
     });
 
-    $(window).on('load', function (ss) {
+    $(window).on('load', function () {
         $(".box-loader").addClass("d-none");
     });
 
-    $(".btn-contact-us").click(function (){
-        $(".section-contact-us").toggleClass('translate-x-0');
+    $(".btn-contact-us-rtl").click(function (){
+        $(".section-contact-us").toggleClass('open-card-contact-us-rtl');
+    });
+
+    $(".btn-contact-us-ltr").click(function (){
+        $(".section-contact-us").toggleClass('open-card-contact-us-ltr');
     });
 });

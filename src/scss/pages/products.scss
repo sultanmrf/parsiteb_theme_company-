@@ -2,11 +2,14 @@
 @import "../../scss/abstracts/mixins";
 
 .section-all-products {
-	.card {
-		height: 8.5em;
+	.card-product{
+		height: 8.6em;
 		img {
 			width: 7.75em;
 			height: 7em;
+		}
+		a{
+			top: 53%;
 		}
 	}
 }

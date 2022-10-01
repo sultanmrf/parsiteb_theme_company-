@@ -6,7 +6,9 @@ $size-90 : 5.625em;
 $size-60 : 3.75em;
 $size-240 : 15em;
 $size-992 : 62em;
-@media screen and (min-width: $size-992) {
+$size-993 : 62.063em;
+$size-576 : 36em;
+@media screen and (min-width: $size-993) {
 	html{
 		font-size: 1.25rem;
 	}
@@ -17,8 +19,11 @@ $size-992 : 62em;
 	}
 	.section-all-products{
 		.row{
-			div{
+			.ps-fold-right{
 				padding: 0 0 0 44px;
+			}
+			.ps-fold-left{
+				padding: 0 44px 0 0;
 			}
 		}
 	}
@@ -109,7 +114,7 @@ $size-992 : 62em;
     }
 }
 
-@media screen and (max-width: 576px) {
+@media screen and (max-width: $size-576) {
 	.bg-banner-parsiteb{
 		background: url("../../../dist/images/parsiteb-banner-sm.png") center no-repeat;
 	}

@@ -329,12 +329,15 @@
   direction: ltr;
 }
 
-.section-all-products .card {
-  height: 8.5em;
+.section-all-products .card-product {
+  height: 8.6em;
 }
-.section-all-products .card img {
+.section-all-products .card-product img {
   width: 7.75em;
   height: 7em;
+}
+.section-all-products .card-product a {
+  top: 53%;
 }
 
 section h2 {

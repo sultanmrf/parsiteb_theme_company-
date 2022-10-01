@@ -96,8 +96,7 @@ video{
 	filter: brightness(0.5);
 }
 
-.card-product,
-.card-comment-doctor{
+.card-product{
   width: $size-336;
 }
 
@@ -128,7 +127,7 @@ video{
 
 .slick-prev{
 	&:before{
-		content: "\f053" !important;
+		content: "\f054" !important;
 	}
 }
 
@@ -139,19 +138,21 @@ video{
 	}
 }
 
-[dir='rtl'] .slick-prev{
-	right: auto;
-	left: -23px;
+[dir='rtl'] .slick-prev,
+[dir='ltr'] .slick-prev{
+	right: 46px;
+	left: auto;
 }
 
-[dir='rtl'] .slick-next{
-	right: -25px;
-	left: auto;
+[dir='rtl'] .slick-next,
+[dir='ltr'] .slick-next{
+	right: auto;
+	left: 46px;
 }
 
 .slick-next{
 	&:before{
-		content: "\f054" !important;
+		content: "\f053" !important;
 	}
 }
 
@@ -272,7 +273,8 @@ video{
 	transform: translateX(16.5em);
 	right: 0;
 	transition: 0.6s ease-in;
-	.btn-contact-us{
+	.btn-contact-us-rtl,
+	.btn-contact-us-ltr{
 		width: 36px;
 		padding: 6px 12px 6px 12px;
 		.title{
@@ -291,6 +293,10 @@ video{
 	}
 }
 
-.translate-x-0{
+.open-card-contact-us-rtl{
 	transform: translateX(0);
+}
+
+.open-card-contact-us-ltr{
+	transform: translateX(36.55em);
 }

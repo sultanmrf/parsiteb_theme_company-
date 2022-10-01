@@ -1,11 +1,15 @@
 @import "../../scss/abstracts/variables";
 .section-products{
 	.card{
+		width: $size-336;
 		height: 27.5em;
 		margin-left: 44px;
 		.img-product{
 			width: 14.375em;
 			height: 13.125em;
+		}
+		.card-footer{
+			padding: 16px;
 		}
 	}
 
@@ -18,6 +22,7 @@
 
 .section-comment-doctors{
 	.card{
+		width: $size-336;
 		height: 8.688em;
 		margin-left: $size-40;
 	}

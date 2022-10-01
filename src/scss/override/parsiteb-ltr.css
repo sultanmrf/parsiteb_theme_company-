@@ -1,0 +1,33 @@
+/* override section home */
+.section-comment-doctors .card {
+  height: 10.2em;
+}
+.section-comment-doctors .slick-list {
+  height: 11em;
+}
+
+.section-comment-doctors .title-product {
+  left: 0;
+  right: -12.875em;
+  top: 8.2em;
+}
+
+/* override all pages */
+.scroll-top {
+  right: 4%;
+  left: unset;
+}
+
+.section-contact-us {
+  border-radius: 0 15px 15px 0;
+  left: -36.55em;
+  right: unset;
+}
+
+/* override section products */
+section h2 {
+  border-right: unset;
+  border-left: 2px solid;
+}
+
+/*# sourceMappingURL=parsiteb-ltr.css.map */

@@ -1,46 +1,53 @@
 $(document).ready(function (){
-    let array_href = window.location.href.split('/');
-    let resume_search = array_href.filter((tag)=>{
-        return tag === 'en';
-    });
-    let check_lang = resume_search.length > 0 ? false : true;
 
-    $('.section-products .slider').slick({
+
+    init_slick('.section-products .slider-rtl',{
         arrows: true,
-        rtl:check_lang,
-        touchMove: true,
-        slidesToShow: 3,
-        centerMode: true,
-        variableWidth: true,
-        responsive: [
-            {
-                breakpoint: 1200,
-                settings: {
-                    arrows: false,
-                    dots: true,
-                    slidesToShow: 1
-                }
-            }
-        ]
-    });
-    $('.section-comment-doctors .slider').slick({
+        rtl: true,
+        appendArrows: ".section-products .slick-arrows",
+        breakpoint: 1200,
+        settings: {
+            arrows: false,
+            dots: true,
+            slidesToShow: 1
+        }
+    })
+
+    init_slick('.section-comment-doctors .slider-rtl',{
         arrows: true,
-        rtl:check_lang,
-        touchMove: true,
-        slidesToShow: 3,
-        centerMode: true,
-        variableWidth: true,
-        responsive: [
-            {
-                breakpoint: 1200,
-                settings: {
-                    arrows: false,
-                    dots: true,
-                    slidesToShow: 1
-                }
-            }
-        ]
-    });
+        rtl: true,
+        appendArrows: ".section-comment-doctors .slick-arrows",
+        breakpoint: 1200,
+        settings: {
+            arrows: false,
+            dots: true,
+            slidesToShow: 1
+        }
+    })
+
+    init_slick('.section-products .slider-ltr',{
+        arrows: true,
+        rtl: false,
+        appendArrows: ".section-products .slick-arrows",
+        breakpoint: 1200,
+        settings: {
+            arrows: false,
+            dots: true,
+            slidesToShow: 1
+        }
+    })
+
+    init_slick('.section-comment-doctors .slider-ltr',{
+        arrows: true,
+        rtl: false,
+        appendArrows: ".section-comment-doctors .slick-arrows",
+        breakpoint: 1200,
+        settings: {
+            arrows: false,
+            dots: true,
+            slidesToShow: 1
+        }
+    })
 
     $(window).on('scroll', function (){
         setAnimateTag(".section-comment-doctors",['animate__animated','animate__fadeInRight']);

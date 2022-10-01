@@ -784,8 +784,7 @@ video {
   filter: brightness(0.5);
 }
 
-.card-product,
-.card-comment-doctor {
+.card-product {
   width: 21em;
 }
 
@@ -816,7 +815,7 @@ video {
 }
 
 .slick-prev:before {
-  content: "\f053" !important;
+  content: "\f054" !important;
 }
 
 .slick-arrow {
@@ -826,18 +825,20 @@ video {
   background: linear-gradient(180deg, #258ECD 0%, #00619C 56.77%);
 }
 
-[dir=rtl] .slick-prev {
-  right: auto;
-  left: -23px;
-}
-
-[dir=rtl] .slick-next {
-  right: -25px;
+[dir=rtl] .slick-prev,
+[dir=ltr] .slick-prev {
+  right: 46px;
   left: auto;
 }
 
+[dir=rtl] .slick-next,
+[dir=ltr] .slick-next {
+  right: auto;
+  left: 46px;
+}
+
 .slick-next:before {
-  content: "\f054" !important;
+  content: "\f053" !important;
 }
 
 .slick-dots {
@@ -949,15 +950,18 @@ video {
   right: 0;
   transition: 0.6s ease-in;
 }
-.section-contact-us .btn-contact-us {
+.section-contact-us .btn-contact-us-rtl,
+.section-contact-us .btn-contact-us-ltr {
   width: 36px;
   padding: 6px 12px 6px 12px;
 }
-.section-contact-us .btn-contact-us .title {
+.section-contact-us .btn-contact-us-rtl .title,
+.section-contact-us .btn-contact-us-ltr .title {
   transform: rotate(-90deg);
   top: 42px;
 }
-.section-contact-us .btn-contact-us .icon-phone {
+.section-contact-us .btn-contact-us-rtl .icon-phone,
+.section-contact-us .btn-contact-us-ltr .icon-phone {
   top: 90px;
 }
 .section-contact-us .btn-send-message {
@@ -967,8 +971,12 @@ video {
   padding: 16px;
 }
 
-.translate-x-0 {
+.open-card-contact-us-rtl {
   transform: translateX(0);
+}
+
+.open-card-contact-us-ltr {
+  transform: translateX(36.55em);
 }
 
 .size-32, .icon-facebook-dark, .icon-linkedin-in-dark, .icon-twitter-dark, .icon-instagram-dark, .icon-telegram-dark, .icon-facebook-white, .icon-linkedin-in-white, .icon-twitter-white, .icon-instagram-white, .icon-telegram-white {
