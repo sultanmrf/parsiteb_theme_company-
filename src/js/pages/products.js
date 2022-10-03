@@ -28,15 +28,21 @@ $(document).ready(function (){
     });
 
     if(check_size_media(992,false)){
-        $(".btn-more-description").click(function (){
+        openDescriptionMoreProduct(".btn-more-description-rtl",'ادامه مطلب','بستن ادامه');
+        openDescriptionMoreProduct(".btn-more-description-ltr",'Learn more','close more');
+    }
+    function openDescriptionMoreProduct(target,text_open,text_close){
+        let text_open_card =  text_open;
+        let text_close_card =  text_close;
+        $(target).click(function (){
             $(this).parents('.card').find(".card-text").toggleClass('show');
             let val_expended = $(this).attr('aria-expanded');
             if (val_expended == 'true') {
                 $(this).attr('aria-expanded',false);
-                $(this).text('ادامه مطلب');
+                $(this).text(text_open);
             } else {
                 $(this).attr('aria-expanded',true);
-                $(this).text('بستن ادامه');
+                $(this).text(text_close);
             }
         })
     }
