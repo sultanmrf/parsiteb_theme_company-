@@ -27,4 +27,16 @@ $(document).ready(function (){
     $(".btn-contact-us-ltr").click(function (){
         $(".section-contact-us").toggleClass('open-card-contact-us-ltr');
     });
+
+    $(document).on('click','.clear-input',function () {
+        $(".search-sm,.search-lg").val('');
+        $(this).find(".icon-search").removeClass('d-none').addClass('d-block');
+        $(this).find("i").addClass('d-none').removeClass('d-block');
+    });
+
+
+    $(document).on('keyup','.search-sm,.search-lg',function (){
+        $(".box-search-sm .icon-search,.box-search-lg .icon-search").addClass('d-none').removeClass('d-block');
+        $(".box-search-sm i,.box-search-lg i").addClass('d-block').removeClass('d-none');
+    });
 });

@@ -30,6 +30,12 @@
   header .navbar {
     background: rgba(88, 89, 91, 0.6);
   }
+  header .box-search-lg .icon-search {
+    background-size: 0.9em;
+  }
+  header .box-search-lg .fa-xmark {
+    font-size: 0.9em;
+  }
   .section-all-products .row .ps-fold-right {
     padding: 0 0 0 44px;
   }
@@ -104,4 +110,4 @@
   }
 }
 
-/*# sourceMappingURL=override.css.map */
+/*# sourceMappingURL=responsive.css.map */

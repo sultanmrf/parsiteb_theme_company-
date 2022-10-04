@@ -11,14 +11,12 @@ $(document).ready(function (){
         dots: true,
         arrows: false,
         rtl:false,
-        slidesToShow: 3,
     })
 
     init_slick('.slider-rtl',{
         dots: true,
         arrows: false,
         rtl:true,
-        slidesToShow: 3,
     })
 
     $(window).on('scroll', function (){
@@ -29,11 +27,10 @@ $(document).ready(function (){
 
     if(check_size_media(992,false)){
         openDescriptionMoreProduct(".btn-more-description-rtl",'ادامه مطلب','بستن ادامه');
-        openDescriptionMoreProduct(".btn-more-description-ltr",'Learn more','close more');
+        openDescriptionMoreProduct(".btn-more-description-ltr",'Learn more','Close continue');
     }
+
     function openDescriptionMoreProduct(target,text_open,text_close){
-        let text_open_card =  text_open;
-        let text_close_card =  text_close;
         $(target).click(function (){
             $(this).parents('.card').find(".card-text").toggleClass('show');
             let val_expended = $(this).attr('aria-expanded');

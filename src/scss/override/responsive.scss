@@ -16,6 +16,14 @@ $size-576 : 36em;
 		.navbar{
 			background: rgba(88, 89, 91, 0.6);
 		}
+		.box-search-lg{
+			.icon-search{
+				background-size: 0.9em;
+			}
+			.fa-xmark{
+               font-size: 0.9em;
+			}
+		}
 	}
 	.section-all-products{
 		.row{

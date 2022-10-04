@@ -794,6 +794,11 @@ video {
   border-radius: 0 0 0 1.5em;
 }
 
+.img-product {
+  width: 14.375em;
+  height: 13.125em;
+}
+
 /* slider section style */
 .slick-track {
   padding: 10px 0 10px 0;
@@ -979,11 +984,6 @@ video {
   transform: translateX(36.55em);
 }
 
-.size-32, .icon-facebook-dark, .icon-linkedin-in-dark, .icon-twitter-dark, .icon-instagram-dark, .icon-telegram-dark, .icon-facebook-white, .icon-linkedin-in-white, .icon-twitter-white, .icon-instagram-white, .icon-telegram-white {
-  width: 2em;
-  height: 2em;
-}
-
 .size-20, .icon-phone, .icon-saudi-arabia, .icon-turkey, .icon-france, .icon-german, .icon-english, .icon-persian {
   width: 1.25em;
   height: 1.25em;
@@ -997,6 +997,11 @@ video {
 .size-25, .icon-location {
   width: 1.563em;
   height: 1.563em;
+}
+
+.size-32, .icon-facebook-dark, .icon-linkedin-in-dark, .icon-twitter-dark, .icon-instagram-dark, .icon-telegram-dark, .icon-facebook-white, .icon-linkedin-in-white, .icon-twitter-white, .icon-instagram-white, .icon-telegram-white {
+  width: 2em;
+  height: 2em;
 }
 
 .size-48, .icon-products, .icon-permissions, .icon-representation, .icon-about-us, .icon-contact-us {
@@ -1041,7 +1046,7 @@ video {
 }
 
 .icon-search {
-  background: url("../../../dist/images/icons/search.png") no-repeat;
+  background: url("../../../dist/images/icons/search.png") center no-repeat;
 }
 
 .icon-telegram-white {
@@ -1158,6 +1163,12 @@ header .navbar .dropdown-language .btn-edit-language.show .icon-down {
 }
 header .navbar .dropdown-language .btn-edit-language.show .icon-up {
   display: block;
+}
+header .navbar .box-search-lg {
+  width: 175px;
+}
+header .navbar .box-search-lg .search-lg, header .navbar .box-search-lg .input-group-text {
+  height: 24px;
 }
 header .banner {
   height: 30.7em;

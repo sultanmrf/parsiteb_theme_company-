@@ -1,8 +1,3 @@
-.size-32{
-	width: 2em;
-	height: 2em;
-}
-
 .size-20{
 	width: 1.25em;
 	height: 1.25em;
@@ -16,6 +11,11 @@
 .size-25{
 	width: 1.563em;
 	height: 1.563em;
+}
+
+.size-32{
+	width: 2em;
+	height: 2em;
 }
 
 .size-48{
@@ -67,7 +67,7 @@
 
 .icon-search{
 	@extend .size-24;
-	background: url("../../../dist/images/icons/search.png") no-repeat;
+	background: url("../../../dist/images/icons/search.png") center no-repeat;
 }
 
 .icon-telegram-white{
