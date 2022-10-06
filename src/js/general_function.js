@@ -35,3 +35,17 @@ function check_size_media(min_width,max_width){
     }
 }
 
+function showDescriptionMoreProduct(target,text_open,text_close){
+    $(target).click(function (){
+        $(this).parents('.card').find(".card-text").toggleClass('show');
+        let val_expended = $(this).attr('aria-expanded');
+        if (val_expended == 'true') {
+            $(this).attr('aria-expanded',false);
+            $(this).text(text_open);
+        } else {
+            $(this).attr('aria-expanded',true);
+            $(this).text(text_close);
+        }
+    })
+}
+

@@ -34,7 +34,6 @@ $(document).ready(function (){
         $(this).find("i").addClass('d-none').removeClass('d-block');
     });
 
-
     $(document).on('keyup','.search-sm,.search-lg',function (){
         $(".box-search-sm .icon-search,.box-search-lg .icon-search").addClass('d-none').removeClass('d-block');
         $(".box-search-sm i,.box-search-lg i").addClass('d-block').removeClass('d-none');

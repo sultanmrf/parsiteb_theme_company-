@@ -26,21 +26,7 @@ $(document).ready(function (){
     });
 
     if(check_size_media(992,false)){
-        openDescriptionMoreProduct(".btn-more-description-rtl",'ادامه مطلب','بستن ادامه');
-        openDescriptionMoreProduct(".btn-more-description-ltr",'Learn more','Close continue');
-    }
-
-    function openDescriptionMoreProduct(target,text_open,text_close){
-        $(target).click(function (){
-            $(this).parents('.card').find(".card-text").toggleClass('show');
-            let val_expended = $(this).attr('aria-expanded');
-            if (val_expended == 'true') {
-                $(this).attr('aria-expanded',false);
-                $(this).text(text_open);
-            } else {
-                $(this).attr('aria-expanded',true);
-                $(this).text(text_close);
-            }
-        })
+        showDescriptionMoreProduct(".btn-more-description-rtl",'ادامه مطلب','بستن ادامه');
+        showDescriptionMoreProduct(".btn-more-description-ltr",'Learn more','Close continue');
     }
 });

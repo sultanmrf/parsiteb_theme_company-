@@ -64,9 +64,9 @@ $(document).ready(function (){
         setAnimateTag(".bg-banner-parsiteb",['animate__animated','animate__fadeIn', 'animate__delay-1s']);
     });
 
-
-    let offcanvas_menu_sm = document.getElementById('offcanvas_menu_sm')
-    offcanvas_menu_sm.addEventListener('hidden.bs.offcanvas', function (tag) {
+    $(".btn-about-us").click(function (){
         $("html").animate({scrollTop : 1500},50);
+        $("#offcanvas_menu_sm").removeClass('show');
+        $("body").css('overflow','scroll');
     })
 });
