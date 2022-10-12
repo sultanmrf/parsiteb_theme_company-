@@ -2,6 +2,7 @@
 .section-comment-doctors .card {
   height: 10.2em;
 }
+
 .section-comment-doctors .slick-list {
   height: 11em;
 }
@@ -25,7 +26,7 @@
 }
 
 /* override section products */
-section h2 {
+section:not(.section-representatives) h2 {
   border-right: unset;
   border-left: 2px solid;
 }
