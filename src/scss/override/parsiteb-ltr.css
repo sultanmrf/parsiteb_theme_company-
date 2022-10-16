@@ -2,7 +2,6 @@
 .section-comment-doctors .card {
   height: 10.2em;
 }
-
 .section-comment-doctors .slick-list {
   height: 11em;
 }
@@ -23,6 +22,14 @@
   border-radius: 0 15px 15px 0;
   left: -36.55em;
   right: unset;
+  transform: translateX(16.8em);
+}
+.section-contact-us .section-body {
+  width: 22.563em;
+}
+
+.open-card-contact-us-ltr {
+  transform: translateX(36.55em);
 }
 
 /* override section products */

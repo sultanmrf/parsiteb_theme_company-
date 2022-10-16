@@ -1,6 +1,4 @@
 $(document).ready(function (){
-
-
     init_slick('.section-products .slider-rtl',{
         arrows: true,
         rtl: true,

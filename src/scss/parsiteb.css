@@ -951,8 +951,9 @@ video {
 .section-contact-us {
   height: 132px;
   border-radius: 15px 0 0 15px;
-  transform: translateX(16.5em);
+  transform: translateX(17.1em);
   right: 0;
+  top: 42%;
   transition: 0.6s ease-in;
 }
 .section-contact-us .btn-contact-us-rtl,
@@ -973,15 +974,12 @@ video {
   bottom: 11px;
 }
 .section-contact-us .section-body {
+  width: 19.563em;
   padding: 16px;
 }
 
 .open-card-contact-us-rtl {
   transform: translateX(0);
-}
-
-.open-card-contact-us-ltr {
-  transform: translateX(36.55em);
 }
 
 .size-20, .icon-phone, .icon-saudi-arabia, .icon-turkey, .icon-france, .icon-german, .icon-english, .icon-persian {
