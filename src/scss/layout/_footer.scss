@@ -1,6 +1,7 @@
 footer{
   .logo{
     filter: brightness(0%);
+    -webkit-filter: brightness(0%);
     background: url("../../../dist/images/logo-dark.png");
   }
 }

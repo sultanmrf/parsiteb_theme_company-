@@ -876,7 +876,7 @@ video {
   right: 0;
   bottom: 0;
   background-color: #58595B;
-  z-index: 10000;
+  z-index: 1046;
   transition: 0.6s ease-in;
 }
 
@@ -886,7 +886,6 @@ video {
   background-repeat: no-repeat;
   background-position: center;
   position: fixed;
-  z-index: 1070;
 }
 
 .loader-lines {
@@ -927,11 +926,13 @@ video {
 @-webkit-keyframes spin {
   0% {
     -webkit-transform: rotate(0deg);
+    -moz-transform: rotate(0deg);
     -ms-transform: rotate(0deg);
     transform: rotate(0deg);
   }
   100% {
     -webkit-transform: rotate(360deg);
+    -moz-transform: rotate(360deg);
     -ms-transform: rotate(360deg);
     transform: rotate(360deg);
   }
@@ -939,39 +940,45 @@ video {
 @keyframes spin {
   0% {
     -webkit-transform: rotate(0deg);
+    -moz-transform: rotate(0deg);
     -ms-transform: rotate(0deg);
     transform: rotate(0deg);
   }
   100% {
     -webkit-transform: rotate(360deg);
+    -moz-transform: rotate(360deg);
     -ms-transform: rotate(360deg);
     transform: rotate(360deg);
   }
 }
 .section-contact-us {
-  height: 132px;
+  height: 8.25em;
   border-radius: 15px 0 0 15px;
   transform: translateX(17.1em);
+  -webkit-transform: translateX(17.1em);
+  -moz-transform: translateX(17.1em);
   right: 0;
   top: 42%;
   transition: 0.6s ease-in;
 }
 .section-contact-us .btn-contact-us-rtl,
 .section-contact-us .btn-contact-us-ltr {
-  width: 36px;
+  width: 2.25em;
   padding: 6px 12px 6px 12px;
 }
 .section-contact-us .btn-contact-us-rtl .title,
 .section-contact-us .btn-contact-us-ltr .title {
   transform: rotate(-90deg);
-  top: 42px;
+  -webkit-transform: rotate(-90deg);
+  -moz-transform: rotate(-90deg);
+  top: 3em;
 }
 .section-contact-us .btn-contact-us-rtl .icon-phone,
 .section-contact-us .btn-contact-us-ltr .icon-phone {
-  top: 90px;
+  top: 5.98em;
 }
 .section-contact-us .btn-send-message {
-  bottom: 11px;
+  bottom: 0.688em;
 }
 .section-contact-us .section-body {
   width: 19.563em;
@@ -980,6 +987,8 @@ video {
 
 .open-card-contact-us-rtl {
   transform: translateX(0);
+  -webkit-transform: translateX(0);
+  -moz-transform: translateX(0);
 }
 
 .size-20, .icon-phone, .icon-saudi-arabia, .icon-turkey, .icon-france, .icon-german, .icon-english, .icon-persian {
@@ -1163,7 +1172,7 @@ header .navbar .dropdown-language .btn-edit-language.show .icon-up {
   display: block;
 }
 header .navbar .box-search-lg {
-  width: 175px;
+  width: 10.938em;
 }
 header .navbar .box-search-lg .search-lg, header .navbar .box-search-lg .input-group-text {
   height: 24px;
@@ -1177,6 +1186,7 @@ header .banner video, header .banner .box-video {
 
 footer .logo {
   filter: brightness(0%);
+  -webkit-filter: brightness(0%);
   background: url("../../../dist/images/logo-dark.png");
 }
 

@@ -1,5 +1,4 @@
 function init_slick(target,options = {}){
-
     let dots_option = options.dots ? options.dots : false,
         arrows_option = options.arrows ? options.arrows : true,
         rtl_option = options.rtl ? options.rtl : false,
