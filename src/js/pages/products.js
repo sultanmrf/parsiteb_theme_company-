@@ -10,12 +10,14 @@ $(document).ready(function (){
     init_slick('.slider-ltr',{
         dots: true,
         arrows: false,
+        infinite: false,
         rtl:false,
     })
 
     init_slick('.slider-rtl',{
         dots: true,
         arrows: false,
+        infinite: false,
         rtl:true,
     })
 
@@ -26,7 +28,8 @@ $(document).ready(function (){
     });
 
     if(check_size_media(992,false)){
-        showDescriptionMoreProduct(".btn-more-description-rtl",'ادامه مطلب','بستن ادامه');
-        showDescriptionMoreProduct(".btn-more-description-ltr",'Learn more','Close continue');
+        showDescriptionMoreProduct(".text-fa",'ادامه مطلب','بستن ادامه');
+        showDescriptionMoreProduct(".text-en",'Learn more','Close continue');
+        showDescriptionMoreProduct(".text-ar",'إغلاق المزيد','المزيد');
     }
 });

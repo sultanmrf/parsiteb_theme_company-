@@ -1,9 +1,9 @@
 function init_slick(target,options = {}){
-    let dots_option = options.dots ? options.dots : false,
-        arrows_option = options.arrows ? options.arrows : true,
-        rtl_option = options.rtl ? options.rtl : false,
-        slides_to_show_option = options.slidesToShow ? options.slidesToShow : 1,
-        infinite_option = options.infinite ? options.infinite : true,
+    let dots_option = options.dots !== undefined ? options.dots : false,
+        arrows_option = options.arrows !== undefined ? options.arrows : true,
+        rtl_option = options.rtl !== undefined ? options.rtl : false,
+        slides_to_show_option = options.slidesToShow !== undefined ? options.slidesToShow : 1,
+        infinite_option = options.infinite !== undefined ? options.infinite : true,
         target_append_arrows_option = options.appendArrows ? options.appendArrows : false;
 
     $(target).slick({
