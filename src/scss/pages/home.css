@@ -45,6 +45,16 @@
   width: 68.75em;
   height: 10em;
 }
+.section-comment-doctors .slider-rtl-ar .slick-list {
+  width: 68.75em;
+  height: 14em;
+}
+.section-comment-doctors .slider-rtl-ar .card {
+  height: 167px;
+}
+.section-comment-doctors .slider-rtl-ar .title-product {
+  top: 135px;
+}
 .section-comment-doctors .slick-initialized .slick-slide {
   display: inline-block;
 }

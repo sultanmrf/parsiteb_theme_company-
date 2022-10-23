@@ -28,6 +28,21 @@
 		height: 10em;
 	}
 
+	.slider-rtl-ar{
+		.slick-list{
+			width: 68.75em;
+			height: 14em;
+		}
+
+		.card{
+			height: 167px;
+		}
+
+		.title-product{
+			top: 135px;
+		}
+	}
+
 	.slick-initialized .slick-slide{
 		display: inline-block;
 	}
