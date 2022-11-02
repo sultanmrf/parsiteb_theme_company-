@@ -27,7 +27,7 @@ $(document).ready(function (){
         setAnimateTag(".section-description-product-for-sales-representatives",['animate__animated','animate__bounceInUp','animate__slower']);
     });
 
-    if(check_size_media(992,false)){
+    if(checkSizeMedia(992,false)){
         showDescriptionMoreProduct(".text-fa",'ادامه مطلب','بستن ادامه');
         showDescriptionMoreProduct(".text-en",'Learn more','Close continue');
         showDescriptionMoreProduct(".text-ar",'إغلاق المزيد','المزيد');

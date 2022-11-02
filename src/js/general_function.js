@@ -25,7 +25,7 @@ function hideText(target,length_show_text){
     })
 }
 
-function check_size_media(min_width,max_width){
+function checkSizeMedia(min_width,max_width){
     if(min_width === false){
         return window.matchMedia("(max-width: " + max_width + "px)").matches;
     }else if(max_width === false) {
