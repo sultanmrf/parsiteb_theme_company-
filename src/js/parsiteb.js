@@ -38,4 +38,103 @@ $(document).ready(function (){
         $(".box-search-sm .icon-search,.box-search-lg .icon-search").addClass('d-none').removeClass('d-block');
         $(".box-search-sm i,.box-search-lg i").addClass('d-block').removeClass('d-none');
     });
+
+    /* validation send sms start */
+    init_validation("#form_sms",{
+            department: "required",
+            name: "required",
+            email:{
+                required: true,
+                email: true
+            },
+            subject: "required",
+            message: "required",
+        },
+        {
+            department: "دپارتمان خود را انتخاب کنید",
+            name: "نام و نام خانوادگی الزامی است",
+            email:{
+                required: "ایمیل الزامی است",
+                email: "ایمیل وارد شده صحیح نیست"
+            },
+            subject: "موضوع الزامی است",
+            message: "پیام الزامی است",
+        });
+    /* validation send sms end */
+
+    /* validation send sms start */
+    init_validation("#form_sms_ar",{
+            department: "required",
+            name: "required",
+            email:{
+                required: true,
+                email: true
+            },
+            subject: "required",
+            message: "required",
+        },
+        {
+            department: "القسم مطلوب",
+            name: "مطلوب الاسم",
+            email:{
+                required: "البريد الالكتروني مطلوب",
+                email: "البريد الإلكتروني الذي تم إدخاله غير صالح"
+            },
+            subject: "الموضوع مطلوب",
+            message: "الرسالة مطلوبة",
+        });
+    /* validation send sms end */
+
+    /* validation send sms en start */
+    init_validation("#form_sms_en",{
+            department: "required",
+            name: "required",
+            email:{
+                required: true,
+                email: true
+            },
+            subject: "required",
+            message: "required",
+        },
+        {
+            department: "Department is required",
+            name: "First and last name is required",
+            email:{
+                required: "Email is required",
+                email: "The email entered is not valid"
+            },
+            subject: "The subject is required",
+            message: "Message is required",
+        });
+    /* validation send sms en end */
+
+    /* validation send sms ar start */
+    init_validation("#form_sms_ar",{
+            department: "required",
+            name: "required",
+            email:{
+                required: true,
+                email: true
+            },
+            subject: "required",
+            message: "required",
+        },
+        {
+            department: "Department is required",
+            name: "First and last name is required",
+            email:{
+                required: "Email is required",
+                email: "The email entered is not valid"
+            },
+            subject: "The subject is required",
+            message: "Message is required",
+        });
+    /* validation send sms ar end */
+
+    $(document).on('click','.reset-form',function (){
+        $(".form-sms input,.form-sms textarea").each(function (tag){
+            $(this).removeClass(['is-invalid','is-valid']);
+        })
+        $(".error").text('');
+    });
 });

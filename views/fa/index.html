@@ -548,31 +548,31 @@
             </div>
         </div>
         <!-- section license end -->
-        
+
         <!-- section banner parsiteb start -->
         <div class="bg-banner-parsiteb position-relative opacity-0"></div>
         <!-- section banner parsiteb end -->
 
         <!-- section contact us start -->
         <div class="section-contact-us d-flex bg-green-dark position-fixed z-index-last">
-             <div class="section-body text-light size-font-sm-em fw-normal">
-                 <div class="section-department-customers d-flex justify-content-between">
-                     <span>دپارتمان مشتریان :</span>
-                     <span class="ms-2">9389062828 (98+)</span>
-                 </div>
-                 <div class="section-department-doctors d-flex justify-content-between my-2">
-                     <span>دپارتمان پزشکان :</span>
-                     <div class="phones-department-doctors d-flex align-items-end flex-column ms-2">
-                         <span>051-37648693 (98+)</span>
-                         <span>0915-6510022 (98+)</span>
-                     </div>
-                 </div>
-                 <button type="button" class="btn btn-send-message bg-gradient-blue size-font-md-em fw-medium text-light btn-active position-absolute border-0">ارسال پیام </button>
-             </div>
-             <button type="button" class="btn btn-contact-us-rtl rounded-0 size-font-md-em border-start border-0 border d-flex flex-column justify-content-center align-items-center text-light position-relative">
-                 <span class="title size-font-sm-em text-nowrap fw-normal position-absolute">ارتباط با ما</span>
-                 <span class="icon-phone d-block position-absolute"></span>
-             </button>
+            <div class="section-body text-light size-font-sm-em fw-normal">
+                <div class="section-department-customers d-flex justify-content-between">
+                    <span>دپارتمان مشتریان :</span>
+                    <span class="ms-2">9389062828 (98+)</span>
+                </div>
+                <div class="section-department-doctors d-flex justify-content-between my-2">
+                    <span>دپارتمان پزشکان :</span>
+                    <div class="phones-department-doctors d-flex align-items-end flex-column ms-2">
+                        <span>051-37648693 (98+)</span>
+                        <span>0915-6510022 (98+)</span>
+                    </div>
+                </div>
+                <button type="button" class="btn btn-send-message bg-gradient-blue size-font-md-em fw-medium text-light btn-active position-absolute border-0" data-bs-toggle="modal" data-bs-target="#send_sms_modal">ارسال پیام </button>
+            </div>
+            <button type="button" class="btn btn-contact-us-rtl rounded-0 size-font-md-em border-start border-0 border d-flex flex-column justify-content-center align-items-center text-light position-relative">
+                <span class="title size-font-sm-em text-nowrap fw-normal position-absolute">ارتباط با ما</span>
+                <span class="icon-phone d-block position-absolute"></span>
+            </button>
         </div>
         <!-- section contact us start -->
 
@@ -581,7 +581,7 @@
             <i class="fa-solid fa-chevron-up text-light iso-font-llg-em"></i>
         </div>
         <!-- section scroll top end -->
-        
+
         <!-- menu header sm start  -->
         <div class="offcanvas offcanvas-start bg-dark text-light border-radius-bottom-right" tabindex="-1" id="offcanvas_menu_sm" data-bs-backdrop="false">
             <div class="offcanvas-header d-flex flex-row-reverse p-1 pe-3">
@@ -655,6 +655,74 @@
         <!-- menu header sm end  -->
     </main>
     <!-- section main end -->
+
+    <!-- modal send sms start -->
+    <div class="modal fade size-font-md" id="send_sms_modal" tabindex="-1" aria-labelledby="send_sms_Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <h3 class="modal-title" id="send_sms_Label">در تماس باشید</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>خط کمک ما همیشه برای دریافت هرگونه سوال یا بازخورد باز است. لطفاً از طریق فرم زیر برای ما ایمیل ارسال کنید و در اسرع وقت با شما تماس خواهیم گرفت.
+                    </p>
+                    <form id="form_sms" class="form-sms" method="post" action="#">
+                        <div class="row departments">
+                            <div class="col-12 mb-1">
+                                <span class="size-font-sm-em fw-normal">بخش را انتخاب کنید</span>
+                            </div>
+                            <div class="col-4 d-flex align-items-center">
+                                <input type="radio" id="demo-priority-low" name="department" value="clients">
+                                <label for="demo-priority-low" class="size-font-sm ms-1 fw-normal">مشتریان</label>
+                            </div>
+                            <div class="col-4 d-flex align-items-center">
+                                <input type="radio" id="demo-priority-normal" name="department" value="physicians">
+                                <label for="demo-priority-normal" class="size-font-sm ms-1 fw-normal">پزشکان</label>
+                            </div>
+                            <div class="col-4 d-flex align-items-center">
+                                <input type="radio" id="demo-priority-high" name="department" value="resellers">
+                                <label for="demo-priority-high" class="size-font-sm ms-1 fw-normal">فروشندگان
+                                </label>
+                            </div>
+                            <span class="error_department error my-1"></span>
+                        </div>
+                        <!-- Break -->
+
+                        <div class="fields mt-2">
+                            <div class="mb-3">
+                                <label for="name" class="form-label size-font-sm fw-normal">نام و نام خانوادگی</label>
+                                <input type="text" class="form-control" name="name" id="name">
+                                <span class="error_name error mt-1"></span>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label size-font-sm fw-normal">ایمیل</label>
+                                <input type="email" class="form-control" name="email" id="email">
+                                <span class="error_email error mt-1"></span>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label size-font-sm fw-normal">موضوع</label>
+                                <input type="text" class="form-control" name="subject" id="subject">
+                                <span class="error_subject error mt-1"></span>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label size-font-sm fw-normal">پیام</label>
+                                <textarea rows="6" class="form-control" name="message" id="message"></textarea>
+                                <span class="error_message error mt-1"></span>
+                            </div>
+                        </div>
+                        <div class="actions d-flex">
+                            <input type="reset" value="پاک" class="btn btn-outline-gradient-blue py-1 border-radius-sm box-shadow-sm ms-auto reset-form">
+                            <button id="btn-submit" type="submit" class="btn bg-gradient-blue fw-medium ms-2 text-light size-font-sm border-radius-sm box-shadow-sm border-0 btn-active" data-text="ارسال پیام">
+                                ارسال پیام
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- modal send sms end -->
 
     <!-- section footer start -->
     <footer class="alert alert-success border-0 rounded-0 m-0 opacity-0 overflow-hidden">
@@ -733,7 +801,9 @@
 <script src="../../node_modules/jquery/dist/jquery.min.js"></script>
 <script src="../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 <script src="../../node_modules/slick-carousel/slick/slick.min.js"></script>
+<script src="../../node_modules/jquery-validation/dist/jquery.validate.min.js"></script>
 <script src="../../src/js/init/init_slick.js"></script>
+<script src="../../src/js/init/init_validation.js"></script>
 <script src="../../src/js/general_function.js"></script>
 <script src="../../src/js/parsiteb.js"></script>
 <script src="../../src/js/pages/home.js"></script>

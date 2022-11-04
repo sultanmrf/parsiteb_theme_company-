@@ -300,3 +300,9 @@
 .ltr{
   direction: ltr;
 }
+
+/* btn */
+.btn-outline-gradient-blue{
+  color: $color-blue;
+  border: 1px solid $color-blue;
+}

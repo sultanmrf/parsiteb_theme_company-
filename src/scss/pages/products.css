@@ -329,6 +329,12 @@
   direction: ltr;
 }
 
+/* btn */
+.btn-outline-gradient-blue {
+  color: #00619C;
+  border: 1px solid #00619C;
+}
+
 .section-all-products .card-product {
   height: 8.6em;
 }

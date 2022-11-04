@@ -585,7 +585,7 @@
                         <span>0915-6510022 (98+)</span>
                     </div>
                 </div>
-                <button type="button" class="btn btn-send-message bg-gradient-blue size-font-md-em fw-medium text-light btn-active position-absolute border-0">إرسال الرسالة</button>
+                <button type="button" class="btn btn-send-message bg-gradient-blue size-font-md-em fw-medium text-light btn-active position-absolute border-0" data-bs-toggle="modal" data-bs-target="#send_sms_modal">إرسال الرسالة</button>
             </div>
             <button type="button" class="btn btn-contact-us-rtl rounded-0 size-font-md-em border-start border-0 border d-flex flex-column justify-content-center align-items-center text-light position-relative">
                 <span class="title size-font-sm-em text-nowrap fw-normal position-absolute">اتصل بنا</span>
@@ -675,6 +675,74 @@
     </main>
     <!-- section main end -->
 
+    <!-- modal send sms start -->
+    <div class="modal fade size-font-md" id="send_sms_modal" tabindex="-1" aria-labelledby="send_sms_Label" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header border-0 pb-0">
+                    <h3 class="modal-title" id="send_sms_Label">التواصل معنا</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>
+                        خطوط الاتصال لدينا هي دائما على استعداد للإجابة على الأسئلة وتلقي تعليقاتكم. الرجاء استخدموا الاستمارة التالية لإرسال رسالتكم إلينا ونرد عليكم في أقرب وقت ممكن.
+                    </p>
+                    <form id="form_sms_ar" class="form-sms" method="post" action="#">
+                        <div class="row departments">
+                            <div class="col-12 mb-1">
+                                <span class="size-font-sm-em fw-normal">اختيار القسم</span>
+                            </div>
+                            <div class="col-4 d-flex align-items-center">
+                                <input type="radio" id="demo-priority-low" name="department" value="clients">
+                                <label for="demo-priority-low" class="size-font-sm ms-1 fw-normal">الزبائن</label>
+                            </div>
+                            <div class="col-4 d-flex align-items-center">
+                                <input type="radio" id="demo-priority-normal" name="department" value="physicians">
+                                <label for="demo-priority-normal" class="size-font-sm ms-1 fw-normal">الأطباء</label>
+                            </div>
+                            <div class="col-4 d-flex align-items-center">
+                                <input type="radio" id="demo-priority-high" name="department" value="resellers">
+                                <label for="demo-priority-high" class="size-font-sm ms-1 fw-normal">وكلاء البيع</label>
+                            </div>
+                            <span class="error_department error my-1"></span>
+                        </div>
+                        <!-- Break -->
+
+                        <div class="fields mt-2">
+                            <div class="mb-3">
+                                <label for="name" class="form-label size-font-sm fw-normal">الاسم</label>
+                                <input type="text" class="form-control" name="name" id="name">
+                                <span class="error_name error mt-1"></span>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label size-font-sm fw-normal">البريد الالكتروني</label>
+                                <input type="email" class="form-control" name="email" id="email">
+                                <span class="error_email error mt-1"></span>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label size-font-sm fw-normal">موضوع</label>
+                                <input type="text" class="form-control" name="subject" id="subject">
+                                <span class="error_subject error mt-1"></span>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label size-font-sm fw-normal">الرسالة</label>
+                                <textarea rows="6" class="form-control" name="message" id="message"></textarea>
+                                <span class="error_message error mt-1"></span>
+                            </div>
+                        </div>
+                        <div class="actions d-flex">
+                            <input type="reset" value="تفريغ الخانة" class="btn btn-outline-gradient-blue py-1 border-radius-sm box-shadow-sm ms-auto reset-form">
+                            <button id="btn-submit" type="submit" class="btn bg-gradient-blue fw-medium ms-2 text-light size-font-sm border-radius-sm box-shadow-sm border-0 btn-active" data-text="إرسال الرسالة">
+                                إرسال الرسالة
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- modal send sms end -->
+
     <!-- section footer start -->
     <footer class="alert alert-success border-0 rounded-0 m-0 opacity-0 overflow-hidden">
         <div class="row gy-3">
@@ -752,6 +820,8 @@
 <script src="../../node_modules/jquery/dist/jquery.min.js"></script>
 <script src="../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 <script src="../../node_modules/slick-carousel/slick/slick.min.js"></script>
+<script src="../../node_modules/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="../../src/js/init/init_validation.js"></script>
 <script src="../../src/js/general_function.js"></script>
 <script src="../../src/js/parsiteb.js"></script>
 <script src="../../src/js/pages/representation.js"></script>
