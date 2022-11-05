@@ -745,27 +745,27 @@ p {
 }
 
 h1 {
-  font-size: 24px;
+  font-size: 1.5em;
 }
 
 h2 {
-  font-size: 22px;
+  font-size: 1.375em;
 }
 
 h3 {
-  font-size: 20px;
+  font-size: 1.25em;
 }
 
 h4 {
-  font-size: 18px;
+  font-size: 1.125em;
 }
 
 h5 {
-  font-size: 16px;
+  font-size: 1em;
 }
 
 h6 {
-  font-size: 14px;
+  font-size: 0.875em;
 }
 
 .button:focus {

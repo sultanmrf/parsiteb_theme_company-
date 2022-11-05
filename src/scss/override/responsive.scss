@@ -40,6 +40,27 @@ $size-576 : 36em;
 	}
 }
 @media screen and (max-width: $size-992) {
+	.section-details-product,
+	.section-description-product-for-users,
+	.section-description-product-for-doctors,
+	.section-description-product-for-sales-representatives,
+	#offcanvas_description_product_for_users,
+	#offcanvas_description_product_for_doctors,
+	#offcanvas_description_product_for_sales_representatives{
+		h1{
+			font-size: 1.3em;
+		}
+		h2{
+			font-size: 1.1em;
+		}
+		h3{
+			font-size: 1em;
+		}
+		h4{
+			font-size: 0.9em;
+		}
+	}
+
 	.size-h-203{
 		height: 12.688em;
 	}

@@ -36,32 +36,32 @@ p{
 
 h1{
 	@extend .line-height-medium;
-	font-size: 24px;
+	font-size: 1.5em;
 }
 
 h2{
 	@extend .line-height-medium;
-	font-size: 22px;
+	font-size: 1.375em;
 }
 
 h3{
 	@extend .line-height-medium;
-	font-size: 20px;
+	font-size: 1.25em;
 }
 
 h4{
 	@extend .line-height-medium;
-	font-size: 18px;
+	font-size: 1.125em;
 }
 
 h5{
 	@extend .line-height-medium;
-	font-size: 16px;
+	font-size: 1em;
 }
 
 h6{
 	@extend .line-height-medium;
-	font-size: 14px;
+	font-size: 0.875em;
 }
 
 .button:focus{

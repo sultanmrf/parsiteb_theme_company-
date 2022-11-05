@@ -47,6 +47,42 @@
   }
 }
 @media screen and (max-width: 62em) {
+  .section-details-product h1,
+.section-description-product-for-users h1,
+.section-description-product-for-doctors h1,
+.section-description-product-for-sales-representatives h1,
+#offcanvas_description_product_for_users h1,
+#offcanvas_description_product_for_doctors h1,
+#offcanvas_description_product_for_sales_representatives h1 {
+    font-size: 1.3em;
+  }
+  .section-details-product h2,
+.section-description-product-for-users h2,
+.section-description-product-for-doctors h2,
+.section-description-product-for-sales-representatives h2,
+#offcanvas_description_product_for_users h2,
+#offcanvas_description_product_for_doctors h2,
+#offcanvas_description_product_for_sales_representatives h2 {
+    font-size: 1.1em;
+  }
+  .section-details-product h3,
+.section-description-product-for-users h3,
+.section-description-product-for-doctors h3,
+.section-description-product-for-sales-representatives h3,
+#offcanvas_description_product_for_users h3,
+#offcanvas_description_product_for_doctors h3,
+#offcanvas_description_product_for_sales_representatives h3 {
+    font-size: 1em;
+  }
+  .section-details-product h4,
+.section-description-product-for-users h4,
+.section-description-product-for-doctors h4,
+.section-description-product-for-sales-representatives h4,
+#offcanvas_description_product_for_users h4,
+#offcanvas_description_product_for_doctors h4,
+#offcanvas_description_product_for_sales_representatives h4 {
+    font-size: 0.9em;
+  }
   .size-h-203, header .banner, header {
     height: 12.688em;
   }
