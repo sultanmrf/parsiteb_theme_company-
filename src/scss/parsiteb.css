@@ -1036,9 +1036,10 @@ video {
 }
 
 .logo-white {
-  width: 7.688em;
-  height: 4.563em;
-  background: url("../../../dist/images/logo-parsiteb.png") no-repeat;
+  width: 8.688em;
+  height: 5.563em;
+  background: url("../../../dist/images/logo-parsiteb.jpg") center no-repeat;
+  background-size: 8.25em;
 }
 
 .logo-dark {

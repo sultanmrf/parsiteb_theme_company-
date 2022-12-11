@@ -2,6 +2,11 @@ $(document).ready(function (){
     $(document).on('click','.scroll-top',function (){
         $('html').animate({scrollTop : 0},200);
     });
+    //
+    // var toastElList = [].slice.call(document.querySelectorAll('.toast'))
+    // var toastList = toastElList.map(function (toastEl) {
+    //     return new bootstrap.Toast(toastEl, option)
+    // })
 
     $(window).on('scroll', function (){
         let scrolled = $(window).scrollTop();
@@ -131,10 +136,19 @@ $(document).ready(function (){
         });
     /* validation send sms ar end */
 
+    $(document).on('submit','#form_sms',function (e){
+         e.preventDefault();
+        $.post("/mailer.php", function(result){
+                console.log(result)
+            });
+    })
+
     $(document).on('click','.reset-form',function (){
         $(".form-sms input,.form-sms textarea").each(function (tag){
             $(this).removeClass(['is-invalid','is-valid']);
         })
         $(".error").text('');
     });
+
+
 });

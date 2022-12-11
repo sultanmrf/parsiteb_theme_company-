@@ -41,7 +41,7 @@
     <meta name="twitter:description" content="شرکت پارسی طب ، شرکت دارویی مبتنی بر دانش با بیش از 10 سال سابقه موفق در حوزه سلامت می باشد، مهمترین اهداف شرکت پارسی طب، تشخیص بیماری ها و محافظت از افراد در برابر بیماری هاست.">
     <meta name="twitter:image" content="https://parsiteb.com/dist/images/banner-lg-parsiteb.webp">
 
-    <link rel="icon" href="../../dist/images/logo-parsiteb.png">
+    <link rel="icon" href="../../dist/images/logo-parsiteb.jpg">
     <link href="../../node_modules/bootstrap/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
     <link href="../../node_modules/@fortawesome/fontawesome-free/css/all.min.css" rel="stylesheet">
     <link href="../../node_modules/slick-carousel/slick/slick.css" rel="stylesheet">
@@ -77,7 +77,7 @@
                         "@type": "ImageObject",
                         "@id": "https://parsiteb.com/#logo",
                         "inLanguage": "fa-IR",
-                        "url": "https://parsiteb.com/dist/images/logo-parsiteb.png",
+                        "url": "https://parsiteb.com/dist/images/logo-parsiteb.jpg",
                         "width": 123,
                         "height": 74,
                         "caption": "لوگو پارسی طب"
@@ -842,7 +842,7 @@
                     <p>
                         خطوط ارتباطی ما همیشه آماده پاسخگویی به سوالات و دریافت نظرات شما عزیزان می باشد. لطفا از فرم زیر برای ارسال پیام خود به ما استفاده نمایید و در کوتاه ترین زمان ممکن پاسخ شما را میدهیم.
                     </p>
-                    <form id="form_sms" class="form-sms" method="post" action="#">
+                    <form id="form_sms" class="form-sms" method="post" autocomplete="off">
                         <div class="row departments justify-content-center">
                             <div class="col-12 mb-1">
                                 <span class="size-font-sm-em fw-normal">بخش را انتخاب کنید</span>
@@ -898,6 +898,17 @@
         </div>
     </div>
     <!-- modal send sms end -->
+
+    <!-- toast success send form start -->
+    <div class="toast align-items-center text-white bg-primary border-0" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="d-flex">
+            <div class="toast-body">
+                متشکرم، نظر شما با موفقیت ثبت شد
+            </div>
+            <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+        </div>
+    </div>
+    <!-- toast success send form end -->
 
     <!-- section footer start -->
     <footer class="alert alert-success border-0 rounded-0 m-0 opacity-0 overflow-hidden">
