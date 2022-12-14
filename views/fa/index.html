@@ -47,6 +47,7 @@
     <link href="../../node_modules/slick-carousel/slick/slick.css" rel="stylesheet">
     <link href="../../node_modules/slick-carousel/slick/slick-theme.css" rel="stylesheet">
     <link href="../../node_modules/animate.css/animate.min.css" rel="stylesheet">
+    <link href="../../node_modules/izitoast/dist/css/iziToast.min.css" rel="stylesheet">
     <link href="../../src/scss/parsiteb.css" rel="stylesheet">
     <link href="../../src/scss/pages/home.css" rel="stylesheet">
     <link href="../../src/scss/override/responsive.css" rel="stylesheet">
@@ -151,57 +152,57 @@
                 "position": 2,
                 "name": "محصولات",
                 "item": "https://parsiteb.com/fa/parsiteb-products"
-                },{
+            },{
                 "@type": "ListItem",
                 "position": 3,
                 "name": "مجوز ها",
                 "item": "https://parsiteb.com/fa/licenses"
-                },{
+            },{
                 "@type": "ListItem",
                 "position": 4,
                 "name": "لیست نمایندگان فروش",
                 "item": "https://parsiteb.com/fa/ales-agents"
-               },{
+            },{
                 "@type": "ListItem",
                 "position": 5,
                 "name": "سایکو دایجست",
                 "item": "https://parsiteb.com/fa/psycho-digest-digestive/psycho-digest-digestive-product"
-               },{
+            },{
                 "@type": "ListItem",
                 "position": 6,
                 "name": "شلیور",
                 "item": "https://parsiteb.com/fa/shelliver/shelliver-product"
-               },{
+            },{
                 "@type": "ListItem",
                 "position": 7,
                 "name": "کاردی آی",
                 "item": "https://parsiteb.com/fa/cardi-ay/cardi-ay-product"
-               },{
+            },{
                 "@type": "ListItem",
                 "position": 8,
                 "name": "پارسی طب 5",
                 "item": "https://parsiteb.com/fa/parsiteb-5/parsiteb-5-product"
-               },{
+            },{
                 "@type": "ListItem",
                 "position": 9,
                 "name": "پارسی طب 9",
                 "item": "https://parsiteb.com/fa/parsiteb-9/parsiteb-9-product"
-               },{
+            },{
                 "@type": "ListItem",
                 "position": 10,
                 "name": "پارسی طب 11",
                 "item": "https://parsiteb.com/fa/parsiteb-11/parsiteb-11-product"
-               },{
+            },{
                 "@type": "ListItem",
                 "position": 11,
                 "name": "شامپو 7 گیاه آتو",
                 "item": "https://parsiteb.com/fa/ato-seven-plants/ato-seven-plants-product"
-                },{
+            },{
                 "@type": "ListItem",
                 "position": 12,
                 "name": "شامپو 5 گیاه آتو",
                 "item": "https://parsiteb.com/fa/ato-seven-plants/ato-seven-plants-product"
-               }]
+            }]
         }
     </script>
 </head>
@@ -842,7 +843,7 @@
                     <p>
                         خطوط ارتباطی ما همیشه آماده پاسخگویی به سوالات و دریافت نظرات شما عزیزان می باشد. لطفا از فرم زیر برای ارسال پیام خود به ما استفاده نمایید و در کوتاه ترین زمان ممکن پاسخ شما را میدهیم.
                     </p>
-                    <form id="form_sms" class="form-sms" method="post" autocomplete="off">
+                    <form id="form_contact" class="form-contact" method="post" autocomplete="off" data-lang="fa">
                         <div class="row departments justify-content-center">
                             <div class="col-12 mb-1">
                                 <span class="size-font-sm-em fw-normal">بخش را انتخاب کنید</span>
@@ -898,18 +899,6 @@
         </div>
     </div>
     <!-- modal send sms end -->
-
-    <!-- toast success send form start -->
-    <div class="toast align-items-center text-white bg-primary border-0" role="alert" aria-live="assertive" aria-atomic="true">
-        <div class="d-flex">
-            <div class="toast-body">
-                متشکرم، نظر شما با موفقیت ثبت شد
-            </div>
-            <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
-        </div>
-    </div>
-    <!-- toast success send form end -->
-
     <!-- section footer start -->
     <footer class="alert alert-success border-0 rounded-0 m-0 opacity-0 overflow-hidden">
         <div class="row gy-3">
@@ -988,6 +977,7 @@
 <script src="../../node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
 <script src="../../node_modules/slick-carousel/slick/slick.min.js"></script>
 <script src="../../node_modules/jquery-validation/dist/jquery.validate.min.js"></script>
+<script src="../../node_modules/izitoast/dist/js/iziToast.min.js"></script>
 <script src="../../src/js/init/init_slick.js"></script>
 <script src="../../src/js/init/init_validation.js"></script>
 <script src="../../src/js/general_function.js"></script>

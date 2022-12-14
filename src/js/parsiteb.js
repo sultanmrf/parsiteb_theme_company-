@@ -2,11 +2,6 @@ $(document).ready(function (){
     $(document).on('click','.scroll-top',function (){
         $('html').animate({scrollTop : 0},200);
     });
-    //
-    // var toastElList = [].slice.call(document.querySelectorAll('.toast'))
-    // var toastList = toastElList.map(function (toastEl) {
-    //     return new bootstrap.Toast(toastEl, option)
-    // })
 
     $(window).on('scroll', function (){
         let scrolled = $(window).scrollTop();
@@ -45,7 +40,7 @@ $(document).ready(function (){
     });
 
     /* validation send sms start */
-    init_validation("#form_sms",{
+    init_validation("#form_contact",{
             department: "required",
             name: "required",
             email:{
@@ -68,7 +63,7 @@ $(document).ready(function (){
     /* validation send sms end */
 
     /* validation send sms start */
-    init_validation("#form_sms_ar",{
+    init_validation("#form_contact_ar",{
             department: "required",
             name: "required",
             email:{
@@ -91,7 +86,7 @@ $(document).ready(function (){
     /* validation send sms end */
 
     /* validation send sms en start */
-    init_validation("#form_sms_en",{
+    init_validation("#form_contact_en",{
             department: "required",
             name: "required",
             email:{
@@ -114,7 +109,7 @@ $(document).ready(function (){
     /* validation send sms en end */
 
     /* validation send sms ar start */
-    init_validation("#form_sms_ar",{
+    init_validation("#form_contact_ar",{
             department: "required",
             name: "required",
             email:{
@@ -136,19 +131,37 @@ $(document).ready(function (){
         });
     /* validation send sms ar end */
 
-    $(document).on('submit','#form_sms',function (e){
-         e.preventDefault();
-        $.post("/mailer.php", function(result){
-                console.log(result)
-            });
-    })
+    /* section submit form contact start */
+    $(document).on('submit','.form-contact',function (e){
+        e.preventDefault();
+        let department = $("input[type='radio']:checked").val(),
+            name = $("#name").val(),
+            email = $("#email").val(),
+            subject = $("#subject").val(),
+            message = $("#message").val(),
+            lang_form = $(this).data('lang');
 
+        $.post("/mailer.php", {name:name,email:email,subject:subject,message:message,department:department,lang_form:lang_form},function (res){
+            let result = JSON.parse(res);
+            if(result.type === "success"){
+                iziToast.success({
+                    message: result.message,
+                    timeout: 8000,
+                });
+            }else{
+                iziToast.error({
+                    message: result.message,
+                    timeout: 8000,
+                });
+            }
+            $(".modal").modal('hide');
+        });
+    });
     $(document).on('click','.reset-form',function (){
-        $(".form-sms input,.form-sms textarea").each(function (tag){
+        $(".form-contact input,.form-contact textarea").each(function (tag){
             $(this).removeClass(['is-invalid','is-valid']);
         })
         $(".error").text('');
     });
-
-
 });
+/* section submit form contact start */
