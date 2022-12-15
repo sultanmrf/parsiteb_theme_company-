@@ -154,6 +154,8 @@ $(document).ready(function (){
                     timeout: 8000,
                 });
             }
+            $(".form-contact")[0].reset();
+            $("#message").removeClass('is-valid');
             $(".modal").modal('hide');
         });
     });

@@ -59,7 +59,7 @@
     } else {
         // Not a POST request, set a 403 (forbidden) response code.
         // http_response_code(403);
-        echo json_encode(['message' => show_message_result_form('problem_not_send', $lang_form), 'type' => 'error']);
+        echo json_encode(['message' => show_message_result_form('problem_send', $lang_form), 'type' => 'error']);
     }
 
     function show_message_result_form($type_message,$lang_form){
@@ -67,20 +67,20 @@
             'fa' => [
                 'success' => "متشکرم! پیام شما ارسال شد.",
                 'not_send' => "اوه! مشکلی پیش آمد و نتوانستیم پیام شما را ارسال کنیم.",
-                'problem_not_send' => "مشکلی در ارسال شما وجود داشت، لطفاً دوباره امتحان کنید.",
+                'problem_send' => "مشکلی در ارسال شما وجود داشت، لطفاً دوباره امتحان کنید.",
                 'problem_form' => "اوه! مشکلی در ثبت نام شما رخ داده است. لطفا فرم را تکمیل کنید و دوباره امتحان کنید."
             ],
             'en' => [
                 "success" => "Thank You! Your message has been sent.",
                 "not_send" => "Oops! Something went wrong and we couldn`t send your message",
-                "problem_not_send" => "There was a problem with your submission, please try again.",
+                "problem_send" => "There was a problem with your submission, please try again.",
                 "problem_form" => "Oops! There was a problem with your submission. Please complete the form and try again."
             ],
             'ar' => [
-                "success" => "Thank You! Your message has been sent.",
-                "not_send" => "Oops! Something went wrong and we couldn`t send your message",
-                "problem_not_send" => "There was a problem with your submission, please try again.",
-                "problem_form" => "Oops! There was a problem with your submission. Please complete the form and try again."
+                "success" => "شكرا ! تم إرسال رسالتك.",
+                "not_send" => "أوه! حدث خطأ ما ولم نتمكن من إرسال رسالتك.",
+                "problem_send" => "حدثت مشكلة في إرسالك، يرجى المحاولة مرة أخرى.",
+                "problem_form" => "أوه! حدثت مشكلة في تسجيلك. يرجى ملء الإستمارة والمحاولة مرة أخرى."
             ]
         ];
 
@@ -93,7 +93,7 @@
                 $result = $messages[$lang_form]['not_send'];
                 break;
             case "problem_not_send" :
-                $result = $messages[$lang_form]['problem_not_send'];
+                $result = $messages[$lang_form]['problem_send'];
                 break;
             case "problem_form" :
                 $result = $messages[$lang_form]['problem_form'];
