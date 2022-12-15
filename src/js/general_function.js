@@ -1,7 +1,6 @@
 function getScrollTopTag(tag){
-    let number_decrease_of_tag = 800; /* برای اینکه مقدار اسکرول از مقدار فاصله تا تگ کمی بیشتر جلو بیوفته این مقدار بهش میدیم */
-    let scrolled = $(window).scrollTop();
-    let offsetTop = Math.abs(tag.offset().top - number_decrease_of_tag);
+    let scrolled = $(window).scrollTop() + $(window).height();
+    let offsetTop = tag.offset().top;
     return {
         'scrolled' : scrolled,
         'offsetTop' : offsetTop
@@ -11,7 +10,7 @@ function getScrollTopTag(tag){
 function setAnimateTag(target,classes_animate = []){
     let tag_current = $(target);
     let scroll_val = getScrollTopTag(tag_current);
-    if (scroll_val.scrolled  > scroll_val.offsetTop) {
+    if (scroll_val.scrolled  >= scroll_val.offsetTop) {
         tag_current.addClass(classes_animate).removeClass('opacity-0');
     }
 }

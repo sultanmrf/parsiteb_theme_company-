@@ -14,9 +14,9 @@ $(document).ready(function (){
     })
 
     $(window).on('scroll', function (){
-        setAnimateTag(".section-description-product-for-users",['animate__animated','animate__bounceInUp','animate__slower']);
-        setAnimateTag(".section-description-product-for-doctors",['animate__animated','animate__bounceInUp','animate__slower']);
-        setAnimateTag(".section-description-product-for-sales-representatives",['animate__animated','animate__bounceInUp','animate__slower']);
+        setAnimateTag(".section-description-product-for-users",['animate__animated','animate__bounceInUp','animate__slow']);
+        setAnimateTag(".section-description-product-for-doctors",['animate__animated','animate__bounceInUp','animate__slow']);
+        setAnimateTag(".section-description-product-for-sales-representatives",['animate__animated','animate__bounceInUp','animate__slow']);
     });
 
     if(checkSizeMedia(992,false)){
