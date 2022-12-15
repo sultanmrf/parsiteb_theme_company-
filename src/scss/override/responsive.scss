@@ -120,10 +120,7 @@ $size-576 : 36em;
 			@extend .size-h-50;
 		}
 	}
-	.bg-banner-parsiteb{
-		height: $size-240;
-		background-size: 100% $size-240;
-	}
+
 	.section-menu{
 		.nav{
 			background: none;
@@ -135,16 +132,9 @@ $size-576 : 36em;
 				background:$color-gradient-blue;
 				border-radius: 10px;
 			}
-
 		}
 	}
     .px-90{
 	    padding: 0 12px 0 12px;
     }
-}
-
-@media screen and (max-width: $size-576) {
-	.bg-banner-parsiteb{
-		background: url("../../../dist/images/parsiteb-banner-sm.png") center no-repeat;
-	}
 }

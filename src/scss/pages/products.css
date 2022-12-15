@@ -299,31 +299,6 @@
   z-index: 0;
 }
 
-/* animation delay custom */
-.animate-delay-1-5s {
-  animation-delay: 1.5s;
-}
-
-.animate-delay-2-5s {
-  animation-delay: 2.5s;
-}
-
-.animate-delay-3-5s {
-  animation-delay: 3.5s;
-}
-
-.animate-delay-4-5s {
-  animation-delay: 4.5s;
-}
-
-.animate-delay-1-2s {
-  animation-delay: 1.2s;
-}
-
-.animate-slow-1-7s {
-  animation-duration: 1.7s;
-}
-
 /* ltr */
 .ltr {
   direction: ltr;

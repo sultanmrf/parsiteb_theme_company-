@@ -16,15 +16,6 @@ function setAnimateTag(target,classes_animate = []){
     }
 }
 
-function hideText(target,length_show_text){
-    $(target).each(function (){
-        let text = $(this).text().trim();
-        if(text.length > length_show_text) {
-            $(this).html(text.substr(0, length_show_text) + ' ...');
-        }
-    })
-}
-
 function checkSizeMedia(min_width,max_width){
     if(min_width === false){
         return window.matchMedia("(max-width: " + max_width + "px)").matches;

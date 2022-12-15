@@ -121,10 +121,6 @@
   .section-license .lionesses-4 {
     width: 2.625em;
   }
-  .bg-banner-parsiteb {
-    height: 15em;
-    background-size: 100% 15em;
-  }
   .section-menu .nav {
     background: none;
     border-radius: unset;
@@ -138,11 +134,6 @@
   }
   .px-90 {
     padding: 0 12px 0 12px;
-  }
-}
-@media screen and (max-width: 36em) {
-  .bg-banner-parsiteb {
-    background: url("../../../dist/images/parsiteb-banner-sm.png") center no-repeat;
   }
 }
 
