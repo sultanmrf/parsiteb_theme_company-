@@ -72,6 +72,10 @@
   background: #38489E;
 }
 
+.bg-indigo {
+  background: #221540;
+}
+
 /* iso text color custom */
 .text-dark {
   color: #001A34 !important;
@@ -107,6 +111,10 @@
 
 .text-purple {
   color: #38489E;
+}
+
+.text-indigo {
+  color: #221540;
 }
 
 .text-gray {
@@ -360,6 +368,10 @@
   background: #38489E;
 }
 
+.bg-indigo {
+  background: #221540;
+}
+
 /* iso text color custom */
 .text-dark {
   color: #001A34 !important;
@@ -395,6 +407,10 @@
 
 .text-purple {
   color: #38489E;
+}
+
+.text-indigo {
+  color: #221540;
 }
 
 .text-gray {

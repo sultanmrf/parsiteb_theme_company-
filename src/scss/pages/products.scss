@@ -43,6 +43,7 @@ section{
 @include set-color-slick-btn($color-gray,".slider-parsiteb11");
 @include set-color-slick-btn($color-purple,".slider-ato-five-plants");
 @include set-color-slick-btn($color-red-dark,".slider-ato-seven-plants");
+@include set-color-slick-btn($color-indigo,".slider-ato-cream");
 
 .description-product{
 	height: 4.5em;
@@ -87,6 +88,10 @@ section{
 
 .btn-active-ato-five-plants:hover{
 	@include active-btn-product($color-purple);
+}
+
+.btn-active-ato-cream-plants:hover{
+	@include active-btn-product($color-indigo);
 }
 
 .offcanvas-title{

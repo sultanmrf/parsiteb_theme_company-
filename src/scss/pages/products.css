@@ -71,6 +71,10 @@
   background: #38489E;
 }
 
+.bg-indigo {
+  background: #221540;
+}
+
 /* iso text color custom */
 .text-dark {
   color: #001A34 !important;
@@ -106,6 +110,10 @@
 
 .text-purple {
   color: #38489E;
+}
+
+.text-indigo {
+  color: #221540;
 }
 
 .text-gray {
@@ -240,7 +248,7 @@
   text-shadow: 0 0.188rem 0.313rem rgba(0, 0, 0, 0.5);
 }
 
-.box-shadow-sm, .btn-active-ato-five-plants:hover, .btn-active-ato-seven-plants:hover, .btn-active-parsiteb9:hover, .btn-active-parsiteb11:hover, .btn-active-parsiteb5:hover, .btn-active-cardiay:hover, .btn-active-shelliver:hover, .btn-active-psycho-digest:hover {
+.box-shadow-sm, .btn-active-ato-cream-plants:hover, .btn-active-ato-five-plants:hover, .btn-active-ato-seven-plants:hover, .btn-active-parsiteb9:hover, .btn-active-parsiteb11:hover, .btn-active-parsiteb5:hover, .btn-active-cardiay:hover, .btn-active-shelliver:hover, .btn-active-psycho-digest:hover {
   box-shadow: -1px 1px 4px 0 rgba(0, 0, 0, 0.25);
 }
 
@@ -361,6 +369,10 @@ section h2 {
   background: #AD2A4E !important;
 }
 
+.slider-ato-cream .slick-active button {
+  background: #221540 !important;
+}
+
 .description-product {
   height: 4.5em;
 }
@@ -411,6 +423,11 @@ section h2 {
 
 .btn-active-ato-five-plants:hover {
   color: #38489E !important;
+  background: #f8f9fa !important;
+}
+
+.btn-active-ato-cream-plants:hover {
+  color: #221540 !important;
   background: #f8f9fa !important;
 }
 
