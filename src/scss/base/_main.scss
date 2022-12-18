@@ -64,10 +64,19 @@ h6{
 	font-size: 0.875em;
 }
 
-.button:focus{
-	box-shadow: unset !important;
+button {
+	&:focus {
+		box-shadow: unset !important;
+	}
+	&:disabled{
+		.icon-download{
+          filter: grayscale(1);
+		}
+		span{
+			color: #6c757d !important;
+		}
+	}
 }
-
 .search-lg,.search-sm{
 	&:focus{
 		box-shadow: unset;
@@ -95,7 +104,7 @@ video{
 }
 
 .card-product{
-  width: $size-336;
+	width: $size-336;
 }
 
 .error {
@@ -315,3 +324,4 @@ video{
 	-webkit-transform: translateX(0);
 	-moz-transform: translateX(0);
 }
+

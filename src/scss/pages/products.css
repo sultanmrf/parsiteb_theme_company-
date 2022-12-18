@@ -72,7 +72,7 @@
 }
 
 .bg-indigo {
-  background: #221540;
+  background: #4c28b4;
 }
 
 /* iso text color custom */
@@ -113,7 +113,7 @@
 }
 
 .text-indigo {
-  color: #221540;
+  color: #4c28b4;
 }
 
 .text-gray {
@@ -240,6 +240,10 @@
 }
 
 .border-purple {
+  border-color: #38489E !important;
+}
+
+.border-indigo {
   border-color: #38489E !important;
 }
 
@@ -370,7 +374,7 @@ section h2 {
 }
 
 .slider-ato-cream .slick-active button {
-  background: #221540 !important;
+  background: #4c28b4 !important;
 }
 
 .description-product {
@@ -427,7 +431,7 @@ section h2 {
 }
 
 .btn-active-ato-cream-plants:hover {
-  color: #221540 !important;
+  color: #4c28b4 !important;
   background: #f8f9fa !important;
 }
 

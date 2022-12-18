@@ -73,7 +73,7 @@
 }
 
 .bg-indigo {
-  background: #221540;
+  background: #4c28b4;
 }
 
 /* iso text color custom */
@@ -114,7 +114,7 @@
 }
 
 .text-indigo {
-  color: #221540;
+  color: #4c28b4;
 }
 
 .text-gray {
@@ -244,6 +244,10 @@
   border-color: #38489E !important;
 }
 
+.border-indigo {
+  border-color: #38489E !important;
+}
+
 /* shadow custom*/
 .text-shadow {
   text-shadow: 0 0.188rem 0.313rem rgba(0, 0, 0, 0.5);
@@ -369,7 +373,7 @@
 }
 
 .bg-indigo {
-  background: #221540;
+  background: #4c28b4;
 }
 
 /* iso text color custom */
@@ -410,7 +414,7 @@
 }
 
 .text-indigo {
-  color: #221540;
+  color: #4c28b4;
 }
 
 .text-gray {
@@ -537,6 +541,10 @@
 }
 
 .border-purple {
+  border-color: #38489E !important;
+}
+
+.border-indigo {
   border-color: #38489E !important;
 }
 
@@ -734,8 +742,14 @@ h6 {
   font-size: 0.875em;
 }
 
-.button:focus {
+button:focus {
   box-shadow: unset !important;
+}
+button:disabled .icon-download {
+  filter: grayscale(1);
+}
+button:disabled span {
+  color: #6c757d !important;
 }
 
 .search-lg:focus, .search-sm:focus {
