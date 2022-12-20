@@ -1,4 +1,4 @@
-@import "../../scss/abstracts/variables";
+@import "/scss/abstracts/variables";
 .section-products{
 	.card{
 		width: $size-336;
@@ -90,22 +90,22 @@
 				a{
 					color: $color-blue;
 					& .icon-products{
-						background: url("../../../dist/images/icons/product-blue.png") center no-repeat;
+						background: url("/dist/images/icons/product-blue.png") center no-repeat;
 					}
 					& .icon-permissions{
-						background: url("../../../dist/images/icons/permissions-blue.png") center no-repeat;
+						background: url("/dist/images/icons/permissions-blue.png") center no-repeat;
 					}
 					& .icon-representation{
-						background: url("../../../dist/images/icons/representation-blue.png") center no-repeat;
+						background: url("/dist/images/icons/representation-blue.png") center no-repeat;
 					}
 					& .icon-representation{
-						background: url("../../../dist/images/icons/representation-blue.png") center no-repeat;
+						background: url("/dist/images/icons/representation-blue.png") center no-repeat;
 					}
 					& .icon-contact-us{
-						background: url("../../../dist/images/icons/contact-us-blue.png") center no-repeat;
+						background: url("/dist/images/icons/contact-us-blue.png") center no-repeat;
 					}
 					& .icon-about-us{
-						background: url("../../../dist/images/icons/about-us-blue.png") center no-repeat;
+						background: url("/dist/images/icons/about-us-blue.png") center no-repeat;
 					}
 				}
 

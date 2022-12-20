@@ -98,22 +98,22 @@
   color: #00619C;
 }
 .section-menu .nav .nav-item:hover a .icon-products {
-  background: url("../../../dist/images/icons/product-blue.png") center no-repeat;
+  background: url("/dist/images/icons/product-blue.png") center no-repeat;
 }
 .section-menu .nav .nav-item:hover a .icon-permissions {
-  background: url("../../../dist/images/icons/permissions-blue.png") center no-repeat;
+  background: url("/dist/images/icons/permissions-blue.png") center no-repeat;
 }
 .section-menu .nav .nav-item:hover a .icon-representation {
-  background: url("../../../dist/images/icons/representation-blue.png") center no-repeat;
+  background: url("/dist/images/icons/representation-blue.png") center no-repeat;
 }
 .section-menu .nav .nav-item:hover a .icon-representation {
-  background: url("../../../dist/images/icons/representation-blue.png") center no-repeat;
+  background: url("/dist/images/icons/representation-blue.png") center no-repeat;
 }
 .section-menu .nav .nav-item:hover a .icon-contact-us {
-  background: url("../../../dist/images/icons/contact-us-blue.png") center no-repeat;
+  background: url("/dist/images/icons/contact-us-blue.png") center no-repeat;
 }
 .section-menu .nav .nav-item:hover a .icon-about-us {
-  background: url("../../../dist/images/icons/about-us-blue.png") center no-repeat;
+  background: url("/dist/images/icons/about-us-blue.png") center no-repeat;
 }
 
 .video-introduction-parsiteb video {

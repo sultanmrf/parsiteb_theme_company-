@@ -25,7 +25,7 @@
 .img-map-ir {
   width: 18.75em;
   height: 16.875em;
-  background: url("../../../dist/images/map-ir.png");
+  background: url("/dist/images/map-ir.png");
 }
 
 .accordion,

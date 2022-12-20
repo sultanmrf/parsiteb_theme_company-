@@ -645,43 +645,43 @@ This set of fonts are used in this project under the license: (.....)
   font-family: IRANSans;
   font-style: normal;
   font-weight: 900;
-  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Black.eot");
-  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Black.eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum)_Black.woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum)_Black.woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum)_Black.ttf") format("truetype");
+  src: url("/dist/fonts/eot/IRANSansWeb(FaNum)_Black.eot");
+  src: url("/dist/fonts/eot/IRANSansWeb(FaNum)_Black.eot?#iefix") format("embedded-opentype"), url("/dist/fonts/woff2/IRANSansWeb(FaNum)_Black.woff2") format("woff2"), url("/dist/fonts/woff/IRANSansWeb(FaNum)_Black.woff") format("woff"), url("/dist/fonts/ttf/IRANSansWeb(FaNum)_Black.ttf") format("truetype");
 }
 @font-face {
   font-family: IRANSans;
   font-style: normal;
   font-weight: bold;
-  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Bold.eot");
-  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Bold.eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum)_Bold.woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum)_Bold.woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum)_Bold.ttf") format("truetype");
+  src: url("/dist/fonts/eot/IRANSansWeb(FaNum)_Bold.eot");
+  src: url("/dist/fonts/eot/IRANSansWeb(FaNum)_Bold.eot?#iefix") format("embedded-opentype"), url("/dist/fonts/woff2/IRANSansWeb(FaNum)_Bold.woff2") format("woff2"), url("/dist/fonts/woff/IRANSansWeb(FaNum)_Bold.woff") format("woff"), url("/dist/fonts/ttf/IRANSansWeb(FaNum)_Bold.ttf") format("truetype");
 }
 @font-face {
   font-family: IRANSans;
   font-style: normal;
   font-weight: 500;
-  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Medium.eot");
-  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Medium.eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum)_Medium.woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum)_Medium.woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum)_Medium.ttf") format("truetype");
+  src: url("/dist/fonts/eot/IRANSansWeb(FaNum)_Medium.eot");
+  src: url("/dist/fonts/eot/IRANSansWeb(FaNum)_Medium.eot?#iefix") format("embedded-opentype"), url("/dist/fonts/woff2/IRANSansWeb(FaNum)_Medium.woff2") format("woff2"), url("/dist/fonts/woff/IRANSansWeb(FaNum)_Medium.woff") format("woff"), url("/dist/fonts/ttf/IRANSansWeb(FaNum)_Medium.ttf") format("truetype");
 }
 @font-face {
   font-family: IRANSans;
   font-style: normal;
   font-weight: 300;
-  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Light.eot");
-  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_Light.eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum)_Light.woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum)_Light.woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum)_Light.ttf") format("truetype");
+  src: url("/dist/fonts/eot/IRANSansWeb(FaNum)_Light.eot");
+  src: url("/dist/fonts/eot/IRANSansWeb(FaNum)_Light.eot?#iefix") format("embedded-opentype"), url("/dist/fonts/woff2/IRANSansWeb(FaNum)_Light.woff2") format("woff2"), url("/dist/fonts/woff/IRANSansWeb(FaNum)_Light.woff") format("woff"), url("/dist/fonts/ttf/IRANSansWeb(FaNum)_Light.ttf") format("truetype");
 }
 @font-face {
   font-family: IRANSans;
   font-style: normal;
   font-weight: 200;
-  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_UltraLight.eot");
-  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum)_UltraLight.eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum)_UltraLight.woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum)_UltraLight.woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum)_UltraLight.ttf") format("truetype");
+  src: url("/dist/fonts/eot/IRANSansWeb(FaNum)_UltraLight.eot");
+  src: url("/dist/fonts/eot/IRANSansWeb(FaNum)_UltraLight.eot?#iefix") format("embedded-opentype"), url("/dist/fonts/woff2/IRANSansWeb(FaNum)_UltraLight.woff2") format("woff2"), url("/dist/fonts/woff/IRANSansWeb(FaNum)_UltraLight.woff") format("woff"), url("/dist/fonts/ttf/IRANSansWeb(FaNum)_UltraLight.ttf") format("truetype");
 }
 @font-face {
   font-family: IRANSans;
   font-style: normal;
   font-weight: normal;
-  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum).eot");
-  src: url("../../../dist/fonts/eot/IRANSansWeb(FaNum).eot?#iefix") format("embedded-opentype"), url("../../../dist/fonts/woff2/IRANSansWeb(FaNum).woff2") format("woff2"), url("../../../dist/fonts/woff/IRANSansWeb(FaNum).woff") format("woff"), url("../../../dist/fonts/ttf/IRANSansWeb(FaNum).ttf") format("truetype");
+  src: url("/dist/fonts/eot/IRANSansWeb(FaNum).eot");
+  src: url("/dist/fonts/eot/IRANSansWeb(FaNum).eot?#iefix") format("embedded-opentype"), url("/dist/fonts/woff2/IRANSansWeb(FaNum).woff2") format("woff2"), url("/dist/fonts/woff/IRANSansWeb(FaNum).woff") format("woff"), url("/dist/fonts/ttf/IRANSansWeb(FaNum).ttf") format("truetype");
 }
 body {
   font-family: IRANSans, "sans-serif";
@@ -880,7 +880,7 @@ video {
 }
 
 .loader {
-  background-image: url("../../../dist/images/parsiteb-logo-dark.png");
+  background-image: url("/dist/images/parsiteb-logo-dark.png");
   background-size: 3.125em;
   background-repeat: no-repeat;
   background-position: center;
@@ -1018,126 +1018,126 @@ video {
 .logo-white {
   width: 8.688em;
   height: 5.563em;
-  background: url("../../../dist/images/logo-parsiteb.jpg") center no-repeat;
+  background: url("/dist/images/logo-parsiteb.jpg") center no-repeat;
   background-size: 8.25em;
 }
 
 .logo-dark {
   width: 4.938em;
   height: 2.75em;
-  background: url("../../../dist/images/logo-dark.png") no-repeat;
+  background: url("/dist/images/logo-dark.png") no-repeat;
 }
 
 .icon-persian {
-  background: url("../../../dist/images/icons/persian.png") no-repeat;
+  background: url("/dist/images/icons/persian.png") no-repeat;
 }
 
 .icon-english {
-  background: url("../../../dist/images/icons/english.png") no-repeat;
+  background: url("/dist/images/icons/english.png") no-repeat;
 }
 
 .icon-german {
-  background: url("../../../dist/images/icons/german.png") no-repeat;
+  background: url("/dist/images/icons/german.png") no-repeat;
 }
 
 .icon-france {
-  background: url("../../../dist/images/icons/france.png") no-repeat;
+  background: url("/dist/images/icons/france.png") no-repeat;
 }
 
 .icon-turkey {
-  background: url("../../../dist/images/icons/turkey.png") no-repeat;
+  background: url("/dist/images/icons/turkey.png") no-repeat;
 }
 
 .icon-saudi-arabia {
-  background: url("../../../dist/images/icons/saudi-arabia.png") no-repeat;
+  background: url("/dist/images/icons/saudi-arabia.png") no-repeat;
 }
 
 .icon-search {
-  background: url("../../../dist/images/icons/search.png") center no-repeat;
+  background: url("/dist/images/icons/search.png") center no-repeat;
 }
 
 .icon-telegram-white {
-  background: url("../../../dist/images/icons/telegram-white.png") center no-repeat;
+  background: url("/dist/images/icons/telegram-white.png") center no-repeat;
 }
 
 .icon-instagram-white {
-  background: url("../../../dist/images/icons/instgram-white.png") center no-repeat;
+  background: url("/dist/images/icons/instgram-white.png") center no-repeat;
 }
 
 .icon-twitter-white {
-  background: url("../../../dist/images/icons/twitter-white.png") center no-repeat;
+  background: url("/dist/images/icons/twitter-white.png") center no-repeat;
 }
 
 .icon-linkedin-in-white {
-  background: url("../../../dist/images/icons/linkdin-white.png") center no-repeat;
+  background: url("/dist/images/icons/linkdin-white.png") center no-repeat;
 }
 
 .icon-facebook-white {
-  background: url("../../../dist/images/icons/facebook-white.png") center no-repeat;
+  background: url("/dist/images/icons/facebook-white.png") center no-repeat;
 }
 
 .icon-telegram-dark {
-  background: url("../../../dist/images/icons/telegram-dark.png") center no-repeat;
+  background: url("/dist/images/icons/telegram-dark.png") center no-repeat;
 }
 
 .icon-instagram-dark {
-  background: url("../../../dist/images/icons/instegram-dark.png") center no-repeat;
+  background: url("/dist/images/icons/instegram-dark.png") center no-repeat;
 }
 
 .icon-twitter-dark {
-  background: url("../../../dist/images/icons/twitter-dark.png") center no-repeat;
+  background: url("/dist/images/icons/twitter-dark.png") center no-repeat;
 }
 
 .icon-linkedin-in-dark {
-  background: url("../../../dist/images/icons/linkdin-dark.png") center no-repeat;
+  background: url("/dist/images/icons/linkdin-dark.png") center no-repeat;
 }
 
 .icon-facebook-dark {
-  background: url("../../../dist/images/icons/facebook-dark.png") center no-repeat;
+  background: url("/dist/images/icons/facebook-dark.png") center no-repeat;
 }
 
 .icon-location {
-  background: url("../../../dist/images/icons/location.png") center no-repeat;
+  background: url("/dist/images/icons/location.png") center no-repeat;
 }
 
 .icon-contact-us {
-  background: url("../../../dist/images/icons/contact-us.png") center no-repeat;
+  background: url("/dist/images/icons/contact-us.png") center no-repeat;
 }
 
 .icon-about-us {
-  background: url("../../../dist/images/icons/about-us.png") center no-repeat;
+  background: url("/dist/images/icons/about-us.png") center no-repeat;
 }
 
 .icon-representation {
-  background: url("../../../dist/images/icons/representation.png") center no-repeat;
+  background: url("/dist/images/icons/representation.png") center no-repeat;
 }
 
 .icon-permissions {
-  background: url("../../../dist/images/icons/permissions.png") center no-repeat;
+  background: url("/dist/images/icons/permissions.png") center no-repeat;
 }
 
 .icon-products {
-  background: url("../../../dist/images/icons/products.png") center no-repeat;
+  background: url("/dist/images/icons/products.png") center no-repeat;
 }
 
 .icon-map-iren {
   width: 8.25em;
   height: 7.25em;
-  background: url("../../../dist/images/icons/map-iran.png") center no-repeat;
+  background: url("/dist/images/icons/map-iran.png") center no-repeat;
 }
 
 .icon-interaction {
   width: 7em;
   height: 7em;
-  background: url("../../../dist/images/icons/interaction.png") center no-repeat;
+  background: url("/dist/images/icons/interaction.png") center no-repeat;
 }
 
 .icon-download {
-  background: url("../../../dist/images/icons/downlaod.png") center no-repeat;
+  background: url("/dist/images/icons/downlaod.png") center no-repeat;
 }
 
 .icon-phone {
-  background: url("../../../dist/images/icons/phone.png") center no-repeat;
+  background: url("/dist/images/icons/phone.png") center no-repeat;
 }
 
 header {
@@ -1187,7 +1187,7 @@ header .banner video, header .banner .box-video {
 footer .logo {
   filter: brightness(0%);
   -webkit-filter: brightness(0%);
-  background: url("../../../dist/images/logo-dark.png");
+  background: url("/dist/images/logo-dark.png");
 }
 
 /*# sourceMappingURL=parsiteb.css.map */
